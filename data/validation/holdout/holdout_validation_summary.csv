@@ -1,0 +1,23 @@
+,0
+n_mapped_scored,199
+precision_strict,0.879
+precision_strict_ci,"(np.float64(0.827), np.float64(0.918))"
+precision_lenient,0.91
+precision_lenient_ci,"(np.float64(0.862), np.float64(0.942))"
+precision_strict_unambiguous,0.905
+unmapped_with_cause,34
+recall_weighted,0.766
+f1_strict,0.819
+nonmed_in_sample,38
+not_ai_in_sample,6
+recall_by_level1,"[('Communicable, maternal, neonatal, and nutritional diseases', 33, 0, np.float64(1.0)), ('Injuries', 1, 1, np.float64(0.39)), ('Non-communicable diseases', 152, 33, np.float64(0.732))]"
+n_agreement_(not_reviewed),308
+n_author_upheld_reference,58
+n_agreement_spot-check_confirmed,19
+n_author_upheld_mapper,13
+n_author_other,1
+n_agreement_spot-check_overturned,1
+n_disagreements,72
+abstract_consulted,2
+spot_check_reviewed,20
+spot_check_overturned,1

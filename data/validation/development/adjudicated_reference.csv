@@ -1,0 +1,501 @@
+vid,title,is_mapped,mapper,ref,source,nonmed,not_ai
+V000,SOCIAL DISTANCING AND MASK DETECTOR BASED ON COMPUTER VISION USING DEEP LEARNING METHODS,False,set(),set(),agreement (not reviewed),True,False
+V001,Analysis of Teaching Tactics Characteristics of Track and Field Sports Training in Colleges and Universities Based on Deep Neural Network,False,set(),set(),agreement (not reviewed),True,False
+V002,ID: 3523011 REAL TIME DETECTING SYSTEM FOR SUPERFICIAL LARYNGO-PHARYNGEAL CANCER ON ENDOSCOPIC VIDEO IMAGES USING ARTIFICIAL INTELLIGENCE,True,{'Larynx cancer'},{'Larynx cancer'},agreement (not reviewed),False,False
+V003,Physician-Friendly Machine Learning: A Case Study with Cardiovascular Disease Risk Prediction,True,set(),set(),author: upheld reference,False,False
+V004,“I can no longer give take-home exams”: Health professionals educators’ experiences and perceptions regarding the use of artificial intelligence in health professions education in Uganda,False,set(),set(),agreement (not reviewed),False,False
+V005,Application of machine learning algorithm for predicting gestational diabetes mellitus in early pregnancy<sup>†</sup>,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement (not reviewed),False,False
+V006,Predicting Alzheimer's disease CSF core biomarkers: a multimodal Machine Learning approach,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement: spot-check confirmed,False,False
+V007,Man against machine reloaded: performance of a market-approved convolutional neural network in classifying a broad spectrum of skin lesions in comparison with 96 dermatologists working under less artificial conditions,True,set(),set(),agreement: recoded by author rule,False,False
+V008,Automatic Kidney Stone Detection Using Deep learning Method,True,{'Urinary diseases and male infertility'},{'Urinary diseases and male infertility'},agreement (not reviewed),False,False
+V009,Radiomics Analysis of Intratumoral and Various Peritumoral Regions From Automated Breast Volume Scanning for Accurate Ki-67 Prediction in Breast Cancer Using Machine Learning,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V010,Identification of new putative inhibitors of<i>Mycobacterium tuberculosis</i>3-dehydroshikimate dehydratase from a combination of ligand- and structure-based and deep learning<i>in silico</i>approaches,True,{'Tuberculosis'},{'Tuberculosis'},agreement: spot-check confirmed,False,False
+V011,Personalized surveillance for hepatocellular carcinoma in cirrhosis – using machine learning adapted to HCV status,True,"{'Liver cancer', 'Cirrhosis and other chronic liver diseases', 'Acute hepatitis'}","{'Liver cancer', 'Cirrhosis and other chronic liver diseases'}",author: upheld reference,False,False
+V012,Quantitative and Qualitative Evaluation of a Deep Learning Auto Contouring Model for Prostate Cancer Patients With Hydrogel Spacer,True,{'Prostate cancer'},{'Prostate cancer'},agreement (not reviewed),False,False
+V013,Skin Cancer Detection Using Deep Learning,True,set(),set(),agreement: recoded by author rule,False,False
+V014,Evaluation of a collapsed-cone convolution algorithm for esophagus and surface mold 192Ir brachytherapy treatment planning,False,set(),set(),author: upheld mapper,False,True
+V015,Patient‐specific deep learning for 3D protoacoustic image reconstruction and dose verification in proton therapy,False,set(),set(),agreement (not reviewed),False,False
+V016,Multi-omics characterization of macrophage polarization-related features in osteoarthritis based on a machine learning computational framework,True,{'Osteoarthritis'},{'Osteoarthritis'},agreement (not reviewed),False,False
+V017,Blind Non-Data-Aided Signal-to-Noise Ratio Estimation with Convolutional Neural Networks,False,set(),set(),agreement (not reviewed),True,False
+V018,Potential Liability for Physicians Using Artificial Intelligence,False,set(),set(),agreement (not reviewed),False,False
+V019,Advancements in Frank’s sign Identification using deep learning on 3D brain MRI,False,set(),set(),agreement: spot-check confirmed,False,False
+V020,On segmentation of brain tumors by MRI images with deep learning methods,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V021,Improving Workflow Efficiency for Mammography Using Machine Learning,True,{'Breast cancer'},{'Breast cancer'},agreement: spot-check confirmed,False,False
+V022,Noninvasive Classification of Glioma Subtypes Using Multiparametric MRI to Improve Deep Learning,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V023,Gait pattern changing of quadruped robot using pulse-type hardware neural networks,False,set(),set(),agreement (not reviewed),True,False
+V024,A tutorial example of duct acoustics mode detections with machine-learning-based compressive sensing,False,set(),set(),agreement (not reviewed),True,False
+V025,Neural network classifier for hyperspectral images of skin pathologies,False,set(),set(),agreement (not reviewed),False,False
+V026,Application of an artificial intelligence segmentation for deep hyperthermia treatment planning in the pelvic region,False,set(),set(),agreement (not reviewed),False,False
+V027,An arrhythmia classification using a deep learning and optimisation-based methodology,True,set(),set(),author: upheld reference,False,False
+V028,Deep learning of sleep apnea-hypopnea events for accurate classification of obstructive sleep apnea and determination of clinical severity,False,set(),set(),agreement: spot-check confirmed,False,False
+V029,Impact of Deep Reading in Case-Based Learning in Graduate Physiology Students,False,set(),set(),agreement (not reviewed),True,True
+V030,Supervised Machine Learning Based Noninvasive Prediction of Atrial Flutter Mechanism from P‐to‐P Interval Variability under Imbalanced Dataset Conditions,True,{'Atrial fibrillation and flutter'},{'Atrial fibrillation and flutter'},agreement (not reviewed),False,False
+V031,Crowd Detection that Potentially Violate Covid-19 Health Protocol Using Convolutional Neural Network (CNN),True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V032,An interpretable predictive deep learning platform for pediatric metabolic diseases,False,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",author: upheld reference,False,False
+V033,CMML2AML: Machine-learning discovery of co-mutations predictive of blast transformation in chronic myelomonocytic leukemia,True,{'Leukemia'},{'Leukemia'},agreement (not reviewed),False,False
+V034,Deep learning exploration for SPECT MPI polar map images classification in coronary artery disease,True,{'Ischemic heart disease'},{'Ischemic heart disease'},agreement (not reviewed),False,False
+V035,S3 Performance of a Novel Artificial Intelligence System for Detection of Solid Pancreatic Mass Lesions at Real-Time Endoscopic Ultrasound (EUS),False,set(),{'Pancreatic cancer'},author: upheld reference,False,False
+V036,Reviewing Global Research to Map Artificial Intelligence Adoption in Newsrooms: A Meta-Analysis Study,False,set(),set(),agreement (not reviewed),True,False
+V037,Deep Learning RN-BCNN Model for Breast Cancer BI-RADS Classification,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V038,Assessment of Drug Susceptibility for Patient-Derived Tumor Models through Lactate Biosensing and Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V039,Sepsis prediction in intensive care unit based on genetic feature optimization and stacked deep ensemble learning,True,set(),set(),agreement (not reviewed),False,False
+V040,Prediction of preterm birth in multiparous women using logistic regression and machine learning approaches,True,{'Neonatal disorders'},{'Neonatal disorders'},agreement (not reviewed),False,False
+V041,Identification of a pediatric acute hypoxemic respiratory failure signature in peripheral blood leukocytes at 24 hours post-ICU admission with machine learning,False,set(),set(),agreement (not reviewed),False,False
+V042,Out-of-Distribution Generalized Dynamic Graph Neural Network for Human Albumin Prediction,False,set(),set(),agreement (not reviewed),False,False
+V043,P-137 Validation of a novel artificial intelligence (AI) model assessing retrospective oocyte images to predict blastocyst PGT-A outcomes,False,set(),set(),agreement (not reviewed),False,False
+V044,Utilization of artificial intelligence to mitigate health inequalities in gynecological cancer care,False,set(),set(),agreement (not reviewed),False,False
+V045,Machine learning prediction models for individualized technical success of chronic total occlusion revascularization using anatomical input,False,set(),{'Ischemic heart disease'},author: upheld reference,False,False
+V046,Deep Learning-Based Pulmonary Arterial Segmentation in Computed Tomography Images,False,set(),set(),agreement (not reviewed),False,False
+V047,Artificial Intelligence May Predict Early Sepsis After Liver Transplantation,True,set(),set(),agreement (not reviewed),False,False
+V048,3D Convolutional Driven Transformer for Fatigue Action Recognition in Stroke Rehabilitation,True,{'Stroke'},{'Stroke'},agreement: spot-check confirmed,False,False
+V049,Artificial intelligence: A valuable and effective tool to improve nursing care of patients admitted to the intensive care unit,False,set(),set(),agreement (not reviewed),False,False
+V050,Computational Analysis of Diabetes Kidney Diseases Using Machine Learning,False,set(),{'Chronic kidney disease'},author: upheld reference,False,False
+V051,A feasibility study for objective evaluation of visual acuity based on pattern-reversal visual evoked potentials and other related visual parameters with machine learning algorithm,False,set(),set(),author: upheld mapper,False,False
+V052,Identifying the Key Mitochondria‐Related Genes in COPD by Integrating Machine Learning and Bioinformatics Analyses,True,{'Chronic obstructive pulmonary disease'},{'Chronic obstructive pulmonary disease'},agreement (not reviewed),False,False
+V053,A new weakly supervised deep neural network for recognizing Alzheimer’s disease,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V054,A Neural Network-Accelerated Approach for Orthopedic Implant Design and Evaluation Through Strain Shielding Analysis,False,set(),set(),agreement (not reviewed),False,False
+V055,Comparative analysis of paraspinal structures between patients with degenerative adult spinal deformity and normal people using artificial intelligence,False,set(),{'Other musculoskeletal disorders'},author: upheld reference,False,False
+V056,Artificial Intelligence Aided Agricultural Sensors for Plant Frostbite Protection,False,set(),set(),agreement (not reviewed),True,False
+V057,Convolutional Neural Network Deep Learning Model for Improved Ultrasound Breast Tumor Classification,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V058,Enhanced Emotion Analysis Model using Machine Learning in Saudi Dialect: COVID-19 Vaccination Case Study,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V059,Artificial intelligence for diagnosis and Gleason grading of prostate cancer: the PANDA challenge,True,{'Prostate cancer'},{'Prostate cancer'},agreement (not reviewed),False,False
+V060,Automatic diagnosis of common carotid artery disease using different machine learning techniques,False,set(),{'Other cardiovascular and circulatory diseases'},author: upheld reference,False,False
+V061,Weakly supervised deep learning to predict recurrence in low-grade endometrial cancer from multiplexed immunofluorescence images,True,{'Uterine cancer'},{'Uterine cancer'},agreement (not reviewed),False,False
+V062,Gesture Recognition of Somatosensory Interactive Acupoint Massage Based on Image Feature Deep Learning Model,False,set(),set(),agreement (not reviewed),False,False
+V063,Application of machine learning for early detection of chronic diseases in Africa,False,set(),set(),agreement (not reviewed),False,False
+V064,A Covid-19 Patient Severity Stratification using a 3D Convolutional Strategy on CT-Scans,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V065,Identification of Lung Cancer Using a Back Propagation Neural Network,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V066,Evaluation of the corneal topography based on deep learning,False,set(),set(),author: upheld mapper,False,False
+V067,Artificial intelligence as a support system for real-time colon preparation assessment during colonoscopy,False,set(),set(),agreement (not reviewed),False,False
+V068,AB0358 PLAIN HAND X-RAY-BASED MACHINE LEARNING MODEL THAT PREDICTS BONE MINERAL DENSITY IN RA PATIENTS,True,{'Other musculoskeletal disorders'},{'Rheumatoid arthritis'},author: upheld reference,False,False
+V069,Identification of Long Bone Fractures in Radiology Reports Using Natural Language Processing to support Healthcare Quality Improvement,False,set(),set(),agreement (not reviewed),False,False
+V070,"A Systematic Review of Artificial Intelligence-Assisted Chest Radiography for Tuberculosis Case Detection in Primary Health Centres of Maputo Province, Mozambique",True,{'Tuberculosis'},{'Tuberculosis'},agreement (not reviewed),False,False
+V071,Efficiency of Artificial Intelligence Methods for Hearing Loss Type Classification: an Evaluation,True,{'Age-related and other hearing loss'},{'Age-related and other hearing loss'},agreement (not reviewed),False,False
+V072,"Tahapan Machine Learning (ML) yang Sistematis dan Aplikatif untuk Kebutuhan Studi Microyoga / Workplace Yoga, Biomarker HRV &amp; Gelombang Otak, serta Prediksi Produktivitas Pekerja",False,set(),set(),agreement (not reviewed),False,False
+V073,Competencies for the Use of Artificial Intelligence–Based Tools by Health Care Professionals,False,set(),set(),agreement (not reviewed),False,False
+V074,"A Novel Block Imaging Technique Using Nine Artificial Intelligence Models for COVID-19 Disease Classification, Characterization and Severity Measurement in Lung Computed Tomography Scans on an Italian Cohort",True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V075,Combining deep learning and level set for the automated segmentation of the left ventricle of the heart from cardiac cine magnetic resonance,False,set(),set(),agreement (not reviewed),False,False
+V076,Healthcare Providers' Perceptions of How Artificial Intelligence Influences Provider-Patient Relationships in Saudi Arabian Hospitals: A Qualitative Study,False,set(),set(),agreement (not reviewed),False,False
+V077,Artificial intelligence in nuclear medicine: automated interpretation of Ioflupane-123 DaTScan for Parkinson’s disease using deep learning,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V078,Automated classification of benign and malignant lesions in <sup>18</sup>F-NaF PET/CT images using machine learning,False,set(),set(),agreement (not reviewed),False,False
+V079,Application of artificial intelligence in cardio-oncology imaging for cancer therapy-related cardiovascular toxicity: systematic review,False,set(),set(),agreement (not reviewed),False,False
+V080,Hybrid Artificial Intelligence-Based Models for Prediction of Death Rate in India Due to COVID-19 Transmission,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V081,Machine Learning System for the Effective Diagnosis and Survival Prediction of Breast Cancer Patients,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V082,Parkinson's Disease Detection using Convolutional Neural Networks,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V083,Prediction and forecasting of worldwide corona virus (<scp>COVID</scp>‐19) outbreak using time series and machine learning,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V084,Physicians’ ethical concerns about artificial intelligence in medicine: a qualitative study: “The final decision should rest with a human”,False,set(),set(),agreement (not reviewed),False,False
+V085,Diabetic foot ulcer classification assessment employing an improved machine learning algorithm,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement (not reviewed),False,False
+V086,Exploring ways to convey medical information during digital triage : A combined user research and machine learning approach,False,set(),set(),agreement (not reviewed),False,False
+V087,RNNDRP: Developing Recurrent Neural Network Based Anticancer Drug Response Prediction Model,False,set(),set(),agreement (not reviewed),False,False
+V088,"Attenuation correction using 3D deep convolutional neural network for brain 18F-FDG PET/MR: Comparison with Atlas, ZTE and CT based attenuation correction",False,set(),set(),agreement (not reviewed),False,False
+V089,MON-644 Predictors of In-Hospital Mortality in Type 1 Diabetes Following Acute Myocardial Infarction using machine learning: Insights from the Myocardial Ischaemia National Audit Project (MINAP),True,"{'Diabetes mellitus', 'Ischemic heart disease'}","{'Diabetes mellitus', 'Ischemic heart disease'}",agreement (not reviewed),False,False
+V090,Prediction of 1-year mortality after heart transplantation using machine learning approaches: A single-center study from China,False,set(),set(),agreement (not reviewed),False,False
+V091,An Effective Bridge Cracks Classification Method Based on Machine Learning,False,set(),set(),agreement (not reviewed),True,False
+V092,Evaluation of the competence of an artificial intelligence-assisted colonoscopy system in clinical practice: A post hoc analysis,False,set(),set(),author: upheld mapper,False,False
+V093,Detection of sleep apnea using Machine learning algorithms based on ECG Signals: A comprehensive systematic review,False,set(),set(),agreement (not reviewed),False,False
+V094,Machine Learning-based Prediction Model for Treatment of Acromegaly With First-generation Somatostatin Receptor Ligands,False,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",author: upheld reference,False,False
+V095,Interpretable Machine Learning of Chemical Bonding at Solid Surfaces,False,set(),set(),agreement (not reviewed),True,False
+V096,P830 The potential role of artificial intelligence in selecting the modality of biological therapy in patients with inflammatory bowel disease,True,{'Inflammatory bowel disease'},{'Inflammatory bowel disease'},agreement (not reviewed),False,False
+V097,Impact of Convolutional Neural Network Hidden Layers on Brain Tumor Detection,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V098,Deep Learning Analysis Using 18F-FDG PET/CT to Predict Occult Lymph Node Metastasis in Patients With Clinical N0 Lung Adenocarcinoma,False,set(),"{'Tracheal, bronchus, and lung cancer'}",author: upheld reference,False,False
+V099,Predicting Prolonged Wound Drainage after Hemiarthroplasty for Hip Fractures: A Stacked Machine Learning Study,False,set(),set(),agreement (not reviewed),False,False
+V100,Comparison of deep transfer learning models for classification of cervical cancer from pap smear images,True,{'Cervical cancer'},{'Cervical cancer'},agreement (not reviewed),False,False
+V101,Wave Intensity Analysis Combined With Machine Learning can Detect Impaired Stroke Volume in Simulations of Heart Failure,True,"{'Other cardiovascular and circulatory diseases', 'Stroke'}",set(),author: upheld reference,False,False
+V102,Relative likelihood based aggregated dual deep neural network for skin lesion recognition in dermoscopy images,True,set(),set(),agreement: recoded by author rule,False,False
+V103,"THE USE OF ARTIFICIAL INTELLIGENCE ON COLPOSCOPY IMAGES AND SEGMENTAL VOLUMES, CONSTRUCTEDFROM MRI AND CT IMAGES, IN THE DIAGNOSIS AND STAGING OF PRECANCERS, CERVICAL CANCERS ANDTHYROID CANCERS",True,"{'Cervical cancer', 'Thyroid cancer'}","{'Cervical cancer', 'Thyroid cancer'}",author: upheld mapper,False,False
+V104,Deep Learning in Lung and Colon Cancer classifications,True,{'Colon and rectum cancer'},"{'Tracheal, bronchus, and lung cancer', 'Colon and rectum cancer'}",author: upheld reference,False,False
+V105,Jaya Ant lion optimization-driven Deep recurrent neural network for cancer classification using gene expression data,False,set(),set(),agreement (not reviewed),False,False
+V106,Medical image classification of brain tumor using convolutional neural network algorithm,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V107,Artificial intelligence in surgery—a narrative review,False,set(),set(),agreement (not reviewed),False,False
+V108,"Chart Review Is Dead; Long Live Chart Review: How Artificial Intelligence Will Make Human Review of Medical Records Obsolete, One Day",False,set(),set(),agreement (not reviewed),False,False
+V109,AI machine learning survival models for the prediction of epithelial ovarian cancer outcomes,True,{'Ovarian cancer'},{'Ovarian cancer'},agreement (not reviewed),False,False
+V110,Using Machine Learning Methods to Predict Early Treatment Outcomes for Multidrug-Resistant or Rifampicin-Resistant Tuberculosis to Enhance Patient Cure Rates: Development and Validation of Multiple Models,True,{'Tuberculosis'},{'Tuberculosis'},agreement (not reviewed),False,False
+V111,Automatic machine learning accurately predicts the efficacy of immunotherapy for patients with inoperable advanced non-small cell lung cancer using a computed tomography-based radiomics model,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V112,"Identifying Potential Factors Associated with High HIV viral load in KwaZulu-Natal, South Africa using Multiple Correspondence Analysis and Random Forest Analysis",True,{'HIV/AIDS'},{'HIV/AIDS'},agreement (not reviewed),False,False
+V113,S1305 Multimodal Deep Learning for Automated Gastrointestinal Diagnosis Using the HyperKvasir Dataset,False,set(),set(),agreement (not reviewed),False,False
+V114,Lung Nodule: Imaging Features and Evaluation in the Age of Machine Learning,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V115,Differentiating Fluid-intake-related Swallowing Events from Saliva and Solid Food Intake Using Swallowing Sounds and Conventional Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V116,Enhanced glaucoma detection using U-Net and U-Net+ architectures using deep learning techniques,True,{'Blindness and vision loss'},{'Blindness and vision loss'},agreement (not reviewed),False,False
+V117,Predicting Mental Health Among Adolescents with Risk Behaviors Based on Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V118,Comments on the manuscript entitled ‘Construct validation of machine learning models for predicting surgical site infection risk following ankle fracture surgery’,True,set(),set(),author: upheld reference,False,False
+V119,Lung Cancer Detection using Machine Learning: A Data-Driven Approach,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V120,Machine learning for early prediction of sepsis-associated acute brain injury,True,set(),set(),agreement (not reviewed),False,False
+V121,"Prevalence, associated factors, and machine learning-based prediction of probable depression among individuals with chronic diseases in Bangladesh",True,{'Depressive disorders'},{'Depressive disorders'},agreement: spot-check confirmed,False,False
+V122,Neural network-based automated proptosis measurement using computed tomography images for patients with thyroid-associated orbitopathy,False,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",author: upheld reference,False,False
+V123,Deep learning Methods for ECG-Based Heart Disease Detection,True,set(),set(),author: upheld reference,False,False
+V124,Alzheimer's Disease Analysis Algorithm Based on No-threshold Recurrence Plot Convolution Network,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V125,Applying interpretable machine learning workflow to evaluate exposure–response relationships for large‐molecule oncology drugs,False,set(),set(),agreement (not reviewed),False,False
+V126,An investigation of single-domain and multidomain medication and adverse drug event relation extraction from electronic health record notes using advanced deep learning models,False,set(),set(),agreement (not reviewed),False,False
+V127,Application of Artificial Intelligence Computer-Assisted Diagnosis Originally Developed for Thyroid Nodules to Breast Lesions on Ultrasound,True,"{'Thyroid cancer', 'Breast cancer'}","{'Thyroid cancer', 'Breast cancer'}",agreement (not reviewed),False,False
+V128,Traumatic Abdominal Injury Detection on CT Scans with Ensemble Learning on Transformer-Based Models,False,set(),set(),agreement (not reviewed),False,False
+V129,Development and validation of a deep learning model using convolutional neural networks to identify femoral internal fixation device in radiographs,False,set(),set(),agreement (not reviewed),False,False
+V130,Generative Artificial Intelligence in Medical Education—Policies and Training at US Osteopathic Medical Schools: Descriptive Cross-Sectional Survey,False,set(),set(),agreement (not reviewed),False,False
+V131,"Deep learning in detection of osteoporosis: insights from recent evidence, and future directions",True,{'Other musculoskeletal disorders'},{'Other musculoskeletal disorders'},agreement (not reviewed),False,False
+V132,Stability of switched neural networks with time-varying delays,False,set(),set(),agreement (not reviewed),True,False
+V133,Preparing Generation Z of Health Professions for Artificial Intelligence Revolution Through Hacking Education: An Interventional Study,False,set(),set(),agreement (not reviewed),False,False
+V134,Augmenting Interpretation of Chest Radiographs With Deep Learning Probability Maps,False,set(),set(),agreement (not reviewed),False,False
+V135,Toward Improved Interpretability in Medical Imaging: Revealing the Disease Evidence From Chest X-Ray Images Using an Adversarial Generative Approach,False,set(),set(),agreement (not reviewed),False,False
+V136,Generalized machine learning based on multi‐omics data to profile the effect of ferroptosis pathway on prognosis and immunotherapy response in patients with bladder cancer,True,{'Bladder cancer'},{'Bladder cancer'},author: upheld mapper,False,False
+V137,Deep Convolutional Neural Networks for Chest Diseases Detection,False,set(),set(),agreement (not reviewed),False,False
+V138,Analyzing the Sentiments by Classifying the Tweets Based on COVID-19 Using Machine Learning Classifiers,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V139,Colon cancer disease prediction using deep learning,True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},agreement (not reviewed),False,False
+V140,FLED-Block: Federated Learning Ensembled Deep Learning Blockchain Model for COVID-19 Prediction,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V141,Deep learning radiomics of dual-energy computed tomography for predicting lymph node metastases of pancreatic ductal adenocarcinoma,False,set(),{'Pancreatic cancer'},author: upheld reference,False,False
+V142,Pneumonia Detection using Deep Learning,True,{'Lower respiratory infections'},{'Lower respiratory infections'},agreement: spot-check confirmed,False,False
+V143,Malocclusion Classification on 3D Cone-Beam CT Craniofacial Images Using Multi-Channel Deep Learning Models,False,set(),{'Oral disorders'},author: upheld reference,False,False
+V144,Application of Deep Learning Convolutional Neural Network for Melanoma Skin Cancer Classification,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V145,"Artificial Intelligence, Gesundheitsversorgung und Krankenversicherung",False,set(),set(),agreement (not reviewed),False,False
+V146,DermaGenics - Early Detection of Melanoma using YOLOv5 Deep Convolutional Neural Networks,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V147,Deep learning-based badminton action recognition and quality assessment,False,set(),set(),agreement (not reviewed),True,False
+V148,An Efficient Ensemble-based Machine Learning approach for PredictingChronic Kidney Disease,True,{'Chronic kidney disease'},{'Chronic kidney disease'},agreement (not reviewed),False,False
+V149,Optical Coherence Tomography -Derived Epithelial Mapping as an Artificial Intelligence-Based Device in Keratoconus Diagnosis,False,set(),{'Blindness and vision loss'},author: upheld reference,False,False
+V150,Pterygium Screening and Lesion Area Segmentation Based on Deep Learning,False,set(),{'Blindness and vision loss'},author: upheld reference,False,False
+V151,Volume-of-Interest Aware Deep Neural Networks for Rapid Chest CT-Based COVID-19 Patient Risk Assessment,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V152,Diagnosing autism spectrum disorder in children using conventional MRI and apparent diffusion coefficient based deep learning algorithms,True,{'Autism spectrum disorders'},{'Autism spectrum disorders'},agreement (not reviewed),False,False
+V153,A Machine Learning Analysis of Health Records of Patients With Chronic Kidney Disease at Risk of Cardiovascular Disease,True,{'Chronic kidney disease'},{'Chronic kidney disease'},author: upheld reference,False,False
+V154,Emotional Distress During COVID-19 by Mental Health Conditions and Economic Vulnerability: Retrospective Analysis of Survey-Linked Twitter Data With a Semisupervised Machine Learning Algorithm,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V155,Regulatory Insights From 27 Years of Artificial Intelligence/Machine Learning–Enabled Medical Device Recalls in the United States: Implications for Future Governance,False,set(),set(),agreement (not reviewed),False,False
+V156,Determination of hemoglobin derivatives in unaltered whole blood samples using Support Vector regression in the spectral range from 450 to 700nm,False,set(),set(),agreement (not reviewed),False,False
+V157,"The development of machine learning algorithms that can predict patients satisfaction using baseline characteristics, and preoperative and operative factors of total knee arthroplasty",False,set(),set(),agreement (not reviewed),False,False
+V158,Descriptive and Kinetic Analysis of Two Different Vertical Jump Tests Among Youth and Adolescent Male Basketball Athletes Using a Supervised Machine Learning Approach,False,set(),set(),agreement (not reviewed),True,False
+V159,Deep Learning Approaches for Bone Marrow Edema Detection and Interpretation in Dual-Energy CT,False,set(),set(),agreement (not reviewed),False,False
+V160,Machine Learning for Early Prediction of Sepsis in Intensive Care Unit (ICU) Patients,True,set(),set(),agreement (not reviewed),False,False
+V161,Comparative Evaluation of VGG19 and ResNet50 Deep Learning Architectures for Oral Cancer Histopathology Image Classification,True,{'Lip and oral cavity cancer'},{'Lip and oral cavity cancer'},agreement (not reviewed),False,False
+V162,Diabetic retinopathy detection using a pretrained machine learning model,True,{'Diabetes mellitus'},{'Diabetes mellitus'},author: other,False,False
+V163,Predicting Successes and Failures of Clinical Trials With Outer Product–Based Convolutional Neural Network,False,set(),set(),agreement: spot-check confirmed,False,False
+V164,172 Enhancing Emergency Department Efficiency Through Machine Learning-Based Wait Time Prediction,False,set(),set(),agreement (not reviewed),False,False
+V165,Hypergraph convolutional neural networks for clinical diagnosis of monkeypox infections using skin virological images,False,set(),set(),agreement (not reviewed),False,False
+V166,Automatic measurement algorithm of scoliosis Cobb angle based on deep learning,False,set(),{'Other musculoskeletal disorders'},author: upheld reference,False,False
+V167,"A Framework for Brain Tumor Detection, Classification and Segmentation using Deep Learning",True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V168,AI-CADS: An Artificial Intelligence based framework for automatic early detection and severity evaluation of coronary artery disease,True,{'Ischemic heart disease'},{'Ischemic heart disease'},agreement: spot-check confirmed,False,False
+V169,P127 RHYTHM IDENTIFICATION OF WIDE COMPLEX TACHYCARDIA ON 12-LEAD ECG USING A CONVOLUTIONAL NEURAL NETWORK,False,set(),set(),agreement (not reviewed),False,False
+V170,Detection Of Breast Cancer By Machine Learning Algorithms,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V171,Research on the effective application of Artificial Intelligence in automation control in electronic engineering,False,set(),set(),agreement (not reviewed),True,False
+V172,A DEEP-LEARNING DRIVEN INVESTIGATION OF CIRCUIT BASIS FOR REFLEXIVE HYPERSENSITIVITY TO PAIN,False,set(),set(),agreement (not reviewed),False,False
+V173,EGR3 as a dual tumor-immune regulator: a machine learning-driven prognostic target for cold breast cancer,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V174,WITHDRAWN: Classification of covid related articles using machine learning,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V175,Employee Attrition Prediction using Artificial Neural Networks,False,set(),set(),agreement: spot-check confirmed,True,False
+V176,Machine learning-guided optimization of anti-CD70 natural ligand-based CAR-lymphocytes for Acute Myeloid Leukemia,True,{'Leukemia'},{'Leukemia'},agreement (not reviewed),False,False
+V177,“A Study To Assess The Effectiveness Of An Information Booklet On Awareness Regarding Computer Vision Syndrome Among Bca Students In A Selected Metropolitan College”,False,set(),set(),agreement (not reviewed),False,True
+V178,Deep Learning-Based Diagnostic Tool for Brain Tumours,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V179,Automatic deep learning-based segmentation of neonatal cerebral ventricles from 3D ultrasound images,True,{'Neonatal disorders'},set(),author: upheld reference,False,False
+V180,Analysis and Classification of Muscular Paralysis Disease using Electromyography Signal with Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V181,TPepPro: a deep learning model for predicting peptide–protein interactions,False,set(),set(),agreement (not reviewed),False,False
+V182,A Comprehensive Voice Data Analysis for Parkinson's Disease Prediction via Machine Learning Techniques,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V183,Molecular Design for Drug Discovery with the Use of Generative Adversarial Networks,False,set(),set(),agreement (not reviewed),False,False
+V184,Deep learning assisted contrast-enhanced CT–based diagnosis of cervical lymph node metastasis of oral cancer: a retrospective study of 1466 cases,True,{'Lip and oral cavity cancer'},{'Lip and oral cavity cancer'},agreement (not reviewed),False,False
+V185,Novelties in Artificial Intelligence Recognition and Diagnosis Technology in Pressure injury,False,set(),set(),agreement (not reviewed),False,False
+V186,Retraction Notice: Classification of Nevus and Melanoma in Computerized Images using Machine Learning,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V187,Bridge Damage Detection and Recognition Based on Deep Learning,False,set(),set(),agreement (not reviewed),True,False
+V188,Advanced observational techniques in f(Q) gravity using Bayesian methods and deep learning,False,set(),set(),agreement (not reviewed),True,False
+V189,780P Comparative assessment of machine learning model performance in clinical classification of acute lymphoblastic leukemia subtypes,True,{'Leukemia'},{'Leukemia'},agreement (not reviewed),False,False
+V190,The Role of Artificial Intelligence in Enhancing Breast Disease Management: Early Detection and Prognostic Innovations,False,set(),{'Breast cancer'},author: upheld reference,False,False
+V191,Improved Multiclass Brain Tumor Detection using Convolutional Neural Networks and Magnetic Resonance Imaging,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V192,Systematic Review of Deep Learning Techniques for Lung Cancer Detection,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V193,SHARQnet – Sophisticated harmonic artifact reduction in quantitative susceptibility mapping using a deep convolutional neural network,False,set(),set(),agreement (not reviewed),False,False
+V194,Machine Learning-Based Prediction of Early Recurrence in Glioblastoma Patients: A Glance Towards Precision Medicine,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V195,Machine learning‐enabled multitrust audit of stroke comorbidities using natural language processing,True,{'Stroke'},{'Stroke'},agreement (not reviewed),False,False
+V196,KRM–II–81 suppresses epileptifom activity across the neural network of cortical tissue from a patient with pharmacoresistant epilepsy,True,{'Idiopathic epilepsy'},{'Idiopathic epilepsy'},agreement (not reviewed),False,True
+V197,The classification of movement intention through machine learning models: the identification of significant time-domain EMG features,False,set(),set(),agreement (not reviewed),False,False
+V198,Interpretable Machine Learning for Cross‐Cohort Prediction of Motor Fluctuations in Parkinson's Disease,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V199,Performance Comparison of Different Machine Learning Techniques for Early Prediction of Breast Cancer using Wisconsin Breast Cancer Dataset,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V200,Blockchain-Based Drug Supply Chain Recommendation System (B-DSCRS) with Machine Learning for Supply Chain Management,False,set(),set(),agreement (not reviewed),False,False
+V201,Melanoma Skin Cancer Identification Using Machine Learning Technique,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V202,"Retraction Notice: Designing a health care application for prediction diabetes using LSTM, SVM and deep learning",False,set(),set(),author: upheld mapper,False,True
+V203,KDSAE: Chronic kidney disease classification with multimedia data learning using deep stacked autoencoder network,True,{'Chronic kidney disease'},{'Chronic kidney disease'},agreement (not reviewed),False,False
+V204,PO-01-189 ARTIFICIAL INTELLIGENCE (AI) ECG-PREDICTED BIOLOGICAL AGE GAP AND MORTALITY: SUCCESSIVE ECGS OUTPERFORM SINGLE ECGS,False,set(),set(),agreement (not reviewed),False,False
+V205,"ARTIFICIAL INTELLIGENCE–DRIVEN LABORATORY AUTOMATION, TECHNOSTRESS, AND RESILIENCE: EXAMINING THE DUAL ROLE OF AI IN STRESS AND DEPRESSION AMONG CLINICAL LABORATORY PROFESSIONALS",True,{'Depressive disorders'},{'Depressive disorders'},agreement (not reviewed),False,False
+V206,Artificial Intelligence in Mitral Valve Analysis,False,set(),set(),author: upheld mapper,False,False
+V207,COMPUTER VISION SYNDROME AND NECK RANGE OF MOTION IN OFFICE EMPLOYEES,False,set(),set(),author: upheld mapper,False,True
+V208,A Proposed Machine Learning Based Collective Disease Model to Enable Predictive Diagnostics in Necrotising Enterocolitis,False,set(),{'Neonatal disorders'},author: upheld reference,False,False
+V209,Real Time-based Skin Cancer Detection System using Convolutional Neural Network and YOLO,True,set(),set(),agreement: recoded by author rule,False,False
+V210,Using natural language processing to identify symptoms in systemic mastocytosis,False,set(),set(),author: upheld mapper,False,False
+V211,HRV based feature selection for congestive heart failure and normal sinus rhythm for meticulous presaging of heart disease using machine learning,True,{'Other cardiovascular and circulatory diseases'},set(),author: upheld reference,False,False
+V212,Evaluating Racial Bias in Machine-Learning Models Predicting Five-Year Kidney Failure Risk: A Comparative Study with the Kidney Failure Risk Equation,True,{'Chronic kidney disease'},{'Chronic kidney disease'},agreement (not reviewed),False,False
+V213,"Integrating Artificial Intelligence into Chronic Kidney Disease Care: Enhancing Hemodialysis Scheduling, Comorbidity Management, and Diagnostic Capabilities",True,{'Chronic kidney disease'},{'Chronic kidney disease'},agreement: spot-check confirmed,False,False
+V214,Classification and Feature Selection Approaches by Machine Learning Techniques: Heart Disease Prediction,True,set(),set(),author: upheld reference,False,False
+V215,HOSPITAL-WIDE INTEGRATION OF A NATURAL LANGUAGE PROCESSING ALGORITHM TO DETECT INFERIOR VENA CAVA FILTERS IN IMAGING REPORTS AND IMPROVE DEVICE REMOVAL RATES,False,set(),set(),agreement (not reviewed),False,False
+V216,Analysis of Sales Vitamins Drugs Covid-19 Pandemic with the Random Forest Method,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V217,[Classification of heart sound signals in congenital heart disease based on convolutional neural network].,True,{'Congenital birth defects'},{'Congenital birth defects'},author: upheld reference,False,False
+V218,Early Prediction of Alzheimer’s Disease with the Help of Machine Learning Approach,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V219,[Development of a Deep Learning Algorithm for Classification of Neuroblastoma].,False,set(),set(),agreement (not reviewed),False,False
+V220,Longitudinal Synthetic Data Generation by Artificial Intelligence to Accelerate Clinical and Translational Research in Breast Cancer,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V221,Two new thematic series—spotlight on artificial intelligence and a specific platform for technologist,False,set(),set(),agreement (not reviewed),False,False
+V222,Application of Artificial Neural Networks to Identify Alzheimer’s Disease Using Cerebral Perfusion SPECT Data,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V223,Study on Pig Body Condition Scoring Based on Deep Learning Model EfficientNet-B0,False,set(),set(),agreement (not reviewed),False,False
+V224,Artificial intelligence as an assistive educational tool for the inclusion of hearing impaired and deaf people in professional and technological education,False,set(),set(),author: upheld mapper,True,False
+V225,Touchless interface interaction by hand tracking with a depth camera and a convolutional neural network,False,set(),set(),agreement (not reviewed),True,False
+V226,Scrutinization and Abstraction of Unstructured Electronic Health Records using Natural Language Processing and Deep Learning,False,set(),set(),agreement (not reviewed),False,False
+V227,Abstract No. 199 Machine learning for tumor enhancement and morphometry after Y-90 radioembolization of hepatocellular carcinoma: implications for optimal assessment of treatment response,True,{'Liver cancer'},{'Liver cancer'},agreement: spot-check confirmed,False,False
+V228,Explanation-visualised deep learning model for accessory pathway localisation using 12-lead electrocardiography,False,set(),set(),agreement (not reviewed),False,False
+V229,Global μ-synchronization of impulsive complex-valued neural networks with leakage delay and mixed time-varying delays,False,set(),set(),agreement (not reviewed),True,False
+V230,Detecting CCTV Traffic Accidents and Automating Emergency Rescue Based on Deep Learning,True,{'Road injuries'},{'Road injuries'},agreement (not reviewed),False,False
+V231,Development and Validation of a Machine Learning Prediction Model of Posttraumatic Stress Disorder After Military Deployment,False,set(),set(),agreement (not reviewed),False,False
+V232,"Investigation of the Relationship of Self-Efficacy, Self-Regulation and Metacognitive Awareness with Academic Performance through Artificial Neural Networks",False,set(),set(),agreement (not reviewed),True,False
+V233,Predicting optical rogue solitons in supercontinuum generation using machine learning (Conference Presentation),False,set(),set(),agreement (not reviewed),True,False
+V234,Drug Screening and Target Prediction Based on Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V235,"L’Intelligenza Artificiale, protagonista silenzioso ed efficiente nella lotta al Coronavirus (Artificial Intelligence, Silent and Efficient Protagonist in the Fight against Coronavirus)",False,set(),{'COVID-19'},author: upheld reference,False,False
+V236,"Biomarker Discovery for Metabolic Dysfunction-associated Steatotic Liver Disease Utilizing Mendelian Randomization, Machine Learning, and External Validation",True,{'Cirrhosis and other chronic liver diseases'},{'Cirrhosis and other chronic liver diseases'},agreement (not reviewed),False,False
+V237,Development and validation of a machine learning-derived radiomics model for diagnosis of osteoporosis and osteopenia using quantitative computed tomography,True,{'Other musculoskeletal disorders'},{'Other musculoskeletal disorders'},agreement (not reviewed),False,False
+V238,Artificial intelligence system using white light for real-time optical characterization of colonic polyps,False,set(),set(),author: upheld mapper,False,False
+V239,"Glioma Survival Prediction with Combined Analysis of In Vivo <sup>11</sup>C-MET PET Features, Ex Vivo Features, and Patient Features by Supervised Machine Learning",True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V240,Leukemia detection using SegNet and faster region-based convolutional neural network,True,{'Leukemia'},{'Leukemia'},agreement (not reviewed),False,False
+V241,Artificial intelligence-generated images in skin cancer education: an experimental study,True,set(),set(),agreement: recoded by author rule,False,False
+V242,Breast cancer outcome prediction with tumour tissue images and machine learning,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V243,Improved optic disc and cup segmentation in Glaucomatic images using deep learning architecture,True,{'Blindness and vision loss'},{'Blindness and vision loss'},agreement (not reviewed),False,False
+V244,Abstract 2787: Artificial intelligence approach identifies IL2RB as a common prognostic and potential predictive biomarker associated with immune checkpoints in colorectal cancer,True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},author: upheld mapper,False,False
+V245,Optimized Deformable Model-based Segmentation and Deep Learning for Lung Cancer Classification,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement: spot-check confirmed,False,False
+V246,Enhancing Complex Wound Care by Leveraging Artificial Intelligence: An Artificial Intelligence Chatbot Software Study,False,set(),set(),agreement (not reviewed),False,False
+V247,Artificial Intelligence-Based Application Provides Accurate Medical Triage Advice When Compared to Consensus Decisions of Healthcare Providers,False,set(),set(),agreement (not reviewed),False,False
+V248,RimNet: A Deep Neural Network Pipeline for Automated Identification of the Optic Disc Rim,False,set(),set(),author: upheld mapper,False,False
+V249,Deep neural network models for identifying incident dementia using claims and EHR datasets,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V250,BRAIN TUMOR DETECTION USING DEEP TRANSFER LEARNING,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V251,Abstract 16725: Predicting the Need for a Permanent Pacemaker Device Following Transcatheter Aortic Valve Replacement Using Supervised Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V252,The Effectiveness of Predicting Suicidal Ideation through Depressive Symptoms and Social Isolation Using Machine Learning Techniques,True,{'Self-harm'},{'Self-harm'},author: upheld mapper,False,False
+V253,Detection of Autism Spectrum Disorder (ASD) and Attention Deficit Hyperactivity Disorder Using Deep Learning Approach,True,"{'Attention-deficit/hyperactivity disorder', 'Autism spectrum disorders'}","{'Attention-deficit/hyperactivity disorder', 'Autism spectrum disorders'}",agreement (not reviewed),False,False
+V254,Non-invasive diagnostic tool for Parkinson’s disease by sebum RNA profile with machine learning,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V255,Self-Supervised Deep Learning Reconstruction for Highly Accelerated Diffusion Imaging,False,set(),set(),agreement (not reviewed),False,False
+V256,Advancing the Frontiers of Deep Learning for Low-Dose 3D Cone-Beam CT Reconstruction,False,set(),set(),agreement (not reviewed),False,False
+V257,Deep Learning With Ultrasound Images Enhance the Diagnosis of Nonalcoholic Fatty Liver,True,{'Cirrhosis and other chronic liver diseases'},{'Cirrhosis and other chronic liver diseases'},agreement (not reviewed),False,False
+V258,Anterior cruciate ligament tear detection based on convolutional neural network and generative adversarial neural network,False,set(),set(),agreement (not reviewed),False,False
+V259,Enhancing mechanical ventilator reliability through machine learning based predictive maintenance,False,set(),set(),agreement (not reviewed),True,False
+V260,Explainable machine learning for predicting neurological outcome in hemorrhagic and ischemic stroke patients in critical care,True,{'Stroke'},{'Stroke'},agreement (not reviewed),False,False
+V261,Characterization of Potential Adverse Outcome Pathways Related to Metabolic Outcomes and Exposure to Per- and Polyfluoroalkyl Substances Using Artificial Intelligence,False,set(),set(),agreement (not reviewed),False,False
+V262,Deep‐Learning‐Based Preprocessing for Quantitative Myocardial Perfusion MRI,False,set(),set(),agreement (not reviewed),False,False
+V263,Follicles Classification To Detect Polycystic Ovary Syndrome Using Glcm And Novel Hybrid Machine Learning,True,{'Gynecological diseases'},{'Gynecological diseases'},agreement (not reviewed),False,False
+V264,Deep Ensemble Learning-Based Models for Diagnosis of COVID-19 from Chest CT Images,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V265,Utilization of Ultrasonic Image Characteristics Combined with Endoscopic Detection on the Basis of Artificial Intelligence Algorithm in Diagnosis of Early Upper Gastrointestinal Cancer,False,set(),set(),agreement (not reviewed),False,False
+V266,Predicting Parotid Dose Changes in Head-and-Neck Radiotherapy Using Machine Learning: Leveraging Anatomical Variations,False,set(),set(),agreement (not reviewed),False,False
+V267,Enhancing Arabic aspect-based sentiment analysis using deep learning models,False,set(),set(),agreement (not reviewed),True,False
+V268,2059 Exploring the role of machine learning models in clinical brachytherapy education during residency,False,set(),set(),agreement (not reviewed),False,False
+V269,"A new, feasible, and convenient method based on semantic segmentation and deep learning for hemoglobin monitoring",False,set(),set(),agreement (not reviewed),False,False
+V270,Deep recurrent neural networks for predicting intraoperative and postoperative outcomes and trends,False,set(),set(),agreement (not reviewed),False,False
+V271,Deep learning–based moiré-fringe alignment with circular gratings for lithography,False,set(),set(),agreement (not reviewed),True,False
+V272,"Neuro-immuno-stromal context in colorectal cancer: An enteric glial cell-driven prognostic model via machine learning predicts survival, recurrence, and therapy response",True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},agreement (not reviewed),False,False
+V273,Automatic priority analysis of emergency response systems using internet of things (IoT) and machine learning (ML),False,set(),set(),agreement (not reviewed),True,False
+V274,Quantitative tumor heterogeneity MRI profiling improves machine learning–based prognostication in patients with metastatic colon cancer,True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},agreement (not reviewed),False,False
+V275,Multi-modality Artificial Intelligence for Involved-Site Radiation Therapy: Clinical Target Volume Delineation in High-Risk Pediatric Hodgkin Lymphoma,True,{'Hodgkin lymphoma'},{'Hodgkin lymphoma'},agreement (not reviewed),False,False
+V276,Swarm intelligence-based neural network applied in predicting breast cancer,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V277,Short Duration Crash Prediction for Rural Two-Lane Roadways: Applying Explainable Artificial Intelligence,False,set(),set(),author: upheld mapper,True,False
+V278,Identification of diagnostic biomarkers in diabetic retinopathy using machine learning and RNA sequencing data,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement: recoded by author rule,False,False
+V279,Early Detection of Cardiac Disease Using Machine Learning,True,set(),set(),author: upheld reference,False,False
+V280,Implementation of Random Forest Algorithm for Diarrhea Prediction,True,{'Diarrheal diseases'},{'Diarrheal diseases'},agreement (not reviewed),False,False
+V281,Machine Learning for Prediction of Recurrence in Parasagittal and Parafalcine Meningiomas: Combined Clinical and MRI Texture Features,True,set(),set(),author: upheld reference,False,False
+V282,Deep-Learning-Based COVID-19 Diagnosis and Implementation in Embedded Edge-Computing Device,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V283,Identifying IDH-mutant and 1p/19q noncodeleted astrocytomas from nonenhancing gliomas: Manual recognition followed by artificial intelligence recognition,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V284,Artificial intelligence system for automatic tooth detection and numbering in the mixed dentition in CBCT.,False,set(),set(),agreement (not reviewed),False,False
+V285,The role of the diaphragm in prediction of respiratory function in the immediate postoperative period in lung cancer patients using a machine learning model,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V286,Are Macula or Optic Nerve Head Structures Better at Diagnosing Glaucoma? An Answer Using Artificial Intelligence and Wide-Field Optical Coherence Tomography,True,{'Blindness and vision loss'},{'Blindness and vision loss'},agreement (not reviewed),False,False
+V287,The emergent role of explainable artificial intelligence in the materials sciences,False,set(),set(),agreement (not reviewed),True,False
+V288,Basketball Sports Injury Prediction Model Based on the Grey Theory Neural Network,False,set(),set(),agreement (not reviewed),False,False
+V289,Advanced Diagnosing and Localizing Melanoma from Whole-Slide Images with Convolutional Neural Networks,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V290,YOLOv8 Deep Learning Model for Diabetic Retinopathy Fundus Image Segmentation and Disease Classification,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement: recoded by author rule,False,False
+V291,Application of Machine Learning Technique to Distinguish Parkinson’s Disease Dementia and Alzheimer’s Dementia: Predictive Power of Parkinson’s Disease-Related Non-Motor Symptoms and Neuropsychological Profile,True,"{""Parkinson's disease"", ""Alzheimer's disease and other dementias""}","{""Parkinson's disease"", ""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V292,Malware Detection of Portable Executable Using Machine Learning and Neural Networks,False,set(),set(),agreement (not reviewed),True,False
+V293,A robust deep learning framework for multiclass skin cancer classification,True,set(),set(),agreement: spot-check overturned,False,False
+V294,Modifying the severity and appearance of psoriasis using deep learning to simulate anticipated improvements during treatment,True,{'Psoriasis'},{'Psoriasis'},agreement (not reviewed),False,False
+V295,Prediction based on machine learning of tooth sensitivity for in-office dental bleaching,False,set(),set(),author: upheld mapper,False,False
+V296,"OP0002 EXPLORING THE USE OF ARTIFICIAL INTELLIGENCE IN PREDICTING RHEUMATOID ARTHRITIS, BASED ON EXTREMITY MR SCANS IN EARLY ARTHRITIS AND CLINICALLY SUSPECT ARTHRALGIA PATIENTS",True,{'Rheumatoid arthritis'},{'Rheumatoid arthritis'},agreement (not reviewed),False,False
+V297,"Knowledge, Attitude, and Perception of Artificial Intelligence in Healthcare Among Postgraduate Residents: A Cross-sectional Survey",False,set(),set(),agreement (not reviewed),False,False
+V298,An efficient U-Net framework for lung nodule detection using densely connected dilated convolutions,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V299,Identification of microtubule-associated biomarker using machine learning methods in osteonecrosis of the femoral head and osteosarcoma,False,set(),set(),agreement (not reviewed),False,False
+V300,A deep learning–based method for improving reliability of multicenter diffusion kurtosis imaging with varied acquisition protocols,False,set(),set(),agreement (not reviewed),False,False
+V301,Medication versus globus pallidus internus deep brain stimulation in Parkinson’s disease with deep learning video analysis of finger tapping,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V302,<scp>AI</scp> ‐ <scp>NLME</scp> : A New Artificial Intelligence‐Driven Nonlinear Mixed Effect Modeling Approach for Analyzing Longitudinal Data in Randomized Placebo‐Controlled Clinical Trials,False,set(),set(),agreement (not reviewed),False,False
+V303,Statins are rarely prescribed for incidentally discovered covert cerebrovascular disease: a retrospective cohort in a large electronic health record (EHR) identified using natural language processing,True,{'Stroke'},{'Stroke'},agreement (not reviewed),False,False
+V304,Predicting COVID-19 and other Lung Related Diseases like Pneumonia and Tuberculosis using Deep Learning,True,"{'Lower respiratory infections', 'COVID-19', 'Tuberculosis'}","{'Lower respiratory infections', 'COVID-19', 'Tuberculosis'}",agreement (not reviewed),False,False
+V305,Artificial Intelligence in Predicting Cesarean Delivery: A Pilot Study,False,set(),set(),author: upheld mapper,False,False
+V306,LDA–GA–SVM: improved hepatocellular carcinoma prediction through dimensionality reduction and genetically optimized support vector machine,True,{'Liver cancer'},{'Liver cancer'},agreement (not reviewed),False,False
+V307,Deep Learning Approach for Lung Disease Detection by Image Processing,True,set(),set(),author: upheld reference,False,False
+V308,Advanced CNN models in gastric cancer diagnosis: enhancing endoscopic image analysis with deep transfer learning,True,{'Stomach cancer'},{'Stomach cancer'},agreement (not reviewed),False,False
+V309,Dissipativity-Based Synchronization for Switched Discrete-Time-Delayed Neural Networks With Combined Switching Paradigm,False,set(),set(),agreement (not reviewed),True,False
+V310,DEEP LEARNING-BASED DETECTION OF INTRABONY AND FURCATION DEFECTS ON PERIAPICAL RADIOGRAPHS: SYSTEMATIC REVIEW,False,set(),{'Oral disorders'},author: upheld reference,False,False
+V311,Continuous detection and prediction model of bacteremia for in-patients: deep learning for time-series EHR data,True,set(),set(),agreement (not reviewed),False,False
+V312,Development and external validation of a non-invasive early gestational diabetes mellitus prediction model integrating social network variables: a machine learning-based prospective cohort study,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement (not reviewed),False,False
+V313,Artificial intelligence and machine learning in therapeutic drug monitoring: Revolutionizing dosing and clinical decision support,False,set(),set(),agreement (not reviewed),False,False
+V314,Automatic segmentation of retinal edema in optical coherence tomography based on deep neural networks,True,set(),{'Blindness and vision loss'},agreement (not reviewed),False,False
+V315,A Cross-Sectional Survey of Optometrists in Canada Regarding Referral Patterns and a Needs Assessment for an Artificial Intelligence Referral Screening Tool for Epiretinal Membrane,True,set(),{'Blindness and vision loss'},agreement (not reviewed),False,False
+V316,Identifying Melanoma Skin Disease Using Convolutional Neural Network DenseNet-121,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V317,Drug Repositioning for Coronavirus (COVID-19) using Different Deep Learning Architectures,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V318,Multimodal machine learning for risk-stratified bundled payments in spinal surgery,False,set(),set(),agreement (not reviewed),False,False
+V319,Artificial intelligence-based drug structure extraction and representation in chemistry documents,False,set(),set(),agreement (not reviewed),False,False
+V320,Revealing the mechanism of Chanling Gao in preventing and treating liver metastasis in colorectal cancer through integrated multi-omics and artificial intelligence,True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},agreement (not reviewed),False,False
+V321,Deep Learning-Based CT Image Characteristics and Postoperative Anal Function Restoration for Patients with Complex Anal Fistula,False,set(),set(),agreement (not reviewed),False,False
+V322,Identification of prognostic biomarkers associated with T and melanoma cell subpopulations in melanoma through integrating machine learning and multiomics,True,{'Malignant skin melanoma'},{'Malignant skin melanoma'},agreement (not reviewed),False,False
+V323,Development of a deep learning model for measuring sagittal parameters on cervical spine X-ray,True,set(),set(),author: upheld reference,False,False
+V324,P.005: What is the future role of artificial intelligence in transplant nursing?,False,set(),set(),agreement (not reviewed),False,False
+V325,Effect of slab thickness on pulmonary nodule detection using maximum intensity projection in a deep learning-based computer-aided detection system,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V326,Diagnosis of Malignant Endometrial Lesions from Ultrasound Radiomics Features and Clinical Variables Using Machine Learning Methods,True,{'Uterine cancer'},{'Uterine cancer'},agreement (not reviewed),False,False
+V327,Early Lung Cancer Detection using Radial Basis Function Neural Network(RBFNN),True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V328,Using Machine Learning to Estimate the Heterogeneous Effects of Livestock Transfers,False,set(),set(),agreement (not reviewed),True,False
+V329,Comparative Analysis of Machine Learning Algorithms for Breast Cancer Diagnosis,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V330,A Method for Assessing the Retention of Trace Elements in Human Body Using Neural Network Technology,False,set(),set(),agreement (not reviewed),False,False
+V331,Feasibility of intelligent drug control in the maintenance phase of general anesthesia based on convolutional neural network,False,set(),set(),agreement (not reviewed),False,False
+V332,Identifying disease-gene associations using a convolutional neural network-based model by embedding a biological knowledge graph with entity descriptions,False,set(),set(),agreement (not reviewed),False,False
+V333,A Lightweight Multi-Scale Dilated Convolutional Network for Retinal Disease Diagnosis Using Optical Coherence Tomography Images,True,set(),{'Blindness and vision loss'},agreement (not reviewed),False,False
+V334,Convolutional Framework for Accelerated Magnetic Resonance Imaging,False,set(),set(),agreement (not reviewed),False,False
+V335,"Artificial Intelligence in Higher Education during and After the COVID-19 Pandemic: Need, Transition and Transformation",True,{'COVID-19'},set(),author: upheld reference,True,False
+V336,Successful Development of a Natural Language Processing Algorithm for Pancreatic Neoplasms and Associated Histologic Features,False,set(),{'Pancreatic cancer'},author: upheld reference,False,False
+V337,A Lightweight Machine Learning Model for High Precision Gastrointestinal Stromal Tumors Identification,False,set(),set(),agreement (not reviewed),False,False
+V338,"A self-administered, artificial intelligence (AI) platform for cognitive assessment in multiple sclerosis (MS)",True,{'Multiple sclerosis'},{'Multiple sclerosis'},agreement (not reviewed),False,False
+V339,Strengthening deep-learning models for intracranial hemorrhage detection: strongly annotated computed tomography images and model ensembles,True,{'Stroke'},{'Stroke'},agreement (not reviewed),False,False
+V340,Machine learning algorithms to predict weight gain at discharge in neonatal intensive care unit: state of the art,True,{'Neonatal disorders'},{'Neonatal disorders'},agreement (not reviewed),False,False
+V341,"Abstract 12926: Using Natural Language Processing to Accurately Identify Aortic Stenosis in a Large, Integrated Healthcare Delivery System",False,set(),set(),author: upheld mapper,False,False
+V342,"Abstract B082: Early risk stratification of ER+/HER2– breast cancer patients using digital pathology and multi-task, weakly-supervised deep learning",True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V343,Deep Learning for Third Molar Segmentation: An Empirical Analysis on Dental Radiographs,False,set(),set(),author: upheld mapper,False,False
+V344,Deep Learning based DWT- Bi-LSTM Classifier for Enhanced Cardiovascular Arrhythmia Classification,True,set(),set(),author: upheld reference,False,False
+V345,The Impact of Convolutional Neural Network Parameters in the Binary Classification of Mammograms,False,set(),{'Breast cancer'},author: upheld reference,False,False
+V346,Characterization of Additively Manufactured Circular Disks Using Traditional Computed Tomography Volume Segmentation and Machine Learning Algorithms.,False,set(),set(),agreement (not reviewed),True,False
+V347,Risk Assessment of Liver Metastasis in Pancreatic Cancer Patients Using Multiple Models Based on Machine Learning: A Large Population-Based Study,True,{'Pancreatic cancer'},{'Pancreatic cancer'},agreement (not reviewed),False,False
+V348,The Identification of Gamma-Glutamyl Hydrolase in Uterine Corpus Endometrial Carcinoma: a Predictive Model and Machine Learning,True,{'Uterine cancer'},{'Uterine cancer'},agreement (not reviewed),False,False
+V349,Mo1176 DEVELOPMENT OF A MACHINE LEARNING (ML) BASED DECISION MAKING TOOL TO DETERMINE RISK AND TIMING OF RECURRENCE OF BARRETT'S ESOPHAGUS (BE) AFTER COMPLETE ERADICATION OF INTESTINAL METAPLASIA (CE-IM),False,set(),{'Upper digestive system diseases'},author: upheld reference,False,False
+V350,Extreme Learning Machine for Thyroid Nodule Classification with Graph Cluster Ant Colony Optimization Based Feature Selection,True,{'Thyroid cancer'},{'Thyroid cancer'},agreement (not reviewed),False,False
+V351,Mitigating synthetic T2-FLAIR artifacts in 2D MAGiC using keyhole and deep learning based image reconstruction,False,set(),set(),agreement (not reviewed),False,False
+V352,Patellar Tilt Calculation Utilizing Artificial Intelligence on CT Knee Imaging,False,set(),set(),agreement (not reviewed),False,False
+V353,Heart Disease Detection Using Machine Learning and Deep Learning,True,set(),set(),author: upheld reference,False,False
+V354,ARTIFICIAL INTELLIGENCE TO IMPROVE ACCURACY AND EFFICIENCY OF PRESCRIBING BETWEEN DOCTORS &amp; PHARMACISTS,False,set(),set(),agreement (not reviewed),False,False
+V355,Leveraging Explainable AI for Dementia Classification: A Machine Learning Approach,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V356,Actual Machine Learning of Self-Body Image for Object Manipulation and Posture Generation with Redundancy in Musculoskeletal Humanoid Shoulder Complex,False,set(),set(),agreement (not reviewed),True,False
+V357,SURVEY ON VARIOUS PREDICTION MODELS FOR SURVIVAL OF BREAST CANCER PATIENTS USING WARM BOOT RANDOM FOREST CLASSIFIER,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V358,A neural network model based on attention pooling and adaptive multi-level feature fusion for arrhythmia automatic detection,True,set(),set(),author: upheld reference,False,False
+V359,Malaria risk assessment in Indonesia: a machine and deep learning framework,True,{'Malaria'},{'Malaria'},agreement: spot-check confirmed,False,False
+V360,Weighting Information Sets with Siamese Neural Networks in Reconnaissance Blind Chess,False,set(),set(),agreement (not reviewed),True,False
+V361,Developing drought index–based forecasts for tropical climates using wavelet neural network: an application in Fiji,False,set(),set(),agreement (not reviewed),True,False
+V362,Identification of Potential Biomarkers for Breast Cancer through Machine Learning Approach,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V363,"Advances in Machine Learning and Deep Learning for Hormonal Disorder Diagnosis: an Exhaustive Review on PCOS, Thyroid, and Optimization Techniques",True,{'Gynecological diseases'},"{'Gynecological diseases', 'Endocrine, metabolic, blood, and immune disorders'}",author: upheld reference,False,False
+V364,Building a Machine Learning Model for Covid-19 Diagnosis Based on Symptoms,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V365,Posterior Urethral Valves Outcomes Prediction (PUVOP): a machine learning tool to predict clinically relevant outcomes in boys with posterior urethral valves,False,set(),{'Congenital birth defects'},author: upheld reference,False,False
+V366,Development of the new machine-learning approach in pipeline condition assessment prediction and optimizing rehabilitation strategies,False,set(),set(),agreement (not reviewed),True,False
+V367,ISQUA16-1878ARE STATISTICAL NATURAL LANGUAGE PROCESSING MODELS FOR PNEUMONIA SURVEILLANCE GENERALIZABLE ACROSS ACUTE CARE HOSPITALS?,True,{'Lower respiratory infections'},{'Lower respiratory infections'},agreement (not reviewed),False,False
+V368,Accurate detection of acute sleep deprivation using a metabolomic biomarker—A machine learning approach,False,set(),set(),agreement (not reviewed),False,False
+V369,"Klasifikasi Citra Mammogram Menggunakan Metode K-Means, GLCM, dan Support Vector Machine (SVM)",False,set(),{'Breast cancer'},author: upheld reference,False,False
+V370,Machine Learning and Chronic Kidney Disease: Towards Early Prediction and Diagnosis,True,{'Chronic kidney disease'},{'Chronic kidney disease'},agreement (not reviewed),False,False
+V371,Prevalence of Computer Vision Syndrome and Associated Factors among Instructors in Ethiopian Universities: A Web-Based Cross-Sectional Study,False,set(),set(),agreement (not reviewed),False,True
+V372,OHMBC: Optimized Hybrid deep learning Model for Classification of Breast Cancer,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V373,A comprehensive study on DNA based Security scheme Using Deep Learning in Healthcare,False,set(),set(),agreement (not reviewed),False,False
+V374,Comparative analysis of machine learning approaches to classify tumor mutation burden in lung adenocarcinoma using histopathology images,False,set(),"{'Tracheal, bronchus, and lung cancer'}",author: upheld reference,False,False
+V375,Application of machine learning risk prediction mathematical model in the diagnosis of Escherichia coli infection in patients with septic shock by cardiovascular color doppler ultrasound,True,set(),set(),agreement (not reviewed),False,False
+V376,Predicting Chronic Obstructive Pulmonary Disease from Chest X-Rays Using Deep Learning,True,{'Chronic obstructive pulmonary disease'},{'Chronic obstructive pulmonary disease'},agreement (not reviewed),False,False
+V377,Breathing-Based Authentication on Resource-Constrained IoT Devices using Recurrent Neural Networks,False,set(),set(),agreement (not reviewed),True,False
+V378,Interpretable Deep Transfer Learning Framework for Breast Cancer Histopathology Classification,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V379,Reducing subgroup differences in personnel selection through the application of machine learning,False,set(),set(),agreement (not reviewed),True,False
+V380,Forecasting care seekers satisfaction with telemedicine using machine learning and structural equation modeling,False,set(),set(),agreement (not reviewed),False,False
+V381,Designing an Automatic Sleep Staging System Using Deep Convolutional Neural Network Fed by Nonlinear Dynamic Transformation,False,set(),set(),agreement (not reviewed),False,False
+V382,Is Kinesio Taping to Generate Skin Convolutions Effective for Increasing Local Blood Circulation?,False,set(),set(),agreement (not reviewed),False,True
+V383,Evaluating Artificial Intelligence Responses to Public Health Questions,False,set(),set(),agreement (not reviewed),False,False
+V384,Diagnosing Musculoskeletal Disorders from Shoulder Radiographs Using Deep Learning Models,False,set(),set(),author: upheld mapper,False,False
+V385,Diabetic Retinopathy Recognition and Classification Using Transfer Learning Deep Neural Networks,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement: recoded by author rule,False,False
+V386,PO-669-03 MACHINE LEARNING BASED ONE-YEAR MORTALITY PREDICTION IN PATIENTS UNDERGOING PRIMARY PREVENTION CARDIOVERTER DEFIBRILLATOR IMPLANTATION: A RETROSPECTIVE COHORT STUDY,False,set(),set(),agreement (not reviewed),False,False
+V387,P-483 An artificial intelligence - based predictor of pregnancy success in patiens with recurrent pregnancy loss ( AI-PREGLOSS Study),False,set(),{'Maternal disorders'},author: upheld reference,False,False
+V388,Evaluating machine learning-enabled and multimodal data-driven exercise prescriptions for mental health: a randomized controlled trial protocol,False,set(),set(),agreement (not reviewed),False,False
+V389,Artificial Intelligence Policies in Higher Education: A Randomized Field Experiment,False,set(),set(),agreement (not reviewed),True,False
+V390,Automated Gleason Scoring and Tumor Quantification in Prostate Core Needle Biopsy Images Using Deep Neural Networks and Its Comparison with Pathologist-Based Assessment,False,set(),{'Prostate cancer'},author: upheld reference,False,False
+V391,Automated Left Atrial Segmentation from Magnetic Resonance Image Sequences Using Deep Convolutional Neural Network with Autoencoder,True,set(),set(),author: upheld reference,False,False
+V392,A Deep Learning Approach to Detect Breast Cancer Disease from Mammogram Images,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V393,Prediction of Drunk Drivers Patterns Using the Machine Learning CHAID Algorithm,False,set(),set(),author: upheld mapper,True,False
+V394,Machine learning-guided identification and simulation-based validation of potent JAK3 inhibitors for cancer therapy,False,set(),set(),agreement (not reviewed),False,False
+V395,A New Method Based on Deep Learning to Detect Lesions in Retinal Images using YOLOv5,True,set(),{'Blindness and vision loss'},agreement (not reviewed),False,False
+V396,Parkinson’s Disease Detection And Classification Of Stages From Drawing Patterns Using Deep Learning,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V397,The Future of Industry and Employment: COVID-19 Effects Exacerbate the March of Artificial Intelligence,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),True,False
+V398,"Healthcare Generative Artificial Intelligence Tools in Medical Diagnosis, Treatment, and Prognosis",False,set(),set(),agreement (not reviewed),False,False
+V399,Deep learning and hyperparameter optimization for assessing one’s eligibility for a subcutaneous implantable cardioverter-defibrillator,False,set(),set(),agreement (not reviewed),False,False
+V400,Deep Learning Vessel Segmentation for Microsurgical Free Tissue Transfer,False,set(),set(),agreement (not reviewed),False,False
+V401,A BEHAVIORAL APPROACH TO DETECT SOMNOLENCE OF CAB DRIVERS USING CONVOLUTIONAL NEURAL NETWORK,False,set(),set(),author: upheld mapper,True,False
+V402,The Role of Artificial Intelligence in Drug Discovery and Development,False,set(),set(),agreement (not reviewed),False,False
+V403,Deep learning radiomics based on multimodal imaging for distinguishing benign and malignant breast tumours,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V404,Dual energy CT image prediction on primary tumor of lung cancer for nodal metastasis using deep learning,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V405,Large-scale identification of patients with cerebral aneurysms using natural language processing,False,set(),{'Stroke'},author: upheld reference,False,False
+V406,Immune Microenvironment Characterization and Machine Learning-Guided Identification of Diagnostic Biomarkers for Ulcerative Colitis,True,{'Inflammatory bowel disease'},{'Inflammatory bowel disease'},agreement (not reviewed),False,False
+V407,DICE-Net: A Novel Convolution-Transformer Architecture for Alzheimer Detection in EEG Signals,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V408,Drug Repositioning for SARS-CoV-2 Based on Graph Neural Network,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V409,An artificial intelligence platform for predicting postoperative complications in metastatic spinal surgery: development and validation study,False,set(),set(),agreement (not reviewed),False,False
+V410,39fJ Analog Artificial Neural Network for Breast Cancer Classification in 65nm CMOS,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V411,Random forest differentiation of Escherichia coli in elderly sepsis using biomarkers and infectious sites,True,set(),set(),agreement (not reviewed),False,False
+V412,Arrhythmic Mitral Valve Prolapse Phenotype: An Unsupervised Machine-learning Analysis Using a Multi-center Registry,False,set(),set(),author: upheld mapper,False,False
+V413,Diagnosing Prostate Cancer by Random Forest Algorithm Along with Non-Radiological Data,True,{'Prostate cancer'},{'Prostate cancer'},agreement (not reviewed),False,False
+V414,Development of a Multivariable Machine Learning Model for the Prediction of Postoperative Ileus After Radical Cystectomy,False,set(),{'Bladder cancer'},author: upheld reference,False,False
+V415,Knowledge based Expert System for Predicting Diabetic Retinopathy using Machine Learning Algorithms,True,{'Diabetes mellitus'},{'Diabetes mellitus'},agreement: recoded by author rule,False,False
+V416,Training for Pediatric Sepsis-A Medical Education Perspective and Potential Role of Artificial Intelligence.,True,set(),set(),agreement (not reviewed),False,False
+V417,Clinical Performance Evaluation of an Artificial Intelligence-Powered Amyloid Brain PET Quantification Method,False,set(),"{""Alzheimer's disease and other dementias""}",author: upheld reference,False,False
+V418,The use of Artificial Neural Networks in the diagnosis of manageable factors on Brazilian Primary Health Care,False,set(),set(),agreement (not reviewed),False,False
+V419,PREDIKSI PENYAKIT JANTUNG MENGGUNAKAN SUPPORT VECTOR MACHINE DAN PYTHON PADA BASIS DATA PASIEN DI CLEVELAND,False,set(),set(),agreement (not reviewed),False,False
+V420,Leveraging behavioral science and artificial intelligence to support mental health in the workplace: a pilot study,False,set(),set(),agreement (not reviewed),False,False
+V421,Classification of Interstitial lung disease patterns in CT images using convolutional neural network,True,{'Other chronic respiratory diseases'},set(),author: other,False,False
+V422,A Study on the Correlation Between Age-Related Macular Degeneration and Alzheimer's Disease Based on the Application of Artificial Neural Network,True,"{'Blindness and vision loss', ""Alzheimer's disease and other dementias""}","{'Blindness and vision loss', ""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V423,Machine Learning to Aid in the Process of Disease Detection and Management in Soilless Farming,False,set(),set(),agreement (not reviewed),True,False
+V424,Analysis and detection of COVID-19 cases on chest X-ray images using a novel architecture self-development deep-learning,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V425,Relapse and Mortality Prediction of Acute Myeloid Leukemia Patients Using Deep Bidirectional Long Short-Term Memory-Deep Neural Network Architecture,True,{'Leukemia'},{'Leukemia'},agreement (not reviewed),False,False
+V426,Hybrid Transformer-CNN Model for Multi-View Cataract Grading and Severity Interpretation in Geriatric Patients,True,{'Blindness and vision loss'},{'Blindness and vision loss'},agreement (not reviewed),False,False
+V427,Normalization of photoplethysmography using deep neural networks for individual and group comparison,False,set(),set(),agreement (not reviewed),False,False
+V428,A combined drought monitoring index based on multi-sensor remote sensing data and machine learning,False,set(),set(),agreement (not reviewed),True,False
+V429,D125. Automated Pain Sketch Classification for Lower Extremity Amputees Using Computer Vision and Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V430,Evaluation of Machine Learning Models for Aqueous Solubility Prediction in Drug Discovery,False,set(),set(),agreement (not reviewed),False,False
+V431,The Utility of Artificial Intelligence in Dentistry: Advancing Frontiers,False,set(),set(),agreement (not reviewed),False,False
+V432,Advanced Obstacle Avoidance in Walking Aids: Overcoming the Challenges of Low-Lying Obstacles with Deep Learning,True,set(),set(),author: upheld reference,False,False
+V433,Diagnostic accuracy of artificial intelligence-aided capsule endoscopy (TOP100) in overt small bowel bleeding,False,set(),set(),agreement (not reviewed),False,False
+V434,PERSONAL HEALTHCARE SYSTEM BASED ON ARTIFICIAL INTELLIGENCE,False,set(),set(),agreement (not reviewed),False,False
+V435,Abstract P6-02-19: Machine learning based analysis of CT radiomics for the simultaneous indeterminate pulmonary nodules of breast cancer,True,"{'Tracheal, bronchus, and lung cancer', 'Breast cancer'}","{'Tracheal, bronchus, and lung cancer', 'Breast cancer'}",agreement (not reviewed),False,False
+V436,Code-free machine learning for classification of central nervous system histopathology images,False,set(),set(),agreement (not reviewed),False,False
+V437,Machine learning approaches for predicting breast cancer recurrence using clinical and histopathological data,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V438,Detection of COVID-19 from Chest X-Ray Images Using Convolutional Neural Networks,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V439,Performance evaluation of machine learning techniques for heart disease prediction: An overview,True,set(),set(),author: upheld reference,False,False
+V440,Role of Artificial Intelligence (AI) in physiotherapy,False,set(),set(),agreement (not reviewed),False,False
+V441,Abstract A029: Validation of a Deep Learning Serial Computed Tomography Response Biomarker for Predicting Overall Survival in Metastatic Kidney Cancer Treated with Immune Checkpoint Inhibitors,True,{'Kidney cancer'},{'Kidney cancer'},agreement (not reviewed),False,False
+V442,MVCT image enhancement using reference-based encoder–decoder convolutional neural network,False,set(),set(),agreement (not reviewed),False,False
+V443,MP33-18 A MACHINE LEARNING MODEL TO MAXIMIZE EFFICIENCY AND “FACE TIME” IN AMBULATORY CLINICS,False,set(),set(),agreement (not reviewed),False,False
+V444,Optimized generative adversarial network based breast cancer diagnosis with wavelet and texture features,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V445,Machine learning based structural health monitoring of bridge using k-means clustering algorithm in python,False,set(),set(),agreement (not reviewed),True,False
+V446,PFC neuromodulation with theta burst stimulation to impact behavior and neural network activity in schizophrenia and bipolar disorder,True,"{'Bipolar disorder', 'Schizophrenia'}","{'Schizophrenia', 'Bipolar disorder'}",agreement (not reviewed),False,True
+V447,Real-world data on the clinical utility of a novel artificial intelligence-based computational method to support treatment decisions in gastrointestinal cancers.,False,set(),set(),agreement (not reviewed),False,False
+V448,Heart Beat Classification Method based on Random Forest Algorithm,False,set(),set(),agreement (not reviewed),False,False
+V449,Current situation and prospect of artificial intelligence application in endoscopic diagnosis of<i>Helicobacter pylori</i>infection,True,{'Upper digestive system diseases'},{'Upper digestive system diseases'},agreement (not reviewed),False,False
+V450,Using machine learning and surface reconstruction to accurately differentiate different trajectories of mood and energy dysregulation in youth,False,set(),set(),author: upheld mapper,False,False
+V451,Ultrasonographic Applications of Novel Technologies and Artificial Intelligence in Critically Ill Patients,False,set(),set(),agreement (not reviewed),False,False
+V452,Low-Lying Excited States in Even-Even Nuclei from Artificial Intelligence Methods,False,set(),set(),agreement (not reviewed),True,False
+V453,Diabetic Macular Edema Grading by Using Deep Learning Algorithms,True,{'Diabetes mellitus'},{'Diabetes mellitus'},author: upheld mapper,False,False
+V454,IoT-Enabled Brain Health Monitoring for Clinical Diagnosis Using Recurrent Neural Networks,False,set(),set(),agreement (not reviewed),False,False
+V455,A Comparative Analysis of Machine Learning Techniques and Explainable AI on Voice Biomarkers for Effective Parkinson’s Disease Prediction,True,"{""Parkinson's disease""}","{""Parkinson's disease""}",agreement (not reviewed),False,False
+V456,Fully Automatic Quantitative Measurement of 18F-FDG PET/CT in Thymic Epithelial Tumors Using a Convolutional Neural Network,False,set(),set(),agreement (not reviewed),False,False
+V457,Unfolding the dynamics of driving behavior: a machine learning analysis from Germany and Belgium,False,set(),set(),author: upheld mapper,True,False
+V458,Diabetes Prediction using Machine Learning,False,set(),{'Diabetes mellitus'},author: upheld reference,False,False
+V459,Deep learning methods for cancer recognition,False,set(),set(),agreement (not reviewed),False,False
+V460,Retracted: Utilizing Deep Learning in Pre-Clinical and Clinical Diagnosis of Peripheral Neuropathies,False,set(),set(),agreement (not reviewed),False,False
+V461,Analysis of Life Expectancy Rate Post Lung Surgery Using Machine Learning,False,set(),set(),author: upheld mapper,False,False
+V462,Deep learning-based virtual H&amp; E staining from label-free autofluorescence lifetime images,False,set(),set(),agreement (not reviewed),False,False
+V463,Assessing the Quality and Readability of Online Patient Information: ENT UK Patient Information e-Leaflets versus Responses by a Generative Artificial Intelligence,False,set(),set(),agreement (not reviewed),False,False
+V464,Lung Tumor Segmentation Using Marker-Controlled Watershed and Support Vector Machine,True,"{'Tracheal, bronchus, and lung cancer'}","{'Tracheal, bronchus, and lung cancer'}",agreement (not reviewed),False,False
+V465,Multi-Class Classification of Skin Cancer Images Using a Deep Learning-Based Convolutional Neural Network (CNN),True,set(),set(),agreement: recoded by author rule,False,False
+V466,3195eP A deep learning approach for mammography analysis: Enhancing breast cancer diagnosis with convolutional neural networks,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V467,Determinants of Intention to Use Artificial Intelligence-Based Diagnosis Support System Among Prospective Physicians,False,set(),set(),agreement (not reviewed),False,False
+V468,Real-Time Face Mask Detection Using Deep Learning Algorithm Over Images During Covid 19 Pandemic,True,{'COVID-19'},{'COVID-19'},agreement: spot-check confirmed,False,False
+V469,Non-invasive blood pressure estimation from photoplethysmography signals using artificial neural networks,True,{'Hypertensive heart disease'},set(),author: upheld reference,False,False
+V470,"Enhancing PI3Kγ inhibitor discovery: a machine learning-based virtual screening approach integrating pharmacophores, docking, and molecular descriptors",False,set(),set(),agreement (not reviewed),False,False
+V471,Retrospective Motion Correction in Multishot MRI using Generative Adversarial Network,False,set(),set(),agreement (not reviewed),False,False
+V472,MTMC-AUR2CNet: Multi-textural multi-class attention recurrent residual convolutional neural network for COVID-19 classification using chest X-ray images,True,{'COVID-19'},{'COVID-19'},agreement: spot-check confirmed,False,False
+V473,Deep convolution neural network for accurate diagnosis of glaucoma using digital fundus images,True,{'Blindness and vision loss'},{'Blindness and vision loss'},agreement (not reviewed),False,False
+V474,An Intelligent Analysis and Prediction of Employee Attrition Rate in Healthcare Using Machine Learning Techniques,False,set(),set(),agreement (not reviewed),False,False
+V475,MobileNetV1-Inspired Deep Learning Framework for Early Detection and Staging of Alzheimer’s Disease Using MRI &lt;b&gt;&lt;/b&gt;,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement (not reviewed),False,False
+V476,Machine Learning Algorithms for Disease Prediction Analysis,False,set(),set(),agreement (not reviewed),False,False
+V477,Multimodal survival prediction in advanced pancreatic cancer using machine learning,True,{'Pancreatic cancer'},{'Pancreatic cancer'},agreement (not reviewed),False,False
+V478,An Automatic Bleeding-Rank System for Transurethral Resection of the Prostate Surgery Videos Using Machine Learning,False,set(),set(),agreement (not reviewed),False,False
+V479,COVID-19 Detection Systems Based on Speech and Image Data Using Deep Learning Algorithms,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V480,A novel method to detect cyber-attacks in IoT/IIoT devices on the modbus protocol using deep learning,False,set(),set(),agreement (not reviewed),True,False
+V481,Advancements In Artificial Intelligence And Machine Learning For Early Cardiovascular Risk Prediction And Diagnosis,False,set(),set(),agreement (not reviewed),False,False
+V482,Comparison of deep learning architectures for colon cancer mutation detection,True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},agreement (not reviewed),False,False
+V483,Deep learning-based breast cancer disease prediction framework for medical industries,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V484,Quantification of globotriaosylceramide (GL3) in peritubular capillary endothelial cells (PTCEC) in kidney biopsies from patients with Fabry disease using machine learning,False,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",author: upheld reference,False,False
+V485,Breast cancer detection using machine learning approaches: a comparative study,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V486,Symmetry-Aware Deep Learning for Cerebral Ventricle Segmentation With Intra-Ventricular Hemorrhage,False,set(),set(),agreement (not reviewed),False,False
+V487,Construct validation of machine learning models for predicting surgical site infection risk following ankle fracture surgery,True,set(),set(),author: upheld reference,False,False
+V488,A metabolite‐based machine learning approach to diagnose Alzheimer‐type dementia in blood: Results from the European Medical Information Framework for Alzheimer disease biomarker discovery cohort,True,"{""Alzheimer's disease and other dementias""}","{""Alzheimer's disease and other dementias""}",agreement: spot-check confirmed,False,False
+V489,"Explainable time-series deep learning models for the prediction of mortality, prolonged length of stay and 30-day readmission in intensive care patients",False,set(),set(),agreement: spot-check confirmed,False,False
+V490,Neural Network Analysis of Crystalluria Content to Predict Urinary Stone Type,False,set(),{'Urinary diseases and male infertility'},author: upheld reference,False,False
+V491,Keratoconus detection using deep learning of colour-coded maps with anterior segment optical coherence tomography: a diagnostic accuracy study,False,set(),{'Blindness and vision loss'},author: upheld reference,False,False
+V492,Machine learning reduced workload for the Cochrane COVID-19 Study Register: development and evaluation of the Cochrane COVID-19 Study Classifier,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False
+V493,Study on Brain Tumor Classification Through MRI Images Using a Deep Convolutional Neural Network,True,{'Brain and central nervous system cancer'},{'Brain and central nervous system cancer'},agreement (not reviewed),False,False
+V494,Identification of Psoriasis by Images Using Convolutional Neural Networks,True,{'Psoriasis'},{'Psoriasis'},agreement (not reviewed),False,False
+V495,A deep learning radiomics model for preoperative grading in meningioma,True,set(),set(),author: upheld reference,False,False
+V496,A Deep Learning Approach for Detecting Colorectal Cancer via Raman Spectra,True,{'Colon and rectum cancer'},{'Colon and rectum cancer'},agreement (not reviewed),False,False
+V497,ResNet-101 Empowered Deep Learning for Breast Cancer Ultrasound Image Classification,True,{'Breast cancer'},{'Breast cancer'},agreement (not reviewed),False,False
+V498,Construction of a Standard Dataset for Liver Tumors for Testing the Performance and Safety of Artificial Intelligence-Based Clinical Decision Support Systems,True,{'Liver cancer'},{'Liver cancer'},agreement (not reviewed),False,False
+V499,Within the Lack of Chest COVID-19 X-ray Dataset: A Novel Detection Model Based on GAN and Deep Transfer Learning,True,{'COVID-19'},{'COVID-19'},agreement (not reviewed),False,False

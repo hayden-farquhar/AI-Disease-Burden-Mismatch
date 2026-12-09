@@ -1,0 +1,116 @@
+cause_name,level1,level2
+Diarrheal diseases,"Communicable, maternal, neonatal, and nutritional diseases",Enteric infections
+Typhoid and paratyphoid,"Communicable, maternal, neonatal, and nutritional diseases",Enteric infections
+HIV/AIDS,"Communicable, maternal, neonatal, and nutritional diseases",HIV/AIDS and sexually transmitted infections
+Sexually transmitted infections excluding HIV,"Communicable, maternal, neonatal, and nutritional diseases",HIV/AIDS and sexually transmitted infections
+Maternal disorders,"Communicable, maternal, neonatal, and nutritional diseases",Maternal and neonatal disorders
+Neonatal disorders,"Communicable, maternal, neonatal, and nutritional diseases",Maternal and neonatal disorders
+Chagas disease,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Dengue,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Intestinal nematode infections,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Leishmaniasis,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Leprosy,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Lymphatic filariasis,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Malaria,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Onchocerciasis,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Rabies,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Schistosomiasis,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Trachoma,"Communicable, maternal, neonatal, and nutritional diseases",Neglected tropical diseases and malaria
+Dietary iron deficiency,"Communicable, maternal, neonatal, and nutritional diseases",Nutritional deficiencies
+Protein-energy malnutrition,"Communicable, maternal, neonatal, and nutritional diseases",Nutritional deficiencies
+Vitamin A deficiency,"Communicable, maternal, neonatal, and nutritional diseases",Nutritional deficiencies
+Acute hepatitis,"Communicable, maternal, neonatal, and nutritional diseases",Other infectious diseases
+Encephalitis,"Communicable, maternal, neonatal, and nutritional diseases",Other infectious diseases
+Meningitis,"Communicable, maternal, neonatal, and nutritional diseases",Other infectious diseases
+COVID-19,"Communicable, maternal, neonatal, and nutritional diseases",Respiratory infections and tuberculosis
+Lower respiratory infections,"Communicable, maternal, neonatal, and nutritional diseases",Respiratory infections and tuberculosis
+Tuberculosis,"Communicable, maternal, neonatal, and nutritional diseases",Respiratory infections and tuberculosis
+Upper respiratory infections,"Communicable, maternal, neonatal, and nutritional diseases",Respiratory infections and tuberculosis
+Conflict and terrorism,Injuries,Self-harm and interpersonal violence
+Interpersonal violence,Injuries,Self-harm and interpersonal violence
+Self-harm,Injuries,Self-harm and interpersonal violence
+Road injuries,Injuries,Transport injuries
+Drowning,Injuries,Unintentional injuries
+Falls,Injuries,Unintentional injuries
+"Fire, heat, and hot substances",Injuries,Unintentional injuries
+Poisonings,Injuries,Unintentional injuries
+Aortic aneurysm,Non-communicable diseases,Cardiovascular diseases
+Atrial fibrillation and flutter,Non-communicable diseases,Cardiovascular diseases
+Cardiomyopathy and myocarditis,Non-communicable diseases,Cardiovascular diseases
+Endocarditis,Non-communicable diseases,Cardiovascular diseases
+Hypertensive heart disease,Non-communicable diseases,Cardiovascular diseases
+Ischemic heart disease,Non-communicable diseases,Cardiovascular diseases
+Other cardiovascular and circulatory diseases,Non-communicable diseases,Cardiovascular diseases
+Rheumatic heart disease,Non-communicable diseases,Cardiovascular diseases
+Stroke,Non-communicable diseases,Cardiovascular diseases
+Asthma,Non-communicable diseases,Chronic respiratory diseases
+Chronic obstructive pulmonary disease,Non-communicable diseases,Chronic respiratory diseases
+Other chronic respiratory diseases,Non-communicable diseases,Chronic respiratory diseases
+Chronic kidney disease,Non-communicable diseases,Diabetes and kidney diseases
+Diabetes mellitus,Non-communicable diseases,Diabetes and kidney diseases
+Appendicitis,Non-communicable diseases,Digestive diseases
+Cirrhosis and other chronic liver diseases,Non-communicable diseases,Digestive diseases
+Gallbladder and biliary diseases,Non-communicable diseases,Digestive diseases
+Inflammatory bowel disease,Non-communicable diseases,Digestive diseases
+Pancreatitis,Non-communicable diseases,Digestive diseases
+Upper digestive system diseases,Non-communicable diseases,Digestive diseases
+Anxiety disorders,Non-communicable diseases,Mental disorders
+Attention-deficit/hyperactivity disorder,Non-communicable diseases,Mental disorders
+Autism spectrum disorders,Non-communicable diseases,Mental disorders
+Bipolar disorder,Non-communicable diseases,Mental disorders
+Conduct disorder,Non-communicable diseases,Mental disorders
+Depressive disorders,Non-communicable diseases,Mental disorders
+Eating disorders,Non-communicable diseases,Mental disorders
+Idiopathic developmental intellectual disability,Non-communicable diseases,Mental disorders
+Schizophrenia,Non-communicable diseases,Mental disorders
+Gout,Non-communicable diseases,Musculoskeletal disorders
+Low back pain,Non-communicable diseases,Musculoskeletal disorders
+Neck pain,Non-communicable diseases,Musculoskeletal disorders
+Osteoarthritis,Non-communicable diseases,Musculoskeletal disorders
+Other musculoskeletal disorders,Non-communicable diseases,Musculoskeletal disorders
+Rheumatoid arthritis,Non-communicable diseases,Musculoskeletal disorders
+Bladder cancer,Non-communicable diseases,Neoplasms
+Brain and central nervous system cancer,Non-communicable diseases,Neoplasms
+Breast cancer,Non-communicable diseases,Neoplasms
+Cervical cancer,Non-communicable diseases,Neoplasms
+Colon and rectum cancer,Non-communicable diseases,Neoplasms
+Esophageal cancer,Non-communicable diseases,Neoplasms
+Gallbladder and biliary tract cancer,Non-communicable diseases,Neoplasms
+Hodgkin lymphoma,Non-communicable diseases,Neoplasms
+Kidney cancer,Non-communicable diseases,Neoplasms
+Larynx cancer,Non-communicable diseases,Neoplasms
+Leukemia,Non-communicable diseases,Neoplasms
+Lip and oral cavity cancer,Non-communicable diseases,Neoplasms
+Liver cancer,Non-communicable diseases,Neoplasms
+Malignant skin melanoma,Non-communicable diseases,Neoplasms
+Mesothelioma,Non-communicable diseases,Neoplasms
+Multiple myeloma,Non-communicable diseases,Neoplasms
+Nasopharynx cancer,Non-communicable diseases,Neoplasms
+Non-Hodgkin lymphoma,Non-communicable diseases,Neoplasms
+Ovarian cancer,Non-communicable diseases,Neoplasms
+Pancreatic cancer,Non-communicable diseases,Neoplasms
+Prostate cancer,Non-communicable diseases,Neoplasms
+Stomach cancer,Non-communicable diseases,Neoplasms
+Testicular cancer,Non-communicable diseases,Neoplasms
+Thyroid cancer,Non-communicable diseases,Neoplasms
+"Tracheal, bronchus, and lung cancer",Non-communicable diseases,Neoplasms
+Uterine cancer,Non-communicable diseases,Neoplasms
+Alzheimer's disease and other dementias,Non-communicable diseases,Neurological disorders
+Headache disorders,Non-communicable diseases,Neurological disorders
+Idiopathic epilepsy,Non-communicable diseases,Neurological disorders
+Motor neuron disease,Non-communicable diseases,Neurological disorders
+Multiple sclerosis,Non-communicable diseases,Neurological disorders
+Parkinson's disease,Non-communicable diseases,Neurological disorders
+Oral disorders,Non-communicable diseases,Oral disorders
+Congenital birth defects,Non-communicable diseases,Other non-communicable diseases
+"Endocrine, metabolic, blood, and immune disorders",Non-communicable diseases,Other non-communicable diseases
+Gynecological diseases,Non-communicable diseases,Other non-communicable diseases
+Hemoglobinopathies and hemolytic anemias,Non-communicable diseases,Other non-communicable diseases
+Urinary diseases and male infertility,Non-communicable diseases,Other non-communicable diseases
+Age-related and other hearing loss,Non-communicable diseases,Sense organ diseases
+Blindness and vision loss,Non-communicable diseases,Sense organ diseases
+Acne vulgaris,Non-communicable diseases,Skin and subcutaneous diseases
+Dermatitis,Non-communicable diseases,Skin and subcutaneous diseases
+Psoriasis,Non-communicable diseases,Skin and subcutaneous diseases
+Alcohol use disorders,Non-communicable diseases,Substance use disorders
+Drug use disorders,Non-communicable diseases,Substance use disorders

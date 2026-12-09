@@ -1,0 +1,14 @@
+,0
+n_mapped_scored,199
+precision_strict,0.874
+precision_strict_ci,"(np.float64(0.821), np.float64(0.913))"
+precision_lenient,0.905
+precision_lenient_ci,"(np.float64(0.856), np.float64(0.938))"
+precision_strict_unambiguous,0.911
+unmapped_with_cause,45
+recall_weighted,0.71
+f1_strict,0.784
+nonmed_in_sample,36
+not_ai_in_sample,4
+recall_by_level1,"[('Communicable, maternal, neonatal, and nutritional diseases', 32, 2, np.float64(0.911)), ('Injuries', 1, 3, np.float64(0.176)), ('Non-communicable diseases', 152, 40, np.float64(0.694))]"
+n_disagreements,72

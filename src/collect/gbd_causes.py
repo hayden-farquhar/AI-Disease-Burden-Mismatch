@@ -24,7 +24,8 @@ GBD_CAUSE_DICTIONARY = {
 
     # --- HIV/AIDS and STIs ---
     "HIV/AIDS": {
-        "search_terms": ["hiv", "human immunodeficiency virus", "aids", "antiretroviral"],
+        "search_terms": ["hiv", "human immunodeficiency virus", "acquired immunodeficiency",
+                         "antiretroviral"],  # upper-case AIDS matched case-sensitively in disease_mapper
         "level2": "HIV/AIDS and sexually transmitted infections",
         "level1": COMMUNICABLE,
     },
@@ -261,7 +262,7 @@ GBD_CAUSE_DICTIONARY = {
     },
     "Brain and central nervous system cancer": {
         "search_terms": ["brain tumor", "brain tumour", "brain cancer", "glioma",
-                         "glioblastoma", "brain neoplasm", "meningioma",
+                         "glioblastoma", "brain neoplasm",  # meningioma removed 2026-12-06 (not GBD brain cancer)
                          "brain metastas"],
         "level2": "Neoplasms",
         "level1": NCD,
@@ -290,8 +291,7 @@ GBD_CAUSE_DICTIONARY = {
         "level1": NCD,
     },
     "Malignant skin melanoma": {
-        "search_terms": ["melanoma", "skin cancer", "skin lesion", "dermoscop",
-                         "pigmented lesion"],
+        "search_terms": ["melanoma"],  # 2026-12-06: generic skin cancer/lesion terms removed (coding rules R2/R3)
         "level2": "Neoplasms",
         "level1": NCD,
     },
@@ -581,13 +581,12 @@ GBD_CAUSE_DICTIONARY = {
 
     # --- Musculoskeletal disorders ---
     "Low back pain": {
-        "search_terms": ["low back pain", "lower back pain", "lumbar pain",
-                         "lumbar spine"],
+        "search_terms": ["low back pain", "lower back pain", "lumbar pain"],
         "level2": "Musculoskeletal disorders",
         "level1": NCD,
     },
     "Neck pain": {
-        "search_terms": ["neck pain", "cervical pain", "cervical spine"],
+        "search_terms": ["neck pain", "cervical pain"],
         "level2": "Musculoskeletal disorders",
         "level1": NCD,
     },
@@ -649,7 +648,8 @@ GBD_CAUSE_DICTIONARY = {
         "level1": NCD,
     },
     "Diabetic retinopathy": {
-        "search_terms": ["diabetic retinopathy", "retinal"],
+        "search_terms": ["diabetic retinopathy", "diabetic macular edema",
+                         "diabetic macular oedema"],  # coded to Diabetes mellitus (GBD sequela); generic "retinal" removed
         "level2": "Sense organ diseases",
         "level1": NCD,
     },
@@ -749,12 +749,8 @@ GBD_CAUSE_DICTIONARY = {
         "level1": INJURIES,
     },
 
-    # --- Sepsis (cross-cutting) ---
-    "Sepsis": {
-        "search_terms": ["sepsis", "septic shock", "bacteremia", "bloodstream infection"],
-        "level2": "Other infectious diseases",
-        "level1": COMMUNICABLE,
-    },
+    # Sepsis entry removed 2026-12-07: sepsis is not a GBD Level 3 cause and the coding rules
+    # assign it no cause (see validation/holdout/PROTOCOL.md, note 1).
 }
 
 

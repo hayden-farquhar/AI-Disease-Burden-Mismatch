@@ -1,0 +1,400 @@
+H000|NONE|nonmed
+H001|Oral disorders|
+H002|Prostate cancer|
+H003|Liver cancer|ambig: liver tumour may include benign lesions
+H004|Alcohol use disorders|
+H005|NONE|nonmed
+H006|NONE|ambig: arthroplasty planning, indication not named
+H007|NONE|nonmed
+H008|NONE|ambig: veterinary parasitology
+H009|NONE|
+H010|Cirrhosis and other chronic liver diseases|
+H011|Non-Hodgkin lymphoma|ambig: HIV-associated lymphoma, HIV possibly also coded
+H012|NONE|
+H013|Urinary diseases and male infertility|
+H014|Inflammatory bowel disease|
+H015|Prostate cancer|
+H016|Attention-deficit/hyperactivity disorder|
+H017|COVID-19|
+H018|Cirrhosis and other chronic liver diseases|
+H019|Breast cancer|
+H020|Chronic obstructive pulmonary disease|
+H021|Breast cancer|
+H022|Parkinson's disease|
+H023|Blindness and vision loss|
+H024|Bladder cancer|
+H025|Colon and rectum cancer|
+H026|Diabetes mellitus|ambig: hyperglycaemia, diabetes not named
+H027|Prostate cancer|
+H028|NONE|
+H029|NONE|
+H030|Brain and central nervous system cancer|
+H031|Tracheal, bronchus, and lung cancer|
+H032|NONE|
+H033|NONE|nonmed
+H034|NONE|
+H035|Asthma|
+H036|NONE|
+H037|Urinary diseases and male infertility|
+H038|Hemoglobinopathies and hemolytic anemias|
+H039|NONE|
+H040|NONE|
+H041|NONE|nonmed
+H042|NONE|
+H043|NONE|
+H044|Prostate cancer|
+H045|Stomach cancer|
+H046|Interpersonal violence|ambig: violence risk, not injury outcome
+H047|NONE|ambig: spinal cord injury, external cause not stated
+H048|NONE|
+H049|Blindness and vision loss|ambig: MIGS implies glaucoma surgery
+H050|NONE|
+H051|NONE|
+H052|Leukemia|
+H053|NONE|ambig: generic hepatic disease
+H054|Endocrine, metabolic, blood, and immune disorders|
+H055|Chronic kidney disease|
+H056|Depressive disorders|
+H057|NONE|nonmed
+H058|NONE|nonmed
+H059|Stroke|
+H060|NONE|
+H061|Urinary diseases and male infertility|
+H062|Bladder cancer|
+H063|Blindness and vision loss|
+H064|Dermatitis|
+H065|NONE|nonmed
+H066|Esophageal cancer|
+H067|NONE|
+H068|NONE|
+H069|NONE|ambig: uveal melanoma is not skin melanoma
+H070|NONE|
+H071|Colon and rectum cancer|
+H072|Stroke|
+H073|Leukemia|
+H074|NONE|
+H075|HIV/AIDS|ambig: drug quantification rather than patients
+H076|NONE|
+H077|NONE|nonmed
+H078|NONE|
+H079|Diabetes mellitus|
+H080|NONE|
+H081|Other chronic respiratory diseases|not AI
+H082|Blindness and vision loss|not AI; ambig: computer vision syndrome as eye condition
+H083|Endocrine, metabolic, blood, and immune disorders|
+H084|Congenital birth defects|ambig: VUR could be urinary diseases
+H085|Prostate cancer|
+H086|COVID-19|
+H087|Ischemic heart disease|
+H088|Thyroid cancer|ambig: thyroid nodules largely benign
+H089|Esophageal cancer|
+H090|NONE|
+H091|NONE|
+H092|Non-Hodgkin lymphoma|ambig: lymphoma type not fully specified
+H093|NONE|ambig: pregnancy care, no disorder
+H094|COVID-19|
+H095|Tracheal, bronchus, and lung cancer|
+H096|Breast cancer|
+H097|NONE|
+H098|Multiple sclerosis|
+H099|NONE|nonmed
+H100|Other cardiovascular and circulatory diseases|
+H101|Breast cancer|
+H102|NONE|ambig: knee injury, external cause not stated
+H103|NONE|nonmed
+H104|Breast cancer|
+H105|NONE|ambig: traumatic brain injury, external cause not stated
+H106|NONE|nonmed
+H107|NONE|
+H108|Rheumatoid arthritis|
+H109|NONE|
+H110|NONE|ambig: osteosarcoma not a listed cause
+H111|Tracheal, bronchus, and lung cancer|ambig: nodule detection, malignancy not stated
+H112|COVID-19|ambig: drug design, no patients
+H113|NONE|
+H114|NONE|
+H115|NONE|
+H116|Asthma|
+H117|NONE|ambig: ground-glass opacity is a finding
+H118|Blindness and vision loss|
+H119|NONE|ambig: ventricular tachycardia in generic structural heart disease
+H120|Prostate cancer|
+H121|COVID-19|
+H122|Alzheimer's disease and other dementias|
+H123|NONE|nonmed
+H124|NONE|
+H125|NONE|nonmed
+H126|Parkinson's disease|
+H127|Blindness and vision loss|
+H128|Ischemic heart disease|
+H129|NONE|nonmed
+H130|NONE|ambig: hypertension is a risk factor, not a cause
+H131|NONE|
+H132|Schizophrenia|
+H133|NONE|ambig: perfusion MRI technique, ischaemia implied
+H134|COVID-19|
+H135|Idiopathic epilepsy|
+H136|Diabetes mellitus|ambig: glucose monitoring, diabetes not named
+H137|Cirrhosis and other chronic liver diseases|
+H138|NONE|
+H139|Chronic kidney disease|
+H140|Alzheimer's disease and other dementias|
+H141|NONE|
+H142|COVID-19|
+H143|Breast cancer|
+H144|Chronic kidney disease|
+H145|COVID-19|
+H146|NONE|ambig: generic kidney diseases
+H147|NONE|
+H148|COVID-19|
+H149|NONE|
+H150|Drug use disorders|ambig: opioid poisoning could be Poisonings
+H151|NONE|
+H152|COVID-19|
+H153|Ischemic heart disease|
+H154|Gynecological diseases|
+H155|NONE|
+H156|Diabetes mellitus|
+H157|Nasopharynx cancer|
+H158|NONE|
+H159|Tracheal, bronchus, and lung cancer;Other chronic respiratory diseases|
+H160|NONE|
+H161|NONE|nonmed
+H162|NONE|
+H163|COVID-19|
+H164|Dengue|
+H165|Parkinson's disease|
+H166|NONE|
+H167|NONE|
+H168|Esophageal cancer|
+H169|Leukemia|
+H170|Malaria|
+H171|Alzheimer's disease and other dementias|
+H172|NONE|
+H173|Diabetes mellitus|
+H174|Tracheal, bronchus, and lung cancer;Breast cancer|
+H175|NONE|
+H176|NONE|nonmed
+H177|COVID-19|
+H178|NONE|ambig: osteoporosis is a GBD risk factor, not a cause
+H179|Urinary diseases and male infertility|
+H180|NONE|
+H181|Breast cancer|
+H182|Gout;Chronic kidney disease|ambig: renal injury may be acute
+H183|Other cardiovascular and circulatory diseases|
+H184|NONE|
+H185|NONE|
+H186|Bladder cancer|
+H187|Neonatal disorders|
+H188|COVID-19;Stroke|
+H189|NONE|
+H190|NONE|
+H191|Chronic kidney disease|
+H192|COVID-19|
+H193|NONE|
+H194|Stroke|
+H195|Alzheimer's disease and other dementias|
+H196|Breast cancer|
+H197|NONE|
+H198|Bladder cancer|
+H199|Pancreatic cancer|
+H200|Malignant skin melanoma|
+H201|Stroke|
+H202|NONE|nonmed
+H203|Diabetes mellitus|
+H204|Rheumatoid arthritis;Lower respiratory infections|
+H205|Depressive disorders|
+H206|Ovarian cancer|
+H207|NONE|ambig: normal pressure hydrocephalus not a listed cause
+H208|Other cardiovascular and circulatory diseases|ambig: coronary aneurysm implies Kawasaki disease
+H209|Tuberculosis|ambig: drug screening, no patients
+H210|NONE|nonmed
+H211|Breast cancer|
+H212|Colon and rectum cancer|ambig: polyp site and malignancy not stated
+H213|NONE|nonmed
+H214|Tracheal, bronchus, and lung cancer|
+H215|NONE|
+H216|Attention-deficit/hyperactivity disorder|
+H217|Tracheal, bronchus, and lung cancer|
+H218|Kidney cancer|
+H219|Tracheal, bronchus, and lung cancer|
+H220|NONE|nonmed
+H221|Tracheal, bronchus, and lung cancer|
+H222|Tracheal, bronchus, and lung cancer|
+H223|NONE|
+H224|Tuberculosis|ambig: drug-induced liver injury not a listed cause
+H225|NONE|
+H226|NONE|ambig: concussion, external cause not stated
+H227|Neonatal disorders|
+H228|NONE|
+H229|NONE|nonmed
+H230|Chronic kidney disease|
+H231|COVID-19|
+H232|Breast cancer|
+H233|NONE|ambig: IVF outcome, infertility not named
+H234|Oral disorders|
+H235|Stomach cancer|
+H236|NONE|
+H237|Upper digestive system diseases|
+H238|NONE|ambig: serous cell type unclear
+H239|NONE|nonmed
+H240|Stroke|
+H241|NONE|nonmed
+H242|Diabetes mellitus|
+H243|Breast cancer|
+H244|Ischemic heart disease|
+H245|Aortic aneurysm|
+H246|Breast cancer|
+H247|Diabetes mellitus|ambig: inpatient glycaemic control, diabetes not named
+H248|Alzheimer's disease and other dementias|
+H249|Breast cancer|
+H250|NONE|
+H251|Colon and rectum cancer|
+H252|NONE|
+H253|COVID-19|
+H254|NONE|nonmed
+H255|NONE|ambig: head and neck cancer spans several causes
+H256|NONE|ambig: hypertension is a risk factor, not a cause
+H257|NONE|
+H258|Ischemic heart disease|
+H259|Prostate cancer|
+H260|NONE|ambig: anatomical breast segmentation
+H261|NONE|
+H262|Liver cancer;Pancreatic cancer;Gallbladder and biliary tract cancer|
+H263|Tracheal, bronchus, and lung cancer|
+H264|Prostate cancer|
+H265|Diabetes mellitus|
+H266|Self-harm|ambig: suicidal ideation rather than self-harm event
+H267|COVID-19|
+H268|Colon and rectum cancer|ambig: polyps are precursors
+H269|Parkinson's disease|
+H270|Pancreatic cancer|
+H271|NONE|
+H272|NONE|nonmed
+H273|NONE|
+H274|Leukemia|
+H275|NONE|nonmed
+H276|NONE|ambig: myeloproliferative neoplasms not a listed cause
+H277|COVID-19|
+H278|NONE|
+H279|Alzheimer's disease and other dementias|
+H280|NONE|ambig: IVF outcome, infertility not named
+H281|Liver cancer|
+H282|Colon and rectum cancer|ambig: polyps are precursors
+H283|NONE|
+H284|Parkinson's disease|
+H285|Thyroid cancer|ambig: thyroid nodules largely benign
+H286|Brain and central nervous system cancer|
+H287|Ischemic heart disease|
+H288|Prostate cancer|
+H289|Chronic kidney disease|ambig: cognitive frailty is the outcome
+H290|NONE|
+H291|Diabetes mellitus|
+H292|Leukemia|
+H293|NONE|
+H294|NONE|ambig: trauma, external cause not stated
+H295|Chronic kidney disease|
+H296|NONE|
+H297|Autism spectrum disorders|
+H298|NONE|
+H299|Other chronic respiratory diseases|
+H300|NONE|
+H301|NONE|
+H302|NONE|
+H303|Tracheal, bronchus, and lung cancer|
+H304|Stroke|
+H305|Dengue|
+H306|NONE|
+H307|NONE|
+H308|NONE|
+H309|Congenital birth defects|
+H310|Stroke|
+H311|NONE|
+H312|NONE|nonmed
+H313|Endocrine, metabolic, blood, and immune disorders|
+H314|NONE|
+H315|Osteoarthritis|
+H316|Parkinson's disease|
+H317|Breast cancer|
+H318|NONE|
+H319|Tracheal, bronchus, and lung cancer|
+H320|NONE|
+H321|NONE|
+H322|NONE|
+H323|NONE|
+H324|NONE|
+H325|Breast cancer|
+H326|NONE|
+H327|NONE|nonmed
+H328|NONE|ambig: closed-loop systems may imply diabetes
+H329|Malignant skin melanoma|
+H330|Appendicitis|
+H331|NONE|
+H332|NONE|
+H333|COVID-19|
+H334|NONE|nonmed
+H335|COVID-19|
+H336|Pancreatitis|
+H337|COVID-19|
+H338|NONE|
+H339|NONE|
+H340|NONE|ambig: secondary headache, not migraine or tension-type
+H341|NONE|
+H342|NONE|ambig: antimicrobial resistance, no specific cause
+H343|Leukemia|
+H344|NONE|
+H345|NONE|nonmed
+H346|NONE|not AI
+H347|Breast cancer|
+H348|Pancreatic cancer|
+H349|Cirrhosis and other chronic liver diseases|
+H350|Alzheimer's disease and other dementias|
+H351|NONE|nonmed
+H352|Thyroid cancer|ambig: thyroid nodules largely benign
+H353|Endocrine, metabolic, blood, and immune disorders|ambig: thyroid disorder type unspecified
+H354|Other musculoskeletal disorders|
+H355|Road injuries|
+H356|NONE|
+H357|NONE|
+H358|Breast cancer|
+H359|Road injuries|
+H360|Blindness and vision loss|
+H361|Acute hepatitis|ambig: hepatitis C drug repurposing, chronic liver disease possible
+H362|NONE|nonmed
+H363|NONE|ambig: nasal polyps not clearly a listed cause
+H364|NONE|nonmed
+H365|NONE|
+H366|Tracheal, bronchus, and lung cancer|
+H367|Malaria|ambig: parasite genomics, no patients
+H368|Blindness and vision loss|ambig: retinal lesions likely diabetic retinopathy
+H369|NONE|ambig: pregnancy, no disorder
+H370|NONE|
+H371|Multiple myeloma|ambig: cast nephropathy is a kidney complication
+H372|NONE|
+H373|NONE|nonmed
+H374|Blindness and vision loss|ambig: retinal arteriolosclerosis is a hypertension sign
+H375|NONE|nonmed
+H376|NONE|
+H377|Breast cancer|
+H378|Colon and rectum cancer|
+H379|Tracheal, bronchus, and lung cancer|
+H380|Stroke|
+H381|NONE|
+H382|NONE|
+H383|Diabetes mellitus|
+H384|Breast cancer|
+H385|COVID-19|
+H386|NONE|ambig: laboratory glucose estimation
+H387|Breast cancer|
+H388|NONE|ambig: pneumothorax not clearly a listed cause
+H389|Dietary iron deficiency|ambig: anaemia type not stated
+H390|NONE|
+H391|Breast cancer|
+H392|NONE|not AI; ambig: TMS likely for depression
+H393|Schizophrenia|
+H394|NONE|
+H395|Other musculoskeletal disorders|
+H396|NONE|
+H397|NONE|
+H398|Ischemic heart disease|
+H399|Colon and rectum cancer|

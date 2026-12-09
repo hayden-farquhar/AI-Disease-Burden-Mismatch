@@ -1,0 +1,201 @@
+aid,openalex_id,title,year,journal,code
+A000,https://openalex.org/W3169521032,Prediction of caregiver quality of life in amyotrophic lateral sclerosis using explainable machine learning,2021,Scientific Reports,valid
+A001,https://openalex.org/W4317878656,Using Epidemiology and Artificial Intelligence to Describe a Complex Primary Care Population in a Learning Health System,2023,Healthcare informatics,valid
+A002,https://openalex.org/W4376117627,COVID-Attention: Efficient COVID19 Detection Using Pre-trained Deep Models Based on Vision Transformers and X-ray Images,2023,International Journal of Artificial Intelligence Tools,valid
+A003,https://openalex.org/W4388598214,OC 63.5 A Neural Network Approach to Predict Recurrent VTE Based on Coagulation Parameters,2023,Research and Practice in Thrombosis and Haemostasis,valid
+A004,https://openalex.org/W2896180549,Ensemble of machine learning algorithms using the stacked generalization approach to estimate the warfarin dose,2018,PLoS ONE,valid
+A005,https://openalex.org/W3201768887,Early Detection of Diabetic Foot Ulcer Using Convolutional Neural Networks,2021,2021 IEEE Region 10 Symposium (TENSYMP),valid
+A006,https://openalex.org/W4413043579,Coastal salt marsh vegetation classification using hybrid convolutional neural networks and spectral index time series images,2025,Ecological Indicators,nonmed
+A007,https://openalex.org/W3015106848,Development of an artificial intelligence-based assessment model for prediction of embryo viability using static images captured by optical light microscopy during IVF,2020,Human Reproduction,valid
+A008,https://openalex.org/W2892763371,RETRACTED ARTICLE: Developing brain abnormality recognize system using multi-objective pattern producing neural network,2018,Journal of Ambient Intelligence and Humanized Computing,valid
+A009,https://openalex.org/W4226050304,A machine learning-based system for detecting leishmaniasis in microscopic images,2022,BMC Infectious Diseases,valid
+A010,https://openalex.org/W4388085406,Deep Learning-assisted Active Noise Control Time-varying Naval Ship Environment,2023,Transactions of the Korean Society for Noise and Vibration Engineering,nonmed
+A011,https://openalex.org/W3141551479,Machine Learning Classifier Model for Prediction of COVID-19,2021,INTERNATIONAL JOURNAL OF NEXT-GENERATION COMPUTING,valid
+A012,https://openalex.org/W4406086904,Machine learning Nomogram for Predicting endometrial lesions after tamoxifen therapy in breast Cancer patients,2025,Scientific Reports,valid
+A013,https://openalex.org/W4399119729,Lung Cancer Detection using Machine Learning Approach,2023,,valid
+A014,https://openalex.org/W3010991136,An unknown protocol syntax analysis method based on convolutional neural network,2020,Transactions on Emerging Telecommunications Technologies,nonmed
+A015,https://openalex.org/W2312909057,Local Path Planning for Mobile Robot Using Artificial Neural Network - Potential Field Algorithm,2015,The Transactions of The Korean Institute of Electrical Engineers,nonmed
+A016,https://openalex.org/W4406358588,The application of artificial intelligence in biomechanical feedback and learning effectiveness enhancement in ideological and political education,2025,Molecular & cellular biomechanics,nonmed
+A017,https://openalex.org/W4408096249,Applying Artificial Intelligence to Quantify Body Composition on Abdominal CTs and Better Predict Kidney Transplantation Wait-List Mortality,2025,Journal of the American College of Radiology,valid
+A018,https://openalex.org/W4415200168,Dentistry as a Test Case for Responsible Artificial Intelligence in Healthcare: Why External Validation Matters More Than Marketing,2025,Mayo Clinic Proceedings Digital Health,valid
+A019,https://openalex.org/W4396955227,Enhancement and Digitalization in Healthcare with “THE ARTIFICIAL INTELLIGENCE”,2024,Current trends in dentistry.,valid
+A020,https://openalex.org/W2914697801,Dose evaluation of MRI-based synthetic CT generated using a machine learning method for prostate cancer radiotherapy,2019,Medical dosimetry,valid
+A021,https://openalex.org/W2936038867,Comparative study of back propagation artificial neural networks and logistic regression model in predicting poor prognosis after acute ischemic stroke,2019,Open Medicine,valid
+A022,https://openalex.org/W4205577073,Low-cost Driver Assistance System for drivers suffering from Dyslexia or Color-blindness using Machine Learning,2021,International Journal of Engineering Trends and Technology,nonmed
+A023,https://openalex.org/W3195231731,Myocardial Infarction Quantification from Late Gadolinium Enhancement MRI Using Top-Hat Transforms and Neural Networks,2021,MDPI (MDPI AG),valid
+A024,https://openalex.org/W4306399278,Cocrystal Prediction of Bexarotene by Graph Convolution Network and Bioavailability Improvement,2022,Pharmaceutics,borderline
+A025,https://openalex.org/W2584721867,Cardiac left ventricle segmentation using convolutional neural network regression,2016,,valid
+A026,https://openalex.org/W2899857336,Fabrication of heparinized nano ZnO/poly(vinylalcohol)/carboxymethyl cellulose bionanocomposite hydrogels using artificial neural network for wound dressing application,2018,Journal of Industrial and Engineering Chemistry,borderline
+A027,https://openalex.org/W3191965024,Cardiovascular Disease Prediction Model in Patients with Hypertension Using Deep Learning: Analysis of the National Health Insurance Service Database from Republic of Korea,2021,CardioMetabolic Syndrome Journal,valid
+A028,https://openalex.org/W4406787801,Using big data to predict young adult ischemic vs. non-ischemic heart disease risk factors: An artificial intelligence based model,2025,Intelligence-Based Medicine,valid
+A029,https://openalex.org/W7106599886,"Artificial Intelligence in Cerebrovascular Disease Management: A Comprehensive Review of Risk Prediction, Diagnosis, Therapeutic Optimization, and Clinical Translation",2025,SHILAP Revista de lepidopterología,valid
+A030,https://openalex.org/W3043946356,A Deep Learning Algorithm to Quantify Neuroretinal Rim Loss from Optic Disc Photographs,2019,Investigative Ophthalmology & Visual Science,valid
+A031,https://openalex.org/W4229457795,Using a Machine Learning Approach to Predict the Thailand Underground Train’s Passenger,2022,Journal of Advanced Transportation,nonmed
+A032,https://openalex.org/W4287650438,Prediction of 30-Day Hospital Readmissions for All-Cause Dental Conditions using Machine Learning,2020,SHILAP Revista de lepidopterología,valid
+A033,https://openalex.org/W4287231596,Can Artificial Intelligence predict breast cancer ?,2021,HAL (Le Centre pour la Communication Scientifique Directe),valid
+A034,https://openalex.org/W4392401409,A deep neural network-based architecture for automated detection of COVID-19 from chest X-ray images,2024,International Journal of Medical Engineering and Informatics,valid
+A035,https://openalex.org/W2991599405,Deep Learning Classification of Neuro-Oncology Medical Documents,2019,,valid
+A036,https://openalex.org/W4393037320,Predicting mechanical neck pain intensity in computer professionals using machine learning: identification and correlation of key features,2024,Frontiers in Public Health,valid
+A037,https://openalex.org/W4387606555,Using Artificial Intelligence to Improve Fire Detection Systems in the Workplace and Sending Information to the Nearest Fire Brigade Based on the Intensity,2022,,nonmed
+A038,https://openalex.org/W2495647680,Differentiation of neurodegenerative parkinsonian syndromes by volumetric magnetic resonance imaging analysis and support vector machine classification,2016,Movement Disorders,valid
+A039,https://openalex.org/W2909637195,Additional file 2: of Automated analysis of cardiovascular magnetic resonance myocardial native T1 mapping images using fully convolutional neural networks,2019,Figshare,valid
+A040,https://openalex.org/W4408123538,Patho-Net: enhancing breast cancer classification using deep learning and explainable artificial intelligence,2025,American Journal of Cancer Research,valid
+A041,https://openalex.org/W4416896128,Machine learning-based prediction of hemodynamically significant patent ductus arteriosus in preterm neonates: a pioneering insight,2025,Frontiers in Pediatrics,valid
+A042,https://openalex.org/W4387184353,Multi-classification method of arrhythmia based on multi-scale residual neural network and multi-channel data fusion,2023,Frontiers in Physiology,valid
+A043,https://openalex.org/W4388038740,Predictions of Undesirable behaviors while driving using Support Vector Machine,2023,,nonmed
+A044,https://openalex.org/W4404974673,Employing machine learning models to predict pregnancy termination among adolescent and young women aged 15–24 years in East Africa,2024,Scientific Reports,valid
+A045,https://openalex.org/W4313003300,DeepEOR: Automated perioperative volumetric assessment of variable grade gliomas using deep learning,2022,Brain and Spine,valid
+A046,https://openalex.org/W3212588255,BREAST CANCER PREDICTION USING DEEP LEARNING TECHNIQUE,2023,International Research Journal of Modernization in Engineering Technology and Science,valid
+A047,https://openalex.org/W4224294399,Deep Learning-Based Ultrasound Combined with Gastroscope for the Diagnosis and Nursing of Upper Gastrointestinal Submucous Lesions,2022,Computational and Mathematical Methods in Medicine,valid
+A048,https://openalex.org/W4407129296,A Deep Learning Based Freestyle Swimming Stroke Posture Analysis and Feedback System,2024,,nonmed
+A049,https://openalex.org/W3122345836,IHC-Net: A fully convolutional neural network for automated nuclear segmentation and ensemble classification for Allred scoring in breast pathology,2021,Applied Soft Computing,valid
+A050,https://openalex.org/W4392567889,MiR-15b and let-7a as Non-invasive Diagnostic Biomarkers of Alzheimer’s Disease Using an Artificial Neural Network,2023,Avicenna Journal of Medical Biochemistry,valid
+A051,https://openalex.org/W4413299010,"A combined model integrating deep learning, radiomics, and clinical ultrasound features for predicting BRAF V600E mutation in papillary thyroid carcinoma with Hashimoto’s thyroiditis",2025,Frontiers in Endocrinology,valid
+A052,https://openalex.org/W4416676620,Interpretable machine learning model for comparing and validating three diagnostic criteria for bronchopulmonary dysplasia in predicting value of respiratory prognosis of preterm infants: a retrospective cohort study,2025,Frontiers in Pediatrics,valid
+A053,https://openalex.org/W4406992630,Abstract WP194: Deep-learning Based Artefact Removal From Relative Non-contrast Computed Tomography Maps To Identify Early Hypodensity Changes After Acute Ischemic Stroke,2025,Stroke,valid
+A054,https://openalex.org/W4321844029,Advanced Blood Management System Community Method Based on Deep Learning,2022,,borderline
+A055,https://openalex.org/W3027696916,S82. REINFORCEMENT LEARNING IMPAIRMENT IN PATIENTS WITH EARLY-STAGE PSYCHOTIC BIPOLAR DISORDER,2020,Schizophrenia Bulletin,not_ai
+A056,https://openalex.org/W4391264199,Strong versus Weak Data Labeling for Artificial Intelligence Algorithms in the Measurement of Geographic Atrophy,2024,Ophthalmology Science,valid
+A057,https://openalex.org/W3211638271,استخدام إستراتيجية الذكاء الاصطناعي في إدارة عمليات التعلم الذاتي لدى طلبة الدراسات العليا في الجامعات الأردنية = Using Artificial Intelligence Strategy in Managing Self Education Process among Postgraduate Students in Jordanian Universities,2021,المجلة العربية لجودة التعليم,nonmed
+A058,https://openalex.org/W2913793548,Performance Analysis of Machine Learning Based Classifiers for the Diagnosis of Lung Cancer &amp; Comparison,2018,Indian Journal of Public Health Research & Development,valid
+A059,https://openalex.org/W4393903619,Deep Convolutional Neural Network Model for Concurrent Prediction of Anemia and Blood Glucose Level from Conjunctiva Images,2024,,valid
+A060,https://openalex.org/W3162229785,A Method of Gait Event Detection by Convolutional Neural Network using Inertial Measurement Unit-A Preliminary Test with Healthy Subjects-,2020,,valid
+A061,https://openalex.org/W4396847015,"Predicting early mortality and severe intraventricular hemorrhage in very-low birth weight preterm infants: a nationwide, multicenter study using machine learning",2024,Scientific Reports,valid
+A062,https://openalex.org/W3088217529,Retrospective analysis of the accuracy of predicting the alert level of COVID-19 in 202 countries using Google Trends and machine learning,2020,Journal of Global Health,valid
+A063,https://openalex.org/W4306361675,A Hybrid Deep Learning Model Using Grid Search and Cross-Validation for Effective Classification and Prediction of Suicidal Ideation from Social Network Data,2022,New Generation Computing,valid
+A064,https://openalex.org/W2772664387,Biopsy-Free Prediction of Pathologic Type of Primary Nephrotic Syndrome Using a Machine Learning Algorithm,2017,Kidney & Blood Pressure Research,valid
+A065,https://openalex.org/W4388203176,Natural language processing identification of adverse events on immunotherapy clinical trials: Accuracy compared to trial reporting and physician review.,2023,JCO Oncology Practice,valid
+A066,https://openalex.org/W3211312941,Convolutional Neural Network for Respiratory Mechanics Estimation during Pressure Support Ventilation,2021,IFAC-PapersOnLine,valid
+A067,https://openalex.org/W4406900902,Study on the Mechanical Properties of Self-Healing Hydrogel Materials Based on Neural Network,2024,,nonmed
+A068,https://openalex.org/W3036077081,EMG Signal Processing for Hand Motion Pattern Recognition Using Machine Learning Algorithms,2020,Archives of Orthopaedics,valid
+A069,https://openalex.org/W3165763433,Brugada syndrome in Hong Kong: long term outcome prediction through machine learning,2021,EP Europace,valid
+A070,https://openalex.org/W4360942059,Deep learning-based automatic sella turcica segmentation and morphology measurement in X-ray images,2023,BMC Medical Imaging,valid
+A071,https://openalex.org/W4416690921,[Applications of artificial intelligence in the diagnosis and treatment of lung cancer].,2025,PubMed,valid
+A072,https://openalex.org/W3196799478,MRI lung lobe segmentation in pediatric cystic fibrosis patients using a recurrent neural network trained with publicly accessible CT datasets,2022,Magnetic Resonance in Medicine,valid
+A073,https://openalex.org/W7117500281,Artificial Intelligence in Clinical Trials,2025,Zenodo (CERN European Organization for Nuclear Research),valid
+A074,https://openalex.org/W4406103977,The Influence of Surface Treatment on the Color of Enamel and Dentin: An In Vitro Study Using Machine Learning‐Based Analysis,2025,Journal of Esthetic and Restorative Dentistry,valid
+A075,https://openalex.org/W4376871554,Machine learning functional impairment classification with electronic health record data,2023,Journal of the American Geriatrics Society,valid
+A076,https://openalex.org/W2791485417,Classification of Diabetic Retinopathy Images by Using Deep Learning Models,2018,International Journal of Grid and Distributed Computing,valid
+A077,https://openalex.org/W3204638786,PERANCANGAN SISTEM KLASIFIKASI GLAUKOMA MENGGUNAKAN METODE CONVOLUTIONAL NEURAL NETWORK,2021,eProceedings of Engineering,valid
+A078,https://openalex.org/W3199023215,Modeling the Baroreceptor Reflex Neural Network Performing Blood Pressure Control in Mammals,2021,,not_ai
+A079,https://openalex.org/W4393225986,Optimizing precision medicine for second-step depression treatment: a machine learning approach,2024,Psychological Medicine,valid
+A080,https://openalex.org/W4400126416,BT07 (P042) Developing a clinical audit methodology for monitoring dermatologist performance in artificial intelligence-enabled teledermatology pathways,2024,British Journal of Dermatology,valid
+A081,https://openalex.org/W3211857377,EpilNet: A Novel Approach to IoT based Epileptic Seizure Prediction and Diagnosis System using Artificial Intelligence,2022,ADCAIJ ADVANCES IN DISTRIBUTED COMPUTING AND ARTIFICIAL INTELLIGENCE JOURNAL,valid
+A082,https://openalex.org/W3211575034,A Machine Learning Classification Model for Monitoring the Daily Physical Behaviour of Lower-Limb Amputees,2021,Sensors,valid
+A083,https://openalex.org/W4408083436,Artificial Intelligence In Predictive Analytics For Next-Generation Cancer Treatment: A Systematic Literature Review Of Healthcare Innovations In The USA,2022,"Global mainstream journal of innovation, engineering & emerging technology.",valid
+A084,https://openalex.org/W4388041166,"Multifunctional, Self-Adhesive MXene-Based Hydrogel Flexible Strain Sensors for Hand-Written Digit Recognition with Assistance of Deep Learning",2023,Langmuir,nonmed
+A085,https://openalex.org/W4293030259,Preoperative prediction of lymphovascular invasion of CRC by artificial neural network,2022,Precision Medical Sciences,valid
+A086,https://openalex.org/W4205515174,Prediction of Intensive Care Cases for COVID-19 Pandemic in Malaysia: An Artificial Neural Networks Approach,2021,ASM Science Journal,valid
+A087,https://openalex.org/W4313837637,Clinical narrative-aware deep neural network for emergency department critical outcome prediction,2023,Journal of Biomedical Informatics,valid
+A088,https://openalex.org/W4404771429,Forecasting energy poverty using different machine learning techniques for Missouri,2024,Energy,nonmed
+A089,https://openalex.org/W3094377658,Development of Wearable Sensing Suit for Monitoring Wrist Joint Motions and Deep Neural Network-based Calibration Method,2020,Journal of the Korean Society for Precision Engineering,borderline
+A090,https://openalex.org/W4313408933,Utilizing Deep Learning Neural Network to Predicting Factors Influencing Actual Purchase for Clothing Apparel during the COVID- 19 Pandemic,2022,Proceedings of WCSE 2022 Spring Event: 2022 9th International Conference on Industrial Engineering and Applications,nonmed
+A091,https://openalex.org/W4407266452,Ultrasonic-Based Radiomics Signature With Machine Learning for Differentiating Prognostic Subsets of Pediatric Peripheral Neuroblastic Tumors: A Retrospective Study,2025,Ultrasound in Medicine & Biology,valid
+A092,https://openalex.org/W4394565337,Precaution Chatbot for Epilepsy Patients using Natural Language Processing and Deep Learning Sequential Model,2024,Procedia Computer Science,valid
+A093,https://openalex.org/W4411931118,Machine learning methods for sex estimation of sub-adults using cranial computed tomography images,2025,Anthropologischer Anzeiger,borderline
+A094,https://openalex.org/W2945202627,Application of machine learning for herbicide characterization,2019,,nonmed
+A095,https://openalex.org/W2887400209,PREDICTION OF LUNG CANCER USING ARTIFICIAL NEURAL NETWORK,2018,International journal of intelligent computing and information sciences/International Journal of Intelligent Computing and Information Sciences,valid
+A096,https://openalex.org/W4396806602,A machine learning method for predicting the IC50 values of novel designed analogs of Non-Nucleoside Reverse-Transcriptase Inhibitors (NNRTIs) as potentially safer drugs,2024,Informatics in Medicine Unlocked,valid
+A097,https://openalex.org/W4409770856,Classifications of meningioma brain images using the novel Convolutional Fuzzy C Means (CFCM) architecture and performance analysis of hardware incorporated tumor segmentation module,2025,Network Computation in Neural Systems,valid
+A098,https://openalex.org/W4413342238,Constant pressure PID control of non invasive intracranial pressure monitor based on wavelet neural network,2025,International Journal of Modelling Identification and Control,valid
+A099,https://openalex.org/W3031199662,CT Fluoroscopy Guided Thoracic Biopsies (CTTB) Are Highly Accurate and Safe: Outcomes and Predictive Modeling of Complications Utilizing Machine Learning,2020,Academic Radiology,valid
+A100,https://openalex.org/W4410554811,Enhancing Brain Metastases Detection and Segmentation in Black-Blood MRI Using Deep Learning and Segment Anything Model (SAM),2025,Yonsei Medical Journal,valid
+A101,https://openalex.org/W4404818260,Artificial intelligence deep learning software for segmentation of mediastinal and hilar lymph nodes on plain CT: a retrospective study in a cancer population,2024,The Egyptian Journal of Radiology and Nuclear Medicine,valid
+A102,https://openalex.org/W3216288408,WHAT IS AN ARTIFICIAL INTELLIGENCE (AI): A SIMPLE BUZZWORD OR A WORTHWHILE INEVITABILITY?,2021,ICERI proceedings,nonmed
+A103,https://openalex.org/W4401091873,Predicting adverse birth outcome among childbearing women in Sub-Saharan Africa: employing innovative machine learning techniques,2024,BMC Public Health,valid
+A104,https://openalex.org/W4409488896,Use of Artificial Intelligence in Recognition of Fetal Open Neural Tube Defect on Prenatal Ultrasound,2025,American Journal of Perinatology,valid
+A105,https://openalex.org/W4221033427,Development and Evaluation of a Machine Learning Prediction Model for Small-for-Gestational-Age Births in Women Exposed to Radiation before Pregnancy,2022,Journal of Personalized Medicine,valid
+A106,https://openalex.org/W4403448146,Brain Tumor Detection from Brain MRI Images with Deep Learning Methods,2024,,valid
+A107,https://openalex.org/W4310182883,Socio-demographic factors associated with anaemia among non-pregnant and non-lactating women from low-income families in two selected districts of Madhya Pradesh state of India: a random forest analysis,2022,International Journal of Community Medicine and Public Health,valid
+A108,https://openalex.org/W3155259239,"Cystic cervical lymph nodes of papillary thyroid carcinoma, tuberculosis and human papillomavirus positive oropharyngeal squamous cell carcinoma: utility of deep learning in their differentiation on CT",2021,American Journal of Otolaryngology,valid
+A109,https://openalex.org/W4412087615,Development and evaluation of machine learning training strategies for neonatal mortality prediction using multicountry data,2025,Scientific Reports,valid
+A110,https://openalex.org/W7125520529,"AI-Driven Facial Biometrics for Early Disease Detection: A Deep Learning Approach using ESRGAN, ResNet-50, and AlexNet in Clinical Diagnostics",2025,,valid
+A111,https://openalex.org/W3206704411,Mental health and resilience during the coronavirus pandemic: A machine learning approach,2021,Journal of Clinical Psychology,valid
+A112,https://openalex.org/W3136782517,A New Argument for No-Fault Compensation in Health Care: The Introduction of Artificial Intelligence Systems,2021,Health Care Analysis,valid
+A113,https://openalex.org/W4385844947,"Generative Artificial Intelligence-based Treatment Planning in Clinical Decision-Making, in Precision Medicine, and in Personalized Healthcare",2023,Contemporary Readings in Law and Social Justice,valid
+A114,https://openalex.org/W3088688252,Deep Learning Model for the Automated Detection and Histopathological Prediction of Meningioma,2020,Neuroinformatics,valid
+A115,https://openalex.org/W4296805538,Radiomics Analysis of Lymph Nodes with Esophageal Squamous Cell Carcinoma Based on Deep Learning,2022,Journal of Oncology,valid
+A116,https://openalex.org/W3158336763,Machine learning based models for prediction of subtype diagnosis of primary aldosteronism using blood test,2021,Scientific Reports,valid
+A117,https://openalex.org/W4413278945,Urban morphology and climate vulnerability assessment in Kuwait: A spatio-temporal predictive analysis utilizing deep neural network-enhanced markov chain models for 2050 and 2100,2025,PLoS ONE,nonmed
+A118,https://openalex.org/W2918742116,Encoding information into autonomously bursting neural network with pairs of time-delayed pulses,2019,Scientific Reports,not_ai
+A119,https://openalex.org/W4410296644,Few-Shot Sample-Specific Deep Learning Multiclass Segmentation and Fiber Tractography using 3D-Microscopy with Ultraviolet Surface Excitation (3D-Muse) Images of Human Vagus Nerve,2025,,borderline
+A120,https://openalex.org/W3091910562,Estimating Nonfatal Gunshot Injury Locations With Natural Language Processing and Machine Learning Models,2020,JAMA Network Open,valid
+A121,https://openalex.org/W2972676634,Predicting Prostate Radiotherapy Toxicity in a Phase III Trial Using Clinical/Dosimetric Variables in Logistic Regression and Random Forest Models,2019,International Journal of Radiation Oncology*Biology*Physics,valid
+A122,https://openalex.org/W4401961172,A platelet-related signature for predicting the prognosis and immunotherapy benefit in bladder cancer based on machine learning combinations,2024,Translational Andrology and Urology,valid
+A123,https://openalex.org/W4410189193,Application of Drug Coated Balloon Using Lightweight Deep Learning Model on Coronary Bifurcation Lesions in Patients with Coronary Artery Disease: A Medical Engineering Technology,2024,Journal of Biomedical Nanotechnology,valid
+A124,https://openalex.org/W4380793851,Abstract 11874: Clinical Outcomes and Predictors of Long-Term Survival in Patients With and Without Extra-Cardiac Sarcoidosis Using Machine Learning: A Swedish Multicenter Study,2022,Circulation,valid
+A125,https://openalex.org/W3186382486,DeepTag: An Unsupervised Deep Learning Method for Motion Tracking on Cardiac Tagging Magnetic Resonance Images,2021,,valid
+A126,https://openalex.org/W4410566492,The Transformative Role of Artificial Intelligence in Medical Biochemistry Research and Diagnostics,2025,Indian Journal of Medical Biochemistry,valid
+A127,https://openalex.org/W4410195841,Use of visual artificial intelligence to improve intraoperative identification of biliary anatomy,2025,HPB,valid
+A128,https://openalex.org/W4386941023,Machine Learning Algorithms Based Non Alcoholic Fatty Liver Disease Prediction,2023,International Journal of Recent Technology and Engineering (IJRTE),valid
+A129,https://openalex.org/W4287306344,Sentiment Analysis on Covid-19 Using Deep Learning,2022,International Journal for Research in Applied Science and Engineering Technology,valid
+A130,https://openalex.org/W4402646968,Classification of sprott chaotic systems via projection of the attractors using deep learning methods,2024,The European Physical Journal Special Topics,nonmed
+A131,https://openalex.org/W4408371993,Machine Learning Model Construction and Practice for Personalized Training Programs in Physical Education and Sport Teaching,2025,Applied Mathematics and Nonlinear Sciences,nonmed
+A132,https://openalex.org/W4408443336,A Deep Learning Based Non-Invasive Framework for Neurodegenerative Parkinson's Disease Diagnosis from Template-Less Handwritten Shapes,2025,,valid
+A133,https://openalex.org/W4365802404,Automatic reconstruction of interstitial needles using CT images in post-operative cervical cancer brachytherapy based on deep learning,2023,Journal of Contemporary Brachytherapy,valid
+A134,https://openalex.org/W3025365487,Machine learning can help get COVID-19 aid to those who need it most,2020,Nature,valid
+A135,https://openalex.org/W3155641141,RETRACTED ARTICLE: GraphCovidNet: A graph neural network based model for detecting COVID-19 from CT scans and X-rays of chest,2021,Scientific Reports,valid
+A136,https://openalex.org/W4391559396,Machine learning improves early prediction of organ failure in hyperlipidemia acute pancreatitis using clinical and abdominal CT features,2024,Pancreatology,valid
+A137,https://openalex.org/W4382317913,Can Graph Neural Networks Learn to Solve the MaxSAT Problem? (Student Abstract),2023,Proceedings of the AAAI Conference on Artificial Intelligence,nonmed
+A138,https://openalex.org/W7117148173,Additional file 6 of Risk stratification for CMV reactivation in sepsis patients: development of an interpretable machine learning model,2025,Figshare,valid
+A139,https://openalex.org/W2915685082,Using artificial neural networks to identify patients with concussion and postconcussion syndrome based on antisaccades,2019,Journal of neurosurgery,valid
+A140,https://openalex.org/W4296799571,Prognostic Model of ICU Admission Risk in Patients with COVID-19 Infection Using Machine Learning,2022,Diagnostics,valid
+A141,https://openalex.org/W4411102185,ANALYSIS OF THE EFFECT OF ARTIFICIAL INTELLIGENCE-ASSISTED MINIMALLY INVASIVE TREATMENT FOR URINARY CALCULI,2025,Journal of Pharmaceutical and Medical Research,valid
+A142,https://openalex.org/W3157859506,Determining factors contributing to the psychological impact of the COVID-19 Pandemic using machine learning,2021,,valid
+A143,https://openalex.org/W4317708605,Synthetic MR image generation of macrotrabecular-massive hepatocellular carcinoma using generative adversarial networks,2023,Diagnostic and Interventional Imaging,valid
+A144,https://openalex.org/W4309711338,A Machine Learning Model for Detection of Coronary Artery Disease Using Noninvasive Clinical Parameters,2022,Life,valid
+A145,https://openalex.org/W4390272559,Machine Learning Analysis of Gaze Data for Enhanced Precision in Diagnosing Oral Mucosal Diseases,2023,Journal of Clinical Medicine,valid
+A146,https://openalex.org/W4288428158,Analysis on Mental Stress of Professionals and Pregnant Women Using Machine Learning Techniques,2022,International Journal of Image and Graphics,valid
+A147,https://openalex.org/W7127566816,Explainable Deep Learning for Computer-Aided Diagnosis of Diabetic Foot Ulcers,2025,,valid
+A148,https://openalex.org/W2933421731,A deep dive into understanding tumor foci classification using multiparametric MRI based on convolutional neural network,2020,Medical Physics,valid
+A149,https://openalex.org/W4414362991,Long-term scratching analysis of mice using machine learning,2025,PNAS Nexus,valid
+A150,https://openalex.org/W4205634113,Contribution of Different Subbands of ECG in Sleep Apnea Detection Evaluated Using Filter Bank Decomposition and a Convolutional Neural Network,2022,Sensors,valid
+A151,https://openalex.org/W3095009124,Visualizing topical drug uptake with conventional fluorescence microscopy and deep learning,2020,Biomedical Optics Express,valid
+A152,https://openalex.org/W4411076277,Integrated machine learning and single-cell RNA sequencing reveal COL4A2 and CXCL6 as oxidative stress-associated biomarkers in periodontitis,2025,Frontiers in Immunology,valid
+A153,https://openalex.org/W4393515787,"Characteristics, sources, and health risks of PM2.5-bound trace metals in northern Zhejiang Province: The effects of meteorological variables based on machine learning",2024,Journal of Cleaner Production,borderline
+A154,https://openalex.org/W4385187393,Novel Neural Network for Breast Cancer Diagnosis,2023,,valid
+A155,https://openalex.org/W3042624447,Reconstruction of dual tasking gait pattern in Parkinson’s disease subjects using radial basis function based artificial intelligence,2020,Journal of Intelligent & Fuzzy Systems,valid
+A156,https://openalex.org/W4391450728,Deep Learning Detection of Early Retinal Peripheral Degeneration From Ultra-Widefield Fundus Photographs of Asymptomatic Young Adult (17–19 Years) Candidates to Airforce Cadets,2024,Translational Vision Science & Technology,valid
+A157,https://openalex.org/W4399317446,Designing a Consumer-centric Care Management Program by Prioritizing Interventions Using Deep Learning Causal Inference.,2024,PubMed,valid
+A158,https://openalex.org/W2766700179,Deep Learning,2017,International Journal of Mobile and Blended Learning,nonmed
+A159,https://openalex.org/W3133195636,Artificial Intelligence In Healthcare,2021,KYAMC Journal,valid
+A160,https://openalex.org/W3093999376,Classification of Abdominal CT Images bearing Liver Tumor Using Structural Similarity Index and Support Vector Machine,2020,Mehran University Research Journal of Engineering and Technology,valid
+A161,https://openalex.org/W4368360348,Hybrid Machine Learning-Enabled Potential Energy Model for Atomistic Simulation of Lithium Intercalation into Graphite from Plating to Overlithiation,2023,Journal of Chemical Theory and Computation,nonmed
+A162,https://openalex.org/W4414083386,Use of artificial intelligence for classification of fractures around the elbow in adults according to the 2018 AO/OTA classification system,2025,BMC Musculoskeletal Disorders,valid
+A163,https://openalex.org/W4390109217,Using machine learning model explanations to identify proteins related to severity of meibomian gland dysfunction,2023,Scientific Reports,valid
+A164,https://openalex.org/W4312246288,Addressing Collective Computations Efficiency: Towards a Platform-level Reinforcement Learning Approach,2022,,nonmed
+A165,https://openalex.org/W2908211705,Research on Fabrication of Nasal Prosthesis based on Computer Vision,2018,,valid
+A166,https://openalex.org/W4318966148,Automated Video Debriefing Using Computer Vision Techniques,2022,Simulation in Healthcare The Journal of the Society for Simulation in Healthcare,valid
+A167,https://openalex.org/W4386917861,Left Ventricular Myocardial Dysfunction Evaluation in Thalassemia Patients Using Echocardiographic Radiomic Features and Machine Learning Algorithms,2023,Journal of Digital Imaging,valid
+A168,https://openalex.org/W4220874250,Artificial intelligence assistance in radiographic detection and classification of knee osteoarthritis and its severity: a cross-sectional diagnostic study.,2022,PubMed,valid
+A169,https://openalex.org/W4408050087,Convolutional neural networks for pediatric pneumonia detection: A deep learning approach,2025,AIP conference proceedings,valid
+A170,https://openalex.org/W4411424517,Effect of Flipped Classroom on Students’ Deep Learning in English at Secondary Level,2025,The regional tribune.,not_ai
+A171,https://openalex.org/W4405599494,Predicting Early recurrence of atrial fibrilation post-catheter ablation using machine learning techniques,2024,BMC Cardiovascular Disorders,valid
+A172,https://openalex.org/W3157880196,Detection of Heart related disease using machine learning,2020,Journal of Emerging Technologies and Innovative Research,valid
+A173,https://openalex.org/W3161856358,Automated detection of acute respiratory distress syndrome from chest X-Rays using Directionality Measure and deep learning features,2021,Computers in Biology and Medicine,valid
+A174,https://openalex.org/W4406783122,Machine-learning model based on ultrasomics for non-invasive evaluation of fibrosis in IgA nephropathy,2025,European Radiology,valid
+A175,https://openalex.org/W4399495111,Deep Learning Based Polycystic Ovary Syndrome (PCOS) Identification,2024,INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT,valid
+A176,https://openalex.org/W4407463850,Hybrid deep learning and active contour approach for enhanced breast lesion segmentation and classification in mammograms,2025,Intelligence-Based Medicine,valid
+A177,https://openalex.org/W4406711408,Deep learning-based lung cancer risk assessment using chest computed tomography images without pulmonary nodules ≥8 mm,2025,Translational Lung Cancer Research,valid
+A178,https://openalex.org/W4406808300,Predicting the risk of heart failure after acute myocardial infarction using an interpretable machine learning model,2025,Frontiers in Cardiovascular Medicine,valid
+A179,https://openalex.org/W4388423346,Comparative Analysis of Machine Learning Classifiers for Diagnostic Precision in Breast Cancer Detection,2023,International Research Journal of Modernization in Engineering Technology and Science,valid
+A180,https://openalex.org/W3087831806,Machine Learning Algorithms For Early Stage Breast Cancer Diagnosis,2020,International journal of scientific and technology research,valid
+A181,https://openalex.org/W4393276922,Generative artificial intelligence for innovation in pediatric dental residency interviews,2024,Journal of Dental Education,valid
+A182,https://openalex.org/W4406187908,Interpretable machine learning-based prediction of 28-day mortality in ICU patients with sepsis: a multicenter retrospective study,2025,Frontiers in Cellular and Infection Microbiology,valid
+A183,https://openalex.org/W4386096098,"Artificial Intelligence (AI) in Radiology: A Deep Dive Into ChatGPT 4.0's Accuracy with the American Journal of Neuroradiology's (AJNR) ""Case of the Month""",2023,Cureus,valid
+A184,https://openalex.org/W4376142487,RETRACTED ARTICLE: Drug discovery through Covid-19 genome sequencing with siamese graph convolutional neural network,2023,Multimedia Tools and Applications,valid
+A185,https://openalex.org/W4399477965,Predicting Musculoskeletal Loading at Common Running Injury Locations Using Machine Learning and Instrumented Insoles,2024,Medicine & Science in Sports & Exercise,valid
+A186,https://openalex.org/W3158369514,An Occlusion Handling Evaluation Criterion for Deep Learning Object Segmentation,2021,Journal of Physics Conference Series,nonmed
+A187,https://openalex.org/W4250216857,Convolutional Neural Networks Model in Premature Detection of Melanoma,2019,International Journal of Innovative Technology and Exploring Engineering,valid
+A188,https://openalex.org/W3006943739,Identification of newborns at risk for autism using electronic medical records and machine learning,2020,European Psychiatry,valid
+A189,https://openalex.org/W4405658367,Machine Learning Prediction for Postdischarge Falls in Older Adults: A Multicenter Prospective Study,2024,Journal of the American Medical Directors Association,valid
+A190,https://openalex.org/W4311960301,Lung Nodules Localization and Report Analysis from Computerized Tomography (CT) Scan Using a Novel Machine Learning Approach,2022,Applied Sciences,valid
+A191,https://openalex.org/W4416573278,Explainable machine learning model for predicting cesarean section following induction of labor: Development and external validation using real-world data,2025,PLOS Digital Health,valid
+A192,https://openalex.org/W3162299378,Vegetation Coverage in Marsh Grass Photography Using Convolutional Neural Networks,2021,Proceedings of the ... International Florida Artificial Intelligence Research Society Conference,nonmed
+A193,https://openalex.org/W4317435642,Artificial intelligence-based radiomics for the prediction of nodal metastasis in early-stage lung cancer,2023,Scientific Reports,valid
+A194,https://openalex.org/W3127206258,AlertNet: Deep convolutional-recurrent neural network model for driving alertness detection,2021,International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,borderline
+A195,https://openalex.org/W4410901090,Advantages of deep learning reconstruction algorithm in ultra-high-resolution CT for the diagnosis of pancreatic cystic neoplasm,2025,Japanese Journal of Radiology,valid
+A196,https://openalex.org/W7105683529,Towards an Explainable Machine Learning System for Early Detection of Pediatric Sepsis in Low-Resource Hospital Settings in Nigeria: Challenges and Applications,2025,International Journal of Research and Innovation in Applied Science,valid
+A197,https://openalex.org/W3190809119,Predicting the Risk of Ischemic Stroke in Patients Treated with Novel Oral Anticoagulants: A Machine Learning Approach,2021,Neuroepidemiology,valid
+A198,https://openalex.org/W4361022419,An automated machine learning model for diagnosing coronavirus disease 2019 (COVID-19) infection,2023,IAES International Journal of Artificial Intelligence,valid
+A199,https://openalex.org/W4407568909,"Emergency Medicine Assistants in the Field of Toxicology, Comparison of ChatGPT-3.5 and GEMINI Artificial Intelligence Systems",2024,Acta medica Lituanica,valid

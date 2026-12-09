@@ -1,0 +1,44 @@
+{
+ "n_causes": 115,
+ "n_zero_ai": 1,
+ "gini_ai": 0.705,
+ "gini_non_ai": 0.596,
+ "gini_diff_ci": [
+  0.061,
+  0.174
+ ],
+ "rho_ai": 0.488,
+ "rho_non_ai": 0.536,
+ "rho_diff": -0.048,
+ "rho_diff_ci": [
+  -0.125,
+  0.03
+ ],
+ "median_log_rai_ratio": -0.482,
+ "wilcoxon_p_abs_log_rai": 0.0014938313055379868,
+ "median_abs_log_rai_ai": 1.101,
+ "median_abs_log_rai_non_ai": 0.928,
+ "ai_over_general_top": {
+  "Brain and central nervous system cancer": 4.16,
+  "Falls": 3.16,
+  "Tracheal, bronchus, and lung cancer": 2.52,
+  "Breast cancer": 2.5,
+  "Parkinson's disease": 1.98,
+  "Nasopharynx cancer": 1.95
+ },
+ "ai_over_general_bottom": {
+  "Typhoid and paratyphoid": 0.08,
+  "Rabies": 0.09,
+  "Endocarditis": 0.1,
+  "Conduct disorder": 0.11,
+  "Idiopathic developmental intellectual disability": 0.12,
+  "Leprosy": 0.16
+ },
+ "rho_ai_api_vs_corpus_counts": 0.987,
+ "ai_fraction_overall_medicine_2015": 0.07,
+ "ai_fraction_overall_medicine_2025": 1.81,
+ "medicine_articles_2015": 1321835,
+ "medicine_articles_2025": 1797648,
+ "llm_share_of_ai_mapped_queries_pct": 2.21,
+ "rho_llm": 0.392
+}

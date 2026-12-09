@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this software."
+title: "Medical AI research and global disease burden: replication code and data"
+type: software
+version: 1.2.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/hayden-farquhar/AI-Disease-Burden-Mismatch"
+doi: 10.5281/zenodo.19534200
+authors:
+  - family-names: Farquhar
+    given-names: Hayden
+    orcid: "https://orcid.org/0009-0002-6226-440X"
+    affiliation: Independent Researcher
+preferred-citation:
+  type: article
+  title: "Medical artificial intelligence research is concentrated on high-income disease burden and on diseases with public datasets: implications for research priority-setting"
+  authors:
+    - family-names: Farquhar
+      given-names: Hayden
+      orcid: "https://orcid.org/0009-0002-6226-440X"
+  doi: 10.5281/zenodo.19534429
+  year: 2026
+  notes: "Preprint"

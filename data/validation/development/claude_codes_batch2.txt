@@ -1,0 +1,125 @@
+V125|NONE|
+V126|NONE|
+V127|BRCA;THYC|ambig: thyroid CAD applied to breast
+V128|NONE|trauma cause unspecified
+V129|NONE|
+V130|NONE|
+V131|OMSK|ambig: osteoporosis (GBD other MSK)
+V132|NONE|nonmed
+V133|NONE|
+V134|NONE|generic CXR
+V135|NONE|generic CXR
+V136|NONE|generic cancer
+V137|NONE|generic chest disease
+V138|COVID|ambig: tweets
+V139|COLO|
+V140|COVID|
+V141|PANC|
+V142|LRI|
+V143|ORALD|ambig: malocclusion
+V144|MEL|
+V145|NONE|
+V146|MEL|
+V147|NONE|nonmed
+V148|CKD|
+V149|BLIND|ambig: keratoconus
+V150|BLIND|ambig: pterygium
+V151|COVID|
+V152|AUT|
+V153|CKD|
+V154|COVID|ambig: mental health during COVID
+V155|NONE|
+V156|NONE|
+V157|NONE|
+V158|NONE|nonmed
+V159|NONE|
+V160|NONE|sepsis not GBD L3
+V161|ORAL|
+V162|BLIND|
+V163|NONE|
+V164|NONE|
+V165|NONE|mpox not GBD L3 in list
+V166|OMSK|ambig: scoliosis
+V167|BRAIN|
+V168|IHD|
+V169|NONE|
+V170|BRCA|
+V171|NONE|nonmed
+V172|NONE|
+V173|BRCA|
+V174|COVID|ambig: articles
+V175|NONE|nonmed
+V176|LEUK|
+V177|NONE|not AI
+V178|BRAIN|
+V179|NONE|
+V180|NONE|
+V181|NONE|
+V182|PARK|
+V183|NONE|
+V184|ORAL|
+V185|NONE|pressure injury not GBD L3
+V186|MEL|
+V187|NONE|nonmed
+V188|NONE|nonmed
+V189|LEUK|
+V190|BRCA|
+V191|BRAIN|
+V192|LUNG|
+V193|NONE|
+V194|BRAIN|
+V195|STROKE|
+V196|EPI|ambig: not AI (biological neural network)
+V197|NONE|
+V198|PARK|
+V199|BRCA|
+V200|NONE|
+V201|MEL|
+V202|DM|
+V203|CKD|
+V204|NONE|
+V205|DEP|ambig: workforce stress
+V206|OCVD|ambig: mitral valve (non-rheumatic valvular)
+V207|NECK|ambig; not AI
+V208|NEO|ambig: necrotising enterocolitis
+V209|MEL|ambig: skin cancer unspecified
+V210|ENDO|ambig: mastocytosis
+V211|NONE|heart failure impairment
+V212|CKD|
+V213|CKD|
+V214|NONE|generic heart disease
+V215|NONE|
+V216|COVID|ambig: drug sales
+V217|CONG|
+V218|ALZ|
+V219|NONE|neuroblastoma (other neoplasm, not in list)
+V220|BRCA|
+V221|NONE|
+V222|ALZ|
+V223|NONE|veterinary
+V224|HEAR|ambig: education for deaf
+V225|NONE|nonmed
+V226|NONE|
+V227|LIVC|
+V228|NONE|accessory pathway (WPW)
+V229|NONE|nonmed
+V230|ROAD|
+V231|NONE|PTSD in anxiety? not coded
+V232|NONE|nonmed
+V233|NONE|nonmed
+V234|NONE|
+V235|COVID|
+V236|CIRR|
+V237|OMSK|ambig: osteoporosis
+V238|COLO|ambig: polyps
+V239|BRAIN|
+V240|LEUK|
+V241|MEL|ambig: skin cancer education
+V242|BRCA|
+V243|BLIND|
+V244|NONE|
+V245|LUNG|
+V246|NONE|
+V247|NONE|
+V248|BLIND|ambig: optic disc
+V249|ALZ|

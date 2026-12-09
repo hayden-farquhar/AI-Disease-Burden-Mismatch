@@ -29,7 +29,7 @@ OUR_TO_GBD_NAME = {
     "Congenital heart anomalies": "Congenital birth defects",
     "Osteoporosis": "Other musculoskeletal disorders",
     "Glaucoma": "Blindness and vision loss",
-    "Diabetic retinopathy": "Blindness and vision loss",
+    "Diabetic retinopathy": "Diabetes mellitus",  # GBD 2023 attributes DR vision loss to diabetes (author rule 2026-12-06)
     "Age-related macular degeneration": "Blindness and vision loss",
     "Cataracts": "Blindness and vision loss",
     "Heart failure": "Other cardiovascular and circulatory diseases",

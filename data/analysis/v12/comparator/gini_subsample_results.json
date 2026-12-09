@@ -1,0 +1,22 @@
+{
+ "n_causes": 115,
+ "n_draws": 2000,
+ "ai_total": 51390,
+ "non_ai_total": 4538260,
+ "gini_ai": 0.705,
+ "gini_non_ai_full": 0.596,
+ "gini_non_ai_thinned_mean": 0.596,
+ "gini_non_ai_thinned_95": [
+  0.592,
+  0.6
+ ],
+ "share_draws_thinned_gini_ge_ai": 0.0,
+ "med_abs_log_rai_ai": 1.101,
+ "med_abs_log_rai_non_ai_full": 0.928,
+ "med_abs_log_rai_non_ai_thinned_mean": 0.941,
+ "med_abs_log_rai_non_ai_thinned_95": [
+  0.89,
+  0.992
+ ],
+ "share_draws_thinned_mal_ge_ai": 0.0
+}

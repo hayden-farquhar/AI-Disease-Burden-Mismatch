@@ -1,0 +1,37 @@
+,0
+n_mapped_scored,214
+precision_strict,0.963
+precision_strict_ci,"(np.float64(0.928), np.float64(0.981))"
+precision_lenient,0.967
+precision_lenient_ci,"(np.float64(0.934), np.float64(0.984))"
+precision_strict_unambiguous,0.961
+unmapped_with_cause,33
+recall_weighted,0.808
+f1_strict,0.879
+nonmed_in_sample,49
+not_ai_in_sample,9
+recall_by_level1,"[('Communicable, maternal, neonatal, and nutritional diseases', 36, 3, np.float64(0.9)), ('Injuries', 2, 0, np.float64(1.0)), ('Non-communicable diseases', 174, 30, np.float64(0.789))]"
+orig_n_mapped_scored,242
+orig_precision_strict,0.839
+orig_precision_strict_ci,"(np.float64(0.787), np.float64(0.88))"
+orig_precision_lenient,0.872
+orig_precision_lenient_ci,"(np.float64(0.824), np.float64(0.908))"
+orig_precision_strict_unambiguous,0.865
+orig_unmapped_with_cause,33
+orig_recall_weighted,0.824
+orig_f1_strict,0.831
+orig_nonmed_in_sample,49
+orig_not_ai_in_sample,9
+orig_recall_by_level1,"[('Communicable, maternal, neonatal, and nutritional diseases', 36, 3, np.float64(0.9)), ('Injuries', 2, 0, np.float64(1.0)), ('Non-communicable diseases', 174, 30, np.float64(0.808))]"
+n_agreement_(not_reviewed),379
+n_author_upheld_reference,61
+n_author_upheld_mapper,28
+n_agreement_spot-check_confirmed,19
+n_agreement_recoded_by_author_rule,10
+n_author_other,2
+n_agreement_spot-check_overturned,1
+abstract_consulted,4
+n_disagreements,91
+spot_check_reviewed,20
+spot_check_overturned,1
+rule_overrides,"Diabetic retinopathy -> Diabetes mellitus (in the GBD 2023 mutually exclusive cause hierarchy, vision loss due to diabetic retinopathy and diabetic macular edema is attributed as a sequela of Diabetes mellitus, not Blindness and vision loss)."

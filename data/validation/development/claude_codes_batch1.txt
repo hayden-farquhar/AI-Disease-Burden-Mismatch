@@ -1,0 +1,125 @@
+V000|NONE|nonmed
+V001|NONE|nonmed
+V002|LARYNX|
+V003|NONE|generic CVD
+V004|NONE|
+V005|DM|ambig: gestational diabetes (DM vs maternal)
+V006|ALZ|
+V007|MEL|ambig: broad skin lesions
+V008|URIN|
+V009|BRCA|
+V010|TB|
+V011|LIVC;CIRR|
+V012|PROST|
+V013|MEL|ambig: skin cancer unspecified
+V014|ESOC|ambig; not AI (convolution algorithm)
+V015|NONE|
+V016|OA|
+V017|NONE|nonmed
+V018|NONE|
+V019|NONE|
+V020|BRAIN|
+V021|BRCA|
+V022|BRAIN|
+V023|NONE|nonmed
+V024|NONE|nonmed
+V025|NONE|generic skin
+V026|NONE|
+V027|NONE|generic arrhythmia
+V028|NONE|sleep apnoea not GBD L3
+V029|NONE|nonmed; not AI
+V030|AF|
+V031|COVID|ambig: COVID protocol crowd detection
+V032|ENDO|
+V033|LEUK|
+V034|IHD|
+V035|PANC|
+V036|NONE|nonmed
+V037|BRCA|
+V038|NONE|
+V039|NONE|sepsis not GBD L3
+V040|NEO|
+V041|NONE|
+V042|NONE|
+V043|NONE|IVF
+V044|NONE|generic gynae cancer
+V045|IHD|
+V046|NONE|
+V047|NONE|
+V048|STROKE|
+V049|NONE|
+V050|CKD|
+V051|BLIND|
+V052|COPD|
+V053|ALZ|
+V054|NONE|
+V055|OMSK|ambig
+V056|NONE|nonmed
+V057|BRCA|
+V058|COVID|ambig: vaccination sentiment
+V059|PROST|
+V060|OCVD|ambig: carotid disease
+V061|UTER|
+V062|NONE|
+V063|NONE|
+V064|COVID|
+V065|LUNG|
+V066|BLIND|ambig: cornea
+V067|NONE|
+V068|RA|
+V069|NONE|fracture, cause unspecified
+V070|TB|
+V071|HEAR|
+V072|NONE|
+V073|NONE|
+V074|COVID|
+V075|NONE|
+V076|NONE|
+V077|PARK|
+V078|NONE|
+V079|NONE|
+V080|COVID|
+V081|BRCA|
+V082|PARK|
+V083|COVID|
+V084|NONE|
+V085|DM|
+V086|NONE|
+V087|NONE|
+V088|NONE|
+V089|DM;IHD|
+V090|NONE|
+V091|NONE|nonmed
+V092|COLO|ambig: colonoscopy AI
+V093|NONE|
+V094|ENDO|
+V095|NONE|nonmed
+V096|IBD|
+V097|BRAIN|
+V098|LUNG|
+V099|NONE|hip fracture
+V100|CERV|
+V101|NONE|heart failure impairment
+V102|MEL|ambig: skin lesion dermoscopy
+V103|CERV|
+V104|LUNG;COLO|
+V105|NONE|
+V106|BRAIN|
+V107|NONE|
+V108|NONE|
+V109|OVAR|
+V110|TB|
+V111|LUNG|
+V112|HIV|
+V113|NONE|
+V114|LUNG|
+V115|NONE|
+V116|BLIND|
+V117|NONE|
+V118|NONE|
+V119|LUNG|
+V120|NONE|
+V121|DEP|
+V122|ENDO|ambig: thyroid eye disease
+V123|NONE|
+V124|ALZ|

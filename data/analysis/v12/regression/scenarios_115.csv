@@ -1,0 +1,61 @@
+ai_pct,scenario,rho
+0,Business as usual,0.5359425550382705
+0,Proportional to burden,0.5359425550382705
+0,Counter-weighted,0.5359425550382705
+0,Targeted datasets (RAI = 2),0.5359425550382705
+0,Targeted datasets (RAI = 1),0.5359425550382705
+0,Targeted datasets (RAI = 0.5),0.5359425550382705
+1,Business as usual,0.5347115915726348
+1,Proportional to burden,0.5442989031799891
+1,Counter-weighted,0.5616980983192615
+1,Targeted datasets (RAI = 2),0.5403771798311371
+1,Targeted datasets (RAI = 1),0.5374260238301902
+1,Targeted datasets (RAI = 0.5),0.5354769983429338
+2,Business as usual,0.5334648465241064
+2,Proportional to burden,0.5541071569478419
+2,Counter-weighted,0.5974512743628186
+2,Targeted datasets (RAI = 2),0.5522607117493885
+2,Targeted datasets (RAI = 1),0.5393434861516611
+2,Targeted datasets (RAI = 0.5),0.5356979405034324
+5,Business as usual,0.5368342144717116
+5,Proportional to burden,0.598098319261422
+5,Counter-weighted,0.6628106999132013
+5,Targeted datasets (RAI = 2),0.5765564586127989
+5,Targeted datasets (RAI = 1),0.55832083958021
+5,Targeted datasets (RAI = 0.5),0.5458376075120336
+10,Business as usual,0.532462716010416
+10,Proportional to burden,0.652765722401957
+10,Counter-weighted,0.7296851574212894
+10,Targeted datasets (RAI = 2),0.6002840684920698
+10,Targeted datasets (RAI = 1),0.5778742207843446
+10,Targeted datasets (RAI = 0.5),0.558383965911781
+15,Business as usual,0.5322891185985955
+15,Proportional to burden,0.7025092716799496
+15,Counter-weighted,0.7774717904205793
+15,Targeted datasets (RAI = 2),0.6180146768720903
+15,Targeted datasets (RAI = 1),0.5910281701254636
+15,Targeted datasets (RAI = 0.5),0.5713169730924011
+20,Business as usual,0.5259843762329363
+20,Proportional to burden,0.7349798784818118
+20,Counter-weighted,0.8033062416160341
+20,Targeted datasets (RAI = 2),0.6299534443304664
+20,Targeted datasets (RAI = 1),0.59685946500434
+20,Targeted datasets (RAI = 0.5),0.5741892211788844
+30,Business as usual,0.5186617217706937
+30,Proportional to burden,0.8089481575001972
+30,Counter-weighted,0.8402430363765486
+30,Targeted datasets (RAI = 2),0.6434703700781189
+30,Targeted datasets (RAI = 1),0.6136116152450092
+30,Targeted datasets (RAI = 0.5),0.5826481496094059
+40,Business as usual,0.5121518188274286
+40,Proportional to burden,0.8639627554643732
+40,Counter-weighted,0.8559536021462953
+40,Targeted datasets (RAI = 2),0.6455456482285173
+40,Targeted datasets (RAI = 1),0.6206265288408428
+40,Targeted datasets (RAI = 0.5),0.588929219600726
+50,Business as usual,0.5057287145900735
+50,Proportional to burden,0.902785449380573
+50,Counter-weighted,0.8525447802414582
+50,Targeted datasets (RAI = 2),0.6456403377258739
+50,Targeted datasets (RAI = 1),0.6270733054525369
+50,Targeted datasets (RAI = 0.5),0.5962439832715221

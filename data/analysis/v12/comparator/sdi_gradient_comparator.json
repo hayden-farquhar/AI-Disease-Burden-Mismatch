@@ -1,0 +1,82 @@
+{
+ "n_causes": 115,
+ "ai": {
+  "rho_high_sdi": 0.604,
+  "rho_low_sdi": 0.264,
+  "gradient": 0.34
+ },
+ "non_ai": {
+  "rho_high_sdi": 0.551,
+  "rho_low_sdi": 0.385,
+  "gradient": 0.166,
+  "gradient_ci": [
+   0.025,
+   0.305
+  ]
+ },
+ "corpus_ai": {
+  "rho_high_sdi": 0.599,
+  "rho_low_sdi": 0.233,
+  "gradient": 0.366
+ },
+ "ai_minus_non_ai_gradient": {
+  "estimate": 0.174,
+  "ci": [
+   0.09,
+   0.266
+  ]
+ },
+ "corpus_ai_minus_non_ai_gradient": {
+  "estimate": 0.2,
+  "ci": [
+   0.103,
+   0.308
+  ]
+ },
+ "bootstrap": {
+  "n": 10000,
+  "seed": 20261209,
+  "resampling": "causes, paired across distributions"
+ },
+ "author_group_high_minus_low": {
+  "HIC": {
+   "n_papers": 27891,
+   "high_minus_low": 0.402,
+   "ci": [
+    0.266,
+    0.544
+   ],
+   "high_minus_middle": 0.174,
+   "ci_hm": [
+    0.094,
+    0.26
+   ]
+  },
+  "UMIC": {
+   "n_papers": 21187,
+   "high_minus_low": 0.354,
+   "ci": [
+    0.208,
+    0.5
+   ],
+   "high_minus_middle": 0.123,
+   "ci_hm": [
+    0.033,
+    0.216
+   ]
+  },
+  "LIC_LMIC": {
+   "n_papers": 12389,
+   "high_minus_low": 0.173,
+   "ci": [
+    0.012,
+    0.324
+   ],
+   "high_minus_middle": 0.013,
+   "ci_hm": [
+    -0.092,
+    0.109
+   ]
+  }
+ }
+}

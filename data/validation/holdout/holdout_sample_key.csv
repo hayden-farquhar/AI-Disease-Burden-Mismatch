@@ -1,0 +1,401 @@
+hid,openalex_id,title,year,is_mapped,gbd_causes
+H000,https://openalex.org/W4412014189,Factors influencing innovative work behavior among teachers in the higher education sectors in China: The role of work engagement as a mediator and artificial intelligence as a moderator,2025,False,
+H001,https://openalex.org/W2936506966,BEASF-Based Image Enhancement for Caries Detection Using Multidimensional Projection and Neural Network,2018,False,
+H002,https://openalex.org/W3047536348,PSA-based machine learning model improves prostate cancer risk stratification in a screening population,2020,True,Prostate cancer
+H003,https://openalex.org/W4411949134,Deep Learning-Based Diagnostic System for Liver Tumor Classification Using Dynamic Contrast-Enhanced MRI Images Combined with Clinical Data,2024,True,Liver cancer
+H004,https://openalex.org/W4410226740,MuST-GCN: Multiscale and Hybrid Spatial Temporal Graph Convolutional Network for Accurate Identification of Alcohol Abuse and Alcohol Dependence Within Alcohol Use Disorder,2025,True,Alcohol use disorders
+H005,https://openalex.org/W4407778062,Prediction of characteristics of pervious concrete by machine learning technique using mix parameters and non-destructive test measurements,2025,False,
+H006,https://openalex.org/W4294690901,Deep Learning and Computer Vision Techniques for Automated Total Hip Arthroplasty Planning on 2-D Radiographs,2022,False,
+H007,https://openalex.org/W3090063164,Underwater object detection using Invert Multi-Class Adaboost with deep learning,2020,False,
+H008,https://openalex.org/W4386088133,Use in veterinary parasitology of artificial neural networks for the diagnosis of intestinal parasitic diseases,2023,False,
+H009,https://openalex.org/W4382810826,Multi Disease Detection Using Deep Learning,2023,False,
+H010,https://openalex.org/W4401392572,Automated machine learning models for nonalcoholic fatty liver disease assessed by controlled attenuation parameter from the NHANES 2017–2020,2024,True,Cirrhosis and other chronic liver diseases
+H011,https://openalex.org/W4399926305,Identifying Factors Affecting the Survival of Patients with HIV-Associated B-Cell Lymphoma Using a Random Survival Forest Model,2024,True,HIV/AIDS
+H012,https://openalex.org/W3117260125,Quantitative analysis of blood cells from microscopic images using convolutional neural network,2021,False,
+H013,https://openalex.org/W4389763133,"Construction and evaluation of a column chart model and a random forest model for predicting the prognosis of hydrodistention surgery in BPS/IC patients based on preoperative CD117, P2X3R, NGF, and TrkA levels",2023,False,
+H014,https://openalex.org/W4283166480,P56 Machine learning identifies a biomarker derived from human colonoids predicting response to ustekinumab in IBD,2022,True,Inflammatory bowel disease
+H015,https://openalex.org/W3211676719,Selective identification and localization of indolent and aggressive prostate cancers via CorrSigNIA: an MRI-pathology correlation and deep learning framework,2021,True,Prostate cancer
+H016,https://openalex.org/W4410296195,Machine Learning-Based Polysomnography Data Analysis for ADHD Diagnosis: A Focus on Sleep Stage-Based Biomarkers,2025,True,Attention-deficit/hyperactivity disorder
+H017,https://openalex.org/W4398216709,Diagnosis of COVID-19 in X-ray Images using Deep Neural Networks,2024,True,COVID-19
+H018,https://openalex.org/W4409291908,Liver Cirrhosis Stage Classification Using Ensemble Machine Learning Techniques,2025,True,Cirrhosis and other chronic liver diseases
+H019,https://openalex.org/W4212849593,Predicting HER2 Status in Breast Cancer on Ultrasound Images Using Deep Learning Method,2022,True,Breast cancer
+H020,https://openalex.org/W4400858668,Machine learning and magnetic resonance image texture analysis predicts accelerated lung function decline in ex-smokers with and without chronic obstructive pulmonary disease,2024,True,Chronic obstructive pulmonary disease
+H021,https://openalex.org/W4416618848,Referee report. For: Predicting Outcomes of Hormone and Chemotherapy in the Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) Study by Biochemically-inspired Machine Learning [version 1; referees: 1 approved with reservations],2016,True,Breast cancer
+H022,https://openalex.org/W3018013478,Building a Machine-Learning Framework to Remotely Assess Parkinson's Disease Using Smartphones,2020,True,Parkinson's disease
+H023,https://openalex.org/W4386072330,Identification and Classification of Retinal Diseases by Using Deep Learning Models,2023,False,
+H024,https://openalex.org/W4360746312,MP56-19 MACHINE LEARNING FRAMEWORK-BASED PROGNOSTIC CLASSIFIER FOR PREDICTING RECURRENCE-FREE SURVIVAL IN PATIENTS UNDERGOING RADICAL CYSTECTOMY FOR UROTHELIAL BLADDER CANCER,2023,True,Bladder cancer
+H025,https://openalex.org/W2995925145,Preoperative prediction of tumour deposits in rectal cancer by an artificial neural network–based US radiomics model,2019,True,Colon and rectum cancer
+H026,https://openalex.org/W4313526983,Predicting High Levels of Blood Glucose through Heart Rate Variability and Machine Learning,2022,True,Diabetes mellitus
+H027,https://openalex.org/W4220907523,External validation of the computerized analysis of TRUS of the prostate with the ANNA/C-TRUS system: a potential role of artificial intelligence for improving prostate cancer detection,2022,True,Prostate cancer
+H028,https://openalex.org/W4414661407,Exploring the Role of Artificial Intelligence in Enhancing Surgical Education During Consultant Ward Rounds,2025,False,
+H029,https://openalex.org/W4388473640,Recognizing wearable upper-limb rehabilitation gestures by a hybrid multi-feature neural network,2023,False,
+H030,https://openalex.org/W4412404990,Deep Learning to Revolutionize Brain Tumor Detection and Classification Using Multi-Plane MRI Scans,2025,True,Brain and central nervous system cancer
+H031,https://openalex.org/W3183775029,Texture analysis and machine learning in lung cancer immunotherapy,2019,True,"Tracheal, bronchus, and lung cancer"
+H032,https://openalex.org/W4409656169,Artificial intelligence based assessment of clinical reasoning documentation: an observational study of the impact of the clinical learning environment on resident documentation quality,2025,False,
+H033,https://openalex.org/W4412429406,Adaptive conflict resolution for IoT transactions: A reinforcement learning-based hybrid validation protocol,2025,True,Conflict and terrorism
+H034,https://openalex.org/W4416798189,A Reinforcement Learning Framework for Personalized Anticoagulation Dosing in Critical Care: Integrating Batch-Constrained Policy Optimization and Off-Policy Evaluation,2025,False,
+H035,https://openalex.org/W2906383475,Diagnostic accuracy of asthma severity grading using machine learning features and lung sounds,2018,True,Asthma
+H036,https://openalex.org/W2887365740,Improvement of Blood Pressure Prediction Using Artificial Neural Network,2018,True,Hypertensive heart disease
+H037,https://openalex.org/W4394832749,PD27-05 AUTOMATED ANALYSIS OF STONE DUST DURING URETEROSCOPY TO PREDICT STONE FREE STATUS USING COMPUTER VISION MODELS,2024,False,
+H038,https://openalex.org/W4364378998,5616493 MACHINE LEARNING TO IDENTIFY CHILDREN WITH SICKLE CELL DISEASE AT VERY LOW HIGH RISK OF ABNORMAL OR CONDITIONAL TRANSCRANIAL DOPPLER SCREENING.,2023,True,Hemoglobinopathies and hemolytic anemias
+H039,https://openalex.org/W3217788396,Artificial intelligence-based automatic assessment of lower limb torsion on MRI,2021,False,
+H040,https://openalex.org/W4312724356,Neurological disease prediction using machine learning methods,2022,False,
+H041,https://openalex.org/W4411446708,Deep Learning-based Tomato Leaf Disease Detection and Classification,2025,False,
+H042,https://openalex.org/W7131071515,Artificial Intelligence for the Development and Customization of Hemostatic Biomaterials in Otorhinolaryngology,2025,False,
+H043,https://openalex.org/W4413406301,Telehealth Simulations with Generative Artificial Intelligence in Midwifery Education: Practice for Person‐Centered and Culturally Responsive Care,2025,False,
+H044,https://openalex.org/W4398235738,Performance of an ultra-fast deep-learning accelerated MRI screening protocol for prostate cancer compared to a standard multiparametric protocol,2024,True,Prostate cancer
+H045,https://openalex.org/W4320495332,Prognostic artificial intelligence model to predict 5 year survival at 1 year after gastric cancer surgery based on nutrition and body morphometry,2023,True,Stomach cancer
+H046,https://openalex.org/W3205634567,2.1 Using Artificial Intelligence to Identify Risk of School Violence,2021,False,
+H047,https://openalex.org/W7109558333,Machine Learning Highlights Time-to-Rehabilitation and Other Modifiable Predictors of Recovery After Traumatic Spinal Cord Injury,2025,False,
+H048,https://openalex.org/W3134047644,Convolutional long short-term memory model for recognizing postures from wearable sensor,2019,False,
+H049,https://openalex.org/W4402198869,Beyond PhacoTrainer: Deep Learning for Enhanced Trabecular Meshwork Detection in MIGS Videos,2024,False,
+H050,https://openalex.org/W4416916424,Deep Learning Approaches for Early Cancer Detection Using Medical Imaging Data,2025,False,
+H051,https://openalex.org/W4406756377,Recommendation Method Based on Glycemic Index for Intake Order of Foods Detected by Deep Learning,2025,True,Diabetes mellitus
+H052,https://openalex.org/W4293375900,Identification of critical hemodilution by artificial intelligence in bone marrow assessed for minimal residual disease analysis in acute myeloid leukemia: The Cinderella method,2022,True,Leukemia
+H053,https://openalex.org/W4411207725,A Neural Network-based Predictive Model for Hepatic Disease Detection Against Syrian Refugees in Jordan,2025,False,
+H054,https://openalex.org/W4385556882,Machine Learning Approaches for Assessing Risk Factors of Adrenal Insufficiency in Patients Undergoing Immune Checkpoint Inhibitor Therapy,2023,True,"Endocrine, metabolic, blood, and immune disorders"
+H055,https://openalex.org/W4405852585,A machine learning approach for identification of vascular access patency in hemodialysis patients using photoplethysmography: A pilot study,2024,True,Chronic kidney disease
+H056,https://openalex.org/W4319456087,An optimization for postpartum depression risk assessment and preventive intervention strategy based machine learning approaches,2023,True,Depressive disorders
+H057,https://openalex.org/W4412177607,Assessment of flood vulnerability in a coastal metropolitan city for sustainable environmental using machine learning methods,2025,False,
+H058,https://openalex.org/W4390744888,Ontology-based text convolution neural network (TextCNN) for prediction of construction accidents,2024,False,
+H059,https://openalex.org/W4387739905,Motor-cognitive functions required for driving in post-stroke individuals identified via machine-learning analysis,2023,True,Stroke
+H060,https://openalex.org/W4394817678,Artificial intelligence-based prescription of personalized scalp cosmetics improved the scalp condition: efficacy results from 100 participants,2024,False,
+H061,https://openalex.org/W4412760776,"Prediction of Urinary Tract Infection for Hospital-admitted Patients based on Demographic and Historical Data, as well as Machine Learning Approaches",2024,True,Urinary diseases and male infertility
+H062,https://openalex.org/W4399649556,Using machine learning to develop preoperative model for lymph node metastasis in patients with bladder urothelial carcinoma,2024,True,Bladder cancer
+H063,https://openalex.org/W4210242457,Diagnosis of Polypoidal Choroidal Vasculopathy From Fluorescein Angiography Using Deep Learning,2022,False,
+H064,https://openalex.org/W2787786866,A Machine Learning-Based Approach for Identifying Atopic Dermatitis in Adults from Electronic Health Records.,2017,True,Dermatitis
+H065,https://openalex.org/W4323968475,Artificial intelligence algorithms applied in business and accounting,2022,False,
+H066,https://openalex.org/W4414297983,Habitat-aware radiomics and adaptive 2.5D deep learning predict treatment response and long-term survival in ESCC patients undergoing neoadjuvant chemoimmunotherapy,2025,False,
+H067,https://openalex.org/W2972532753,Deep learning based CT thermometry for thermal tumor ablation,2019,False,
+H068,https://openalex.org/W4376608322,Cardiac Arrhythmia Classification using Deep Convolutional Neural Network and Fuzzy Inference System,2022,False,
+H069,https://openalex.org/W4414033476,Artificial intelligence-assisted assessment of metabolic response to tebentafusp in metastatic uveal melanoma: a long axial field-of-view [18F]FDG PET/CT study,2025,True,Malignant skin melanoma
+H070,https://openalex.org/W4400333941,Risk assessment and prediction of nosocomial infections based on surveillance data using machine learning methods,2024,False,
+H071,https://openalex.org/W4396643259,92 USE OF DEEP LEARNING TO EVALUATE TUMOR MORPHOLOGICAL FEATURES FOR PREDICTION OF COLON CANCER RECURRENCE,2024,True,Colon and rectum cancer
+H072,https://openalex.org/W7126186557,CHARACTERIZATION AND CLASSIFICATION OF BRAIN TISSUE AND STROKE LESIONS IN NON-CONTRAST COMPUTED TOMOGRAPHY IMAGES OF STROKE PATIENTS USING STATISTICAL TEXTURE DESCRIPTORS AND ARTIFICIAL NEURAL NETWORK,2025,True,Stroke
+H073,https://openalex.org/W2998886612,Machine learning can identify newly diagnosed patients with CLL at high risk of infection,2020,False,
+H074,https://openalex.org/W4285816731,A Healthcare Monitoring System for Predicting Heart Disease through Recurrent Neural Network,2022,False,
+H075,https://openalex.org/W3197458025,AIDS's Drugs Quantification and Surveillance Using Deep Learning,2019,True,HIV/AIDS
+H076,https://openalex.org/W7117233532,Artificial Intelligence for the Oral and Maxillofacial Surgeon,2025,False,
+H077,https://openalex.org/W4409500116,State of health estimation for lithium-ion batteries based on impedance feature selection and improved support vector regression,2025,False,
+H078,https://openalex.org/W4387826455,Evaluation of the impact of large language learning models on articles submitted to Orthopaedics &amp; Traumatology: Surgery &amp; Research (OTSR): A significant increase in the use of artificial intelligence in 2023,2023,False,
+H079,https://openalex.org/W4413280305,Deep learning for retinal non-perfusion and foveal avascular zone analysis in wide-field OCTA in diabetic retinopathy,2025,True,Diabetes mellitus
+H080,https://openalex.org/W4403003227,Deep-learning pour la différenciation des lésions surrénaliennes bénignes et malignes sur scanner,2024,False,
+H081,https://openalex.org/W4313063872,Bleomycine-induced Pulmonary fibrosis alters the functioning of the respiratory neural network,2022,True,Other chronic respiratory diseases
+H082,https://openalex.org/W2411287461,"Wink Glass, Incomplete Blink and Computer Vision Syndrome",2015,False,
+H083,https://openalex.org/W4386757029,Predicting Patient Death after Allogeneic Stem Cell Transplantation for Inborn Errors Using Machine Learning (PREPAD): A European Society for Blood and Marrow Transplantation Inborn Errors Working Party Study,2023,False,
+H084,https://openalex.org/W4406261344,Enhancing Diagnostic Precision in Pediatric Urology: Machine Learning Models for Automated Grading of Vesicoureteral Reflux,2024,False,
+H085,https://openalex.org/W4302424710,Predictive gamma passing rate of 3D detector array-based volumetric modulated arc therapy quality assurance for prostate cancer via deep learning,2022,True,Prostate cancer
+H086,https://openalex.org/W4404998457,Predicting Severe Respiratory Failure in Patients with COVID-19: A Machine Learning Approach,2024,True,COVID-19
+H087,https://openalex.org/W4385640421,Sistem Pendeteksian Penyakit Jantung Koroner dengan Algoritma Random Forest,2023,False,
+H088,https://openalex.org/W4413525101,Complex-Valued Spatio-Temporal Graph Convolution Neural Network optimized With Giraffe Kicking Optimization Algorithm for Thyroid Nodule Classification in Ultrasound Images,2025,True,Thyroid cancer
+H089,https://openalex.org/W4392110035,Machine learning model based on enhanced CT radiomics for the preoperative prediction of lymphovascular invasion in esophageal squamous cell carcinoma,2024,True,Esophageal cancer
+H090,https://openalex.org/W3135166088,Accurate surface ultraviolet radiation forecasting for clinical applications with deep neural network,2021,False,
+H091,https://openalex.org/W4408016958,Nonintrusive Fatigue Detection Based on Multidomain Features of Sitting Pressure and Machine Learning,2025,False,
+H092,https://openalex.org/W4399446185,DEEP LEARNING MAY DIFFERENTIATE HEAD AND NECK HIGH-GRADE LYMPHOMAS.,2024,False,
+H093,https://openalex.org/W4411050253,Development of a bilingual healthcare chatbot for pregnant women: A comparative study of deep learning models with BiGRU optimization,2025,False,
+H094,https://openalex.org/W3105081694,COVID-Net: a tailored deep convolutional neural network design for detection of COVID-19 cases from chest X-ray images,2020,True,COVID-19
+H095,https://openalex.org/W4389881744,Impact of Voxel Normalization on a Machine Learning-Based Method: A Study on Pulmonary Nodule Malignancy Diagnosis Using Low-Dose Computed Tomography (LDCT),2023,True,"Tracheal, bronchus, and lung cancer"
+H096,https://openalex.org/W2990126653,Breast Cancer Histology Image Classification using Deep Learning,2019,True,Breast cancer
+H097,https://openalex.org/W4413164349,Deep learning for human locomotion analysis in lower-limb exoskeletons: a comparative study,2025,False,
+H098,https://openalex.org/W3162213984,Longitudinal machine learning modeling of MS patient trajectories improves predictions of disability progression,2021,False,
+H099,https://openalex.org/W4410341473,Harnessing SERM: Deep Neural Networks for Strategic Employee Attrition Prediction and Management,2024,False,
+H100,https://openalex.org/W3131041425,A Machine Learning Approach to Predict Deep Venous Thrombosis Among Hospitalized Patients,2021,False,
+H101,https://openalex.org/W4391982150,Breast cancer diagnosis using machine learning techniques,2024,True,Breast cancer
+H102,https://openalex.org/W4410371691,An Artificial Intelligence Based Approach to Musculoskeletal Acute Knee Injury Triage,2025,False,
+H103,https://openalex.org/W4280635180,Optimization of Ultrasonic-Assisted Extraction of Active Components and Antioxidant Activity from Polygala tenuifolia: A Comparative Study of the Response Surface Methodology and Least Squares Support Vector Machine,2022,False,
+H104,https://openalex.org/W4386997041,A self-learning deep neural network for classification of breast histopathological images,2023,False,
+H105,https://openalex.org/W4408865841,Predicting Mortality in Traumatic Brain Injury Patients Through Decision Tree Machine Learning,2025,False,
+H106,https://openalex.org/W4410829608,Machine Learning Techniques for Cafeteria Demand Forecasting: An Institutional Case,2025,False,
+H107,https://openalex.org/W4412482185,Skin Cancer Detection in 3-Dimensional Total Body Photography (3D-TBP) using Deep Learning,2025,False,
+H108,https://openalex.org/W2972491355,A computer-vision-based system for at-home rheumatoid arthritis rehabilitation,2019,True,Rheumatoid arthritis
+H109,https://openalex.org/W3025022582,Automated Contouring of Contrast and Noncontrast Computed Tomography Liver Images With Fully Convolutional Networks,2020,False,
+H110,https://openalex.org/W4319300665,Symbiotic Organisms Search with Deep Learning Driven Biomedical Osteosarcoma Detection and Classification,2023,False,
+H111,https://openalex.org/W4389362166,Deep Learning in CT Images: Automated Pulmonary Nodule Detection for Subsequent Management Using Convolutional Neural Network,2020,True,"Tracheal, bronchus, and lung cancer"
+H112,https://openalex.org/W4321765711,Machine Learning Guided Design of High-Affinity ACE2 Decoys for SARS-CoV-2 Neutralization,2023,True,COVID-19
+H113,https://openalex.org/W4408291037,Evaluating the Use of Generative Artificial Intelligence to Support Genetic Counseling for Rare Diseases,2025,False,
+H114,https://openalex.org/W3193942593,Neurodegenerative disease detection and severity prediction using deep learning approaches,2021,True,Alzheimer's disease and other dementias
+H115,https://openalex.org/W2982116564,Prediction of Chronic Disease by Machine Learning,2019,False,
+H116,https://openalex.org/W4401166960,Association between ultrafine particles and asthma onset in children: comparison of statistical and machine learning methods to predict exposures,2024,True,Asthma
+H117,https://openalex.org/W2916424621,Detection of pulmonary ground-glass opacity based on deep learning computer artificial intelligence,2019,False,
+H118,https://openalex.org/W4297808567,DeepRetino: Ophthalmic Disease Classification from Retinal Images using Deep Learning,2022,False,
+H119,https://openalex.org/W4403818028,Machine-learning models to predict the risk of recurrent VT following catheter ablation in patients with structural heart disease,2024,False,
+H120,https://openalex.org/W4382286161,Diagnosing Prostate Cancer: An Implementation of Deep Machine Learning Fusion Network in MRI Using a Transfer Learning Approach,2023,True,Prostate cancer
+H121,https://openalex.org/W3116318880,Covid-19 detection in chest X-ray through random forest classifier using a hybridization of deep CNN and DWT optimized features,2020,True,COVID-19
+H122,https://openalex.org/W4406051165,From Normal Cognition to Dementia: Using Natural Language Processing to Identify Cognitive Stages from Clinical Notes,2024,True,Alzheimer's disease and other dementias
+H123,https://openalex.org/W4401503744,Thermokarst landslides susceptibility evaluation across the permafrost region of the central Qinghai-Tibet Plateau: Integrating a machine learning model with InSAR technology,2024,False,
+H124,https://openalex.org/W4387396375,MACHINE LEARNING PREDICTION MODEL FOR EARLY PREGNANCY DIAGNOSIS,2023,False,
+H125,https://openalex.org/W4221149191,Flexible Domain Prediction using Mixed Effects Random Forests,2022,False,
+H126,https://openalex.org/W4293348895,Levodopa responsiveness in Parkinson’s disease: harnessing real-life experience with machine-learning analysis,2022,True,Parkinson's disease
+H127,https://openalex.org/W4387745113,Automated classification of multiple ophthalmic diseases using ultrasound images by deep learning,2023,False,
+H128,https://openalex.org/W4361273240,GANs-Based Intracoronary Optical Coherence Tomography Image Augmentation for Improved Plaques Characterization Using Deep Neural Networks,2023,False,
+H129,https://openalex.org/W4413365615,Artificial Intelligence and Economic Resilience: A Review of Predictive Financial Modelling for Post-Pandemic Recovery in the United States SME Sector,2025,False,
+H130,https://openalex.org/W4388600978,Single-lead ECG based detection of arterial hypertension using artificial intelligence algorithms,2023,True,Hypertensive heart disease
+H131,https://openalex.org/W4233089078,Skin Cancer Detection using Neural Networks,2020,False,
+H132,https://openalex.org/W4386713471,Utilizing Deep Learning and SVM Models for Schizophrenia Detection and Symptom Severity Estimation Through Structural MRI,2023,True,Schizophrenia
+H133,https://openalex.org/W4292774552,AI-AIF: artificial intelligence-based arterial input function correction for quantitative stress perfusion cardiac MRI,2022,False,
+H134,https://openalex.org/W3198513595,"Screening Anti-inflammatory, Anticoagulant, and Respiratory Agents for SARS-CoV-2 3clpro Inhibition from Chemical Fingerprints Through a Deep Learning Approach",2021,True,COVID-19
+H135,https://openalex.org/W4416366807,Detection and Prediction of Epileptic Seizures Based on EEG and Deep Learning - A review,2025,True,Idiopathic epilepsy
+H136,https://openalex.org/W7143312427,Non-Invasive Estimation of Blood Glucose by Near-Infrared Spectroscopy and Machine Learning: A Continuous Health Monitoring Prototype,2025,True,Diabetes mellitus
+H137,https://openalex.org/W4403894606,Beyond MELD Score: Association of Machine Learning-derived CT Body Composition with 90-Day Mortality Post Transjugular Intrahepatic Portosystemic Shunt Placement,2024,False,
+H138,https://openalex.org/W4387259849,Exploring the Solubility Limits of Edaravone in Neat Solvents and Binary Mixtures: Experimental and Machine Learning Study,2023,False,
+H139,https://openalex.org/W4415681460,Using artificial intelligence models to generate dietary recommendations for chronic kidney disease patients: A comparative cross-sectional study,2025,True,Chronic kidney disease
+H140,https://openalex.org/W4312088003,Deciphering the clinico‐radiological heterogeneity of dysexecutive Alzheimer’s disease using unsupervised machine learning techniques,2022,True,Alzheimer's disease and other dementias
+H141,https://openalex.org/W4407255221,Comparison of Predictive Models for Keloid Recurrence Based on Machine Learning,2025,False,
+H142,https://openalex.org/W4226219061,Automatic detection of COVID-19 from chest x-ray images using deep learning model,2022,True,COVID-19
+H143,https://openalex.org/W4405921891,The digital eye for mammography: deep transfer learning and model ensemble based open-source toolkit for mass detection and classification,2024,True,Breast cancer
+H144,https://openalex.org/W4397046198,Machine Learning Approach to Predict Post-Hemodialysis Blood Pressure in Children With ESKD,2022,True,Chronic kidney disease|Hypertensive heart disease
+H145,https://openalex.org/W4312667617,Diagnosis of Covid-19 using Deep Learning,2022,True,COVID-19
+H146,https://openalex.org/W4411234791,Artificial Intelligence Models in Diagnosis and Treatment of Kidney Diseases: Current Status and Prospects,2025,False,
+H147,https://openalex.org/W4416999003,Evaluation of deep learning MRI reconstruction for dental implant crowns in a phantom study,2025,False,
+H148,https://openalex.org/W3189770864,Assessment of Machine Learning Techniques in IoT-Based Architecture for the Monitoring and Prediction of COVID-19,2021,True,COVID-19
+H149,https://openalex.org/W4233054072,A Recurrent Neural Network for the Prediction of Vital Sign Evolution and Sepsis in ICU,2019,True,Sepsis
+H150,https://openalex.org/W4388538562,Outcome prediction of methadone poisoning in the United States: implications of machine learning in the National Poison Data System (NPDS),2023,True,Poisonings
+H151,https://openalex.org/W2995368444,Mild Dehydration Identification Using Machine Learning to Assess Autonomic Responses to Cognitive Stress,2019,False,
+H152,https://openalex.org/W4362663507,Bayesian neural networks for severity assessment of COVID-19 pneumonia from chest x-ray using a multi-reader and binational dataset,2023,True,COVID-19|Lower respiratory infections
+H153,https://openalex.org/W4403678562,Smart Health Solutions: Harnessing Deep Learning Models For Accurate Myocardial Infarction Detection Via PPG Database,2024,True,Ischemic heart disease
+H154,https://openalex.org/W4310782025,Role of machine learning algorithms in predicting the treatment outcome of uterine fibroids using high-intensity focused ultrasound ablation with an immediate nonperfused volume ratio of at least 90.,2022,True,Gynecological diseases
+H155,https://openalex.org/W4414237818,Accelerated T2WI for Liver MRI with Deep Learning Reconstruction: A Prospective Comparison on Image Quality and Respiration Factors,2025,False,
+H156,https://openalex.org/W3016951780,Health Economic and Safety Considerations for Artificial Intelligence Applications in Diabetic Retinopathy Screening,2020,True,Diabetes mellitus
+H157,https://openalex.org/W4401130140,Machine learning‐derived prognostic signature for progression‐free survival in non‐metastatic nasopharyngeal carcinoma,2024,True,Nasopharynx cancer
+H158,https://openalex.org/W2790739947,Deep convolutional neural network for single-cell image analysis (Conference Presentation),2018,False,
+H159,https://openalex.org/W4388577386,4 Association of Artificial Intelligence-Screened Interstitial Lung Disease with Radiation Pneumonitis and Mortality in Locally Advanced Non-Small Cell Lung Cancer,2023,True,"Other chronic respiratory diseases|Tracheal, bronchus, and lung cancer"
+H160,https://openalex.org/W4411535114,Comprehensive review of reinforcement learning for medical ultrasound imaging,2025,False,
+H161,https://openalex.org/W4393386286,Metallurgical Mechanism Guided Machine Learning to Predict Slag Entrapment Behavior during Ladle Refining with Bottom Blowing,2024,False,
+H162,https://openalex.org/W2784850251,Introduction of Artificial Intelligence in Pathology,2017,False,
+H163,https://openalex.org/W4285187188,Chest X-ray image based COVID prediction using machine learning,2022,True,COVID-19
+H164,https://openalex.org/W4390272770,Anti-Dengue: A Machine Learning-Assisted Prediction of Small Molecule Antivirals against Dengue Virus and Implications in Drug Repurposing,2023,True,Dengue
+H165,https://openalex.org/W4412084753,Prediction of Motor Symptom Progression of Parkinson’s Disease Through Multimodal Imaging-Based Machine Learning,2025,True,Parkinson's disease
+H166,https://openalex.org/W3127570683,Artificial Intelligence based identification of Total Knee Arthroplasty Implants,2020,False,
+H167,https://openalex.org/W4408566328,Exploring Drug Recommendations Through Sentiment Analysis: A Machine Learning Perspective,2024,False,
+H168,https://openalex.org/W2955875877,Predicting esophageal cancer outcome with positron emission tomography using deep convolutional neural network,2019,True,Esophageal cancer
+H169,https://openalex.org/W4301184859,Machine Learning–Based Exploratory Clinical Decision Support for Newly Diagnosed Patients With Acute Myeloid Leukemia Treated With 7 + 3 Type Chemotherapy or Venetoclax/Azacitidine,2022,True,Leukemia
+H170,https://openalex.org/W2999232053,Tecniche di machine learning per la diagnosi della malaria,2019,True,Malaria
+H171,https://openalex.org/W4417185549,Early diagnosis of alzheimer’s disease using PET imaging and deep learning with comparative data augmentation techniques,2025,True,Alzheimer's disease and other dementias
+H172,https://openalex.org/W4386119057,A Deep Learning Model for Predicting Under-Five Mortality in Zimbabwe,2023,False,
+H173,https://openalex.org/W4411288745,1880-LB: Implementation of Artificial Intelligence (AI)–Based Diabetic Retinopathy Screening Improves Ophthalmology Follow-up in the Intermountain West,2025,True,Diabetes mellitus
+H174,https://openalex.org/W3117104630,Deep Learning Technology for Detection of Lung and Breast Cancer: Application in Clinical Practice,2019,True,Breast cancer
+H175,https://openalex.org/W4384521600,Feasibility of Cough Detection and Classification Using Artificial Intelligence in an Ambulatory Setting with a Ceiling Mounted Microphone,2023,False,
+H176,https://openalex.org/W4200433245,Protocol Identification Method Based on Message Similarity and Deep Learning,2021,False,
+H177,https://openalex.org/W4386213224,Research progress of artificial intelligence technology in COVID-19,2023,True,COVID-19
+H178,https://openalex.org/W4389264543,A decision support system for osteoporosis risk prediction using machine learning and explainable artificial intelligence,2023,True,Other musculoskeletal disorders
+H179,https://openalex.org/W4401833773,LC-SRM Combined With Machine Learning Enables Fast Identification and Quantification of Bacterial Pathogens in Urinary Tract Infections,2024,True,Urinary diseases and male infertility
+H180,https://openalex.org/W4296889643,136: Canadian Oncology Residents’ Knowledge of and Attitudes Towards Artificial Intelligence and Machine Learning,2022,False,
+H181,https://openalex.org/W4225883679,AN EFFICIENT BREAST CANCER RECURRENCE PREDICTION USING SIMULATED ANNEALING INERTIA WEIGHT-BASED CHICKEN SWARM OPTIMIZATION ALGORITHM WITH WEIGHTED MINKOWSKI RADIAL BASIS FUNCTION-BASED SUPPORT VECTOR MACHINE,2022,True,Breast cancer
+H182,https://openalex.org/W7103887953,Machine learning models for predicting renal injury in patients with gout,2025,True,Gout
+H183,https://openalex.org/W4403402076,Reliability of generative artificial intelligence in identifying the major risk factors for venous thrombosis,2024,False,
+H184,https://openalex.org/W4362471065,Deep Learning for Microstructural Characterization of Synchrotron Radiation-Based Collagen Bundle Imaging in Peri-Implant Soft Tissues,2023,False,
+H185,https://openalex.org/W4403982544,A StarGAN and transformer‐based hybrid classification‐regression model for multi‐institution VMAT patient‐specific quality assurance,2024,False,
+H186,https://openalex.org/W4401721062,Multiparametric <scp>MRI</scp>‐Based Deep Learning Radiomics Model for Assessing 5‐Year Recurrence Risk in Non‐Muscle Invasive Bladder Cancer,2024,True,Bladder cancer
+H187,https://openalex.org/W3080952300,"A machine-learning algorithm for neonatal seizure recognition: a multicentre, randomised, controlled trial",2020,True,Idiopathic epilepsy|Neonatal disorders
+H188,https://openalex.org/W4389376634,Predicting Risk of Stroke in Hospitalized Patients with COVID-19: A Machine Learning Approach (P11-10.002),2022,True,COVID-19|Stroke
+H189,https://openalex.org/W3080991592,Heterogeneous Graph Convolutional Networks and Matrix Completion for miRNA-Disease Association Prediction,2020,False,
+H190,https://openalex.org/W4409286767,Machine Learning–Based Calibration of Commercial Continuous Glucose Monitoring Sensor in Nonserum Solutions: An In Vitro Validation Study,2025,True,Diabetes mellitus
+H191,https://openalex.org/W4367331092,Classification And Prediction Of Chronic Kidney Disease Using Novel Decision Tree Algorithm By Comparing Random Forest For Obtaining Better Accuracy,2023,True,Chronic kidney disease
+H192,https://openalex.org/W4297961849,"Using machine learning in prediction of ICU admission, mortality, and length of stay in the early stage of admission of COVID-19 patients",2022,True,COVID-19
+H193,https://openalex.org/W4395690715,Deep learning in medical diagnostics and control of the functions of the artificial respiration system,2023,False,
+H194,https://openalex.org/W4413739708,Automatic quantitative analysis of atherosclerotic aortic plaques in patients with embolic cerebral infarction using deep learning,2025,True,Stroke
+H195,https://openalex.org/W4309640666,Understanding Convolutional Neural Network's behavior for Alzheimer's disease on MRI,2022,True,Alzheimer's disease and other dementias
+H196,https://openalex.org/W4410407898,Machine learning prediction of pathological complete response to neoadjuvant chemotherapy with peritumoral breast tumor ultrasound radiomics: compare with intratumoral radiomics and clinicopathologic predictors,2025,True,Breast cancer
+H197,https://openalex.org/W2191654806,Improvised prophecy using regularization method of machine learning algorithms on medical data,2015,False,
+H198,https://openalex.org/W3196257929,Automatic Diagnostic Tool for Predicting Cancer Grade in Bladder Cancer Patients Using Deep Learning,2021,True,Bladder cancer
+H199,https://openalex.org/W4413978914,Deep Learning and Medical Imaging for Automatic Detection of Pancreatic Cancer,2025,True,Pancreatic cancer
+H200,https://openalex.org/W4404290170,The established of a machine learning model for predicting the efficacy of adjuvant interferon alpha1b in patients with advanced melanoma,2024,True,Malignant skin melanoma
+H201,https://openalex.org/W3121252156,Application of Deep Learning Method on Ischemic Stroke Lesion Segmentation,2021,True,Stroke
+H202,https://openalex.org/W4411342340,Artificial intelligence in the system of training higher education applicants,2025,False,
+H203,https://openalex.org/W4401507148,Advancing blood glucose prediction with neural architecture search and deep reinforcement learning for type 1 diabetics,2024,True,Diabetes mellitus
+H204,https://openalex.org/W3044849105,OP0111 RHEUMATOID ARTHRITIS SEROLOGIC PHENOTYPE AT DIAGNOSIS AND SUBSEQUENT RISK FOR PNEUMONIA IDENTIFIED USING MACHINE LEARNING APPROACHES,2020,True,Lower respiratory infections|Rheumatoid arthritis
+H205,https://openalex.org/W4323027387,"""ECG, EEG, Breathing Signals, and Machine Learning: Computer-Aided Detection of Obstructive Sleep Apnea Syndrome and Depression""",2022,True,Depressive disorders
+H206,https://openalex.org/W4388202749,Comparing survival of older patients with ovarian cancer treated with neoadjuvant chemotherapy versus primary cytoreductive surgery: Reducing bias through machine learning.,2023,True,Ovarian cancer
+H207,https://openalex.org/W4399391004,Artificial Intelligence for Automatic Analysis of Shunt Treatment in Presurgery and Postsurgery Computed Tomography Brain Scans of Patients With Idiopathic Normal Pressure Hydrocephalus,2024,False,
+H208,https://openalex.org/W4409947048,Limited Performance of Machine Learning Models Developed Based on Demographic and Laboratory Data Obtained Before Primary Treatment to Predict Coronary Aneurysms,2025,True,Ischemic heart disease
+H209,https://openalex.org/W2776170118,Machine Learning based Predictive Model for Screening Mycobacterium Tuberculosis Transcriptional Regulatory Protein Inhibitors from High-Throughput Screening Dataset,2017,True,Tuberculosis
+H210,https://openalex.org/W4407134444,Extracting neutron skin from elastic proton-nucleus scattering with deep neural network,2025,False,
+H211,https://openalex.org/W4402963965,Machine Learning-Based Breast Cancer Detection Using Histopathological Images,2024,True,Breast cancer
+H212,https://openalex.org/W4294069271,Polyp Image Detection and Classification Using Deep Learning,2022,False,
+H213,https://openalex.org/W4229767174,Role of Artificial Neural Network in an Intelligent Educational System,2019,False,
+H214,https://openalex.org/W2897782353,Prediction of Lung Tumor Motion Based on Recurrent Neural Network,2018,True,"Tracheal, bronchus, and lung cancer"
+H215,https://openalex.org/W4385795820,Three-Dimensional Measurement of the Uterus on Magnetic Resonance Images: Development and Performance Analysis of an Automated Deep-Learning Tool,2023,False,
+H216,https://openalex.org/W4407408235,Electroencephalogram (EEG) Based Prediction of Attention Deficit Hyperactivity Disorder (ADHD) Using Machine Learning,2025,True,Attention-deficit/hyperactivity disorder
+H217,https://openalex.org/W4404954350,A Multifaceted Approach to Lung Cancer Diagnosis Using Machine Learning Techniques,2024,True,"Tracheal, bronchus, and lung cancer"
+H218,https://openalex.org/W4316814247,Machine‐learning approach for prediction of <scp>pT3a</scp> upstaging and outcomes of localized renal cell carcinoma ( <scp>UroCCR</scp> ‐15),2023,True,Kidney cancer
+H219,https://openalex.org/W4405759958,Pulmonologists-level lung cancer detection based on standard blood test results and smoking status using an explainable machine learning approach,2024,True,"Tracheal, bronchus, and lung cancer"
+H220,https://openalex.org/W4323520275,Disease Detection of Plant Using Leaf Images and Convolutional Neural Networks,2022,False,
+H221,https://openalex.org/W7115597443,A Comparative Study on Lung Cancer Detection and Classification using Deep Learning Methods,2025,True,"Tracheal, bronchus, and lung cancer"
+H222,https://openalex.org/W3013243200,Machine learning methods for the early detection of lung cancer using liquid biopsy data,2019,True,"Tracheal, bronchus, and lung cancer"
+H223,https://openalex.org/W3128671177,PO-1732: Feasibility of virtual dual-energy imaging through deep learning for markerless tumour tracking,2020,False,
+H224,https://openalex.org/W4416159082,Artificial intelligence as a promising tool for predicting drug-induced liver injury in patients receiving tuberculosis medication: A systematic review,2025,True,Tuberculosis
+H225,https://openalex.org/W2978006111,Medical Images Classification and Diagnostics Using Fuzzy Neural Networks,2019,False,
+H226,https://openalex.org/W3167009216,Recurrent neural network-based acute concussion classifier using raw resting state EEG data,2021,False,
+H227,https://openalex.org/W4416659501,Referee report. For: Risk prediction model for 24-hour mortality in preterm infants using lactate and blood gas analysis: A machine learning approach and retrospective cohort study [version 1; peer review: 1 not approved],2023,False,
+H228,https://openalex.org/W4414461876,Enhancing Clear Aligners Therapy with Artificial Intelligence and Technology,2025,False,
+H229,https://openalex.org/W2345059617,Neural Network Direct Adaptive Control Strategy for a Class of Switched Nonlinear Systems,2016,False,
+H230,https://openalex.org/W4390142651,Machine learning prediction models for diabetic kidney disease: systematic review and meta-analysis,2023,True,Chronic kidney disease|Diabetes mellitus
+H231,https://openalex.org/W4366550362,Enhancing physicians’ radiology diagnostics of COVID-19’s effects on lung health by leveraging artificial intelligence,2023,True,COVID-19
+H232,https://openalex.org/W3194759206,Early Prediction of Breast Cancer by using Artificial Neural Network and Machine Learning Techniques,2021,True,Breast cancer
+H233,https://openalex.org/W4400297191,"P-444 The battle between a machine learning model, a gynecologist and an embryologist to predict pregnancy outcomes after single day-5 embryo transfer",2024,False,
+H234,https://openalex.org/W4382053704,Periodontitis Auxiliary Diagnosis Based on Deep Learning and Oral Dental X-ray Images,2023,True,Oral disorders
+H235,https://openalex.org/W4416227271,Prognostic factors in gastric cancer survivors comparing Cox proportional hazards and machine learning using a Korean National cohort,2025,True,Stomach cancer
+H236,https://openalex.org/W4394911611,An Accurate Blood Pressure Prediction Based on Clinical and Physiological Data Using Machine Learning,2023,True,Hypertensive heart disease
+H237,https://openalex.org/W4408808340,Clinical study on the application of a high-sensitivity electronic nose on thin-film gas sensor array technology combined with deep learning algorithm for early non-invasive diagnosis of chronic atrophic gastritis,2025,False,
+H238,https://openalex.org/W2947728060,Transfer learning with pre-trained deep convolutional neural networks for serous cell classification,2019,False,
+H239,https://openalex.org/W4362453363,Artificial Intelligence for Planning Education Abroad: A Literature Survey,2023,False,
+H240,https://openalex.org/W4416378523,The implementation of an artificial intelligence-based software for large vessel occlusion stroke improves door-to-puncture time at a comprehensive stroke center,2025,True,Stroke
+H241,https://openalex.org/W4280510987,Experimental search for high-performance ferroelectric tunnel junctions guided by machine learning,2022,False,
+H242,https://openalex.org/W2899504362,Diabetic Retinopathy Diagnosis from Retinal Images Using Modified Hopfield Neural Network,2018,True,Diabetes mellitus
+H243,https://openalex.org/W4385381278,Computer Vision-Based Approach for Breast Cancer Rehabilitation Evaluation: A Survey,2023,True,Breast cancer
+H244,https://openalex.org/W4380681610,Abstract 11336: Optimized Machine Learning Models by Identification of Candidate Predictors for 30-Day Readmission Risk Prediction Among Patients Hospitalized for Acute Myocardial Infarction,2022,True,Ischemic heart disease
+H245,https://openalex.org/W4403297988,Machine Learning Model for Predicting Risk Factors of Prolonged Length of Hospital Stay in Patients with Aortic Dissection: a Retrospective Clinical Study,2024,False,
+H246,https://openalex.org/W4409187664,Machine learning technique for breast cancer detection and classification,2025,True,Breast cancer
+H247,https://openalex.org/W2987859513,An Artificial Neural Network-based Predictive Model to Support Optimization of Inpatient Glycemic Control,2019,True,Diabetes mellitus
+H248,https://openalex.org/W4405491645,Novel Alzheimer’s Disease Stating Based on Comorbidities-Informed Graph Neural Networks,2024,True,Alzheimer's disease and other dementias
+H249,https://openalex.org/W3016265934,Deep learning assessment of breast terminal duct lobular unit involution: Towards automated prediction of breast cancer risk,2020,True,Breast cancer
+H250,https://openalex.org/W4412194563,Deep Learning: Generierung synthetischer STIR- und T1w-Bilder der Wirbelsäule,2025,False,
+H251,https://openalex.org/W4415939752,WITHDRAWN: 739P Deepath-MSI: A clinic-ready deep learning model for microsatellite instability detection in colorectal cancer using whole-slide imaging,2025,True,Colon and rectum cancer
+H252,https://openalex.org/W2594218916,Super-resolution convolutional neural network for the improvement of the image quality of magnified images in chest radiographs,2017,False,
+H253,https://openalex.org/W4387500774,$$\mathrm SRC_{2}$$: a novel deep learning based technique for identifying COVID-19 using images of chest x-ray,2023,True,COVID-19
+H254,https://openalex.org/W4282553260,Soybean Cultivars Identification Using Remotely Sensed Image and Machine Learning Models,2022,False,
+H255,https://openalex.org/W4413842489,External validation of deep learning-derived 18F-FDG PET/CT delta biomarkers for loco-regional control in head and neck cancer,2025,True,Lip and oral cavity cancer
+H256,https://openalex.org/W2506204780,[PP.08.15] A NEW ARTIFICIAL INTELLIGENCE METHOD BASED ON MODULAR NEURAL NETWORKS FOR CLASSIFICATION OF ARTERIAL HYPERTENSION,2016,True,Hypertensive heart disease
+H257,https://openalex.org/W4213435151,Applying Machine Learning to Determine Popular Patient Questions About Mentoplasty on Social Media,2022,False,
+H258,https://openalex.org/W4415446270,TCT-451 Potential Reduction of False Positive STEMI Activations by an Artificial Intelligence ECG Model,2025,False,
+H259,https://openalex.org/W4417048434,Geometric evaluation of a deep learning method for segmentation of urinary OARs on magnetic resonance imaging for prostate cancer radiotherapy,2025,True,Prostate cancer
+H260,https://openalex.org/W3028293673,Automatic breast segmentation in digital mammography using a convolutional neural network,2020,True,Breast cancer
+H261,https://openalex.org/W4294975685,Signal-Intensity Informed Multi-Coil MRI Encoding Operator for Improved Physics-Guided Deep Learning Reconstruction of Dynamic Contrast-Enhanced MRI,2022,False,
+H262,https://openalex.org/W4413094579,Serum peptide biomarkers by MALDI-TOF MS coupled with machine learning for diagnosis and classification of hepato-pancreato-biliary cancers,2025,False,
+H263,https://openalex.org/W4415396290,ICyO-TLDCN: Improved Cynomys Optimization Enabled Deep Learning Model for Lung Cancer Detection,2025,True,"Tracheal, bronchus, and lung cancer"
+H264,https://openalex.org/W4236331859,A Machine Learning Based Improved LogisticRegression Method for Prostate Cancer Diagnosis,2020,True,Prostate cancer
+H265,https://openalex.org/W4281648661,IDF21-0544 Artificial Intelligence in Diabetes Care,2022,False,
+H266,https://openalex.org/W2899307427,Using Machine Learning Algorithms to Enhance the Management of Suicide Ideation,2018,True,Self-harm
+H267,https://openalex.org/W3217143906,Deep Learning Approaches for Detection of Covid-19 Using Chest X-Ray Images,2021,True,COVID-19
+H268,https://openalex.org/W2948050608,482 PERFORMANCE OF NON-EXPERT ENDOSCOPISTS IN OPTICAL BIOPSY OF DIMINUTIVE COLORECTAL POLYPS WITH REAL-TIME USE OF ARTIFICIAL INTELLIGENCE,2019,True,Colon and rectum cancer
+H269,https://openalex.org/W3106962825,Handwriting dynamics assessment using deep neural network for early identification of Parkinson’s disease,2020,True,Parkinson's disease
+H270,https://openalex.org/W7117356147,Machine Learning-Based Identification of Blood Biomarkers that Distinguish Precachectic and Cachectic Patients with Pancreatic Ductal Adenocarcinoma,2025,False,
+H271,https://openalex.org/W4292375878,P68. Machine learning algorithms for predicting patient-controlled analgesia use after minimally invasive spine surgery,2022,False,
+H272,https://openalex.org/W4387501003,Privacy-Preserving Neural Networks for Smart Manufacturing,2023,False,
+H273,https://openalex.org/W3191312577,Denoising proton therapy Monte Carlo dose distributions in multiple tumor sites: A comparative neural networks architecture study,2021,False,
+H274,https://openalex.org/W4396862920,Digital Image Processing and Python for Acute Lymphoblastic Leukemia (ALL) Detection using Convolution Neutral Network (CNN) Algorithm,2024,True,Leukemia
+H275,https://openalex.org/W4200182115,Exploring Internet Meme Activity during COVID-19 Lockdown Using Artificial Intelligence Techniques,2021,True,COVID-19
+H276,https://openalex.org/W4413329900,O PAPEL EMERGENTE DA INTELIGÊNCIA ARTIFICIAL (IA) E MACHINE LEARNING (ML) NO DIAGNÓSTICO E PROGNÓSTICO DAS NEOPLASIAS MIELOPROLIFERATIVAS (NMP),2025,False,
+H277,https://openalex.org/W4225127445,Novel Diagnostic System for COVID-19 Pneumonia Using Forward Propagation of Convolutional Neural Network Comparing with Artificial Neural Network,2022,True,COVID-19|Lower respiratory infections
+H278,https://openalex.org/W4394600313,Analyzing Ultrasound Images of the Median Nerve with Deep Learning (P1-11.002),2024,False,
+H279,https://openalex.org/W7116430919,Can Artificial Intelligence Predict Dementia Onset? A Deep Dive into Digital Health Diagnostics,2024,True,Alzheimer's disease and other dementias
+H280,https://openalex.org/W4283741661,P-178 Time to hatching: the most predictive morphokinetic parameter for embryo implantation in machine learning algorithms following time-lapse incubation and blastocyst transfer in oocyte-donation programs,2022,False,
+H281,https://openalex.org/W4408048467,Deep Data Analysis for Liver Cancer Prediction Using Machine Learning Approaches,2024,True,Liver cancer
+H282,https://openalex.org/W4408894724,Artificial Intelligence For Estimation Of The Size Of Colorectal Polyps During Real-Time Colonoscopy,2025,True,Colon and rectum cancer
+H283,https://openalex.org/W7113915510,Automated Deep Learning Estimation of Anthropometric Measurements for Preparticipation Cardiovascular Screening,2025,False,
+H284,https://openalex.org/W4400102418,A Machine Learning Approach for Early Identification of Prodromal Parkinson’s Disease,2024,True,Parkinson's disease
+H285,https://openalex.org/W4399665941,Tnc-Net: Automatic Classification for Thyroid Nodules Lesions Using Convolutional Neural Network,2024,True,Thyroid cancer
+H286,https://openalex.org/W3082571599,A Brain Tumor Segmentation Framework Based on Outlier Detection Using One-Class Support Vector Machine,2020,True,Brain and central nervous system cancer
+H287,https://openalex.org/W4313270261,Retracted: Heart Attack Prediction using Machine Learning,2022,True,Ischemic heart disease
+H288,https://openalex.org/W4405231939,Evaluating deep learning and radiologist performance in volumetric prostate cancer analysis with biparametric MRI and histopathologically mapped slides,2024,True,Prostate cancer
+H289,https://openalex.org/W4406619938,A machine learning-based model for predicting the risk of cognitive frailty in elderly patients on maintenance hemodialysis,2025,True,Chronic kidney disease
+H290,https://openalex.org/W4411714958,Quantitative analysis of socioeconomic determinants on student mental health: a machine learning approach with policy implications,2025,False,
+H291,https://openalex.org/W7118512223,Deep Insights in to Diabetic Retinopathy Detection: A Review of Techniques in Deep Learning,2024,True,Diabetes mellitus
+H292,https://openalex.org/W4412713961,Classification of Leukemia using Artificial Neural Networks,2025,True,Leukemia
+H293,https://openalex.org/W4281631807,Chest Radiographs Images Retrieval Using Deep Learning Networks,2022,False,
+H294,https://openalex.org/W4391061390,Developed Prototype of Artificial Intelligence Techniques to Determine the Probability of Survival in Trauma Injuries,2022,False,
+H295,https://openalex.org/W4403978165,Development of a machine learning tool to predict the risk of incident chronic kidney disease using health examination data,2024,True,Chronic kidney disease
+H296,https://openalex.org/W4413426068,An Integrated Neural Network Model for Classifying Dysphagia Intensity from Facial Expressions,2025,False,
+H297,https://openalex.org/W4412066676,DASD- diagnosing autism spectrum disorder based on stereotypical hand-flapping movements using multi-stream neural networks and attention mechanisms,2025,True,Autism spectrum disorders
+H298,https://openalex.org/W4410548083,3233 Combining different metastatic anatomical locations for the deep learning prediction of the monitor units per control point,2025,False,
+H299,https://openalex.org/W4385485254,Improving Idiopathic Pulmonary Fibrosis Damage Prediction with Segmented Images in a Deep Learning Model,2023,True,Other chronic respiratory diseases
+H300,https://openalex.org/W2973540032,Technical and Clinical Factors Affecting Success Rate of a Deep Learning Method for Pancreas Segmentation on CT,2019,False,
+H301,https://openalex.org/W3164532900,A multi-type features fusion neural network for blood pressure prediction based on photoplethysmography,2021,True,Hypertensive heart disease
+H302,https://openalex.org/W2920830602,Artificial intelligence for point of care radiograph quality assessment,2019,False,
+H303,https://openalex.org/W4401100550,OVERALL SURVIVAL PREDICTION OF NSCLC USING RADIOMICS AND MACHINE LEARNING METHODS,2023,False,
+H304,https://openalex.org/W4412848513,Age-related variation in hemoglobin glycation index and stroke mortality: mediation and machine learning in a cohort study,2025,True,Stroke
+H305,https://openalex.org/W4313825631,Machine Learning-Based Detection of Dengue from Blood Smear Images Utilizing Platelet and Lymphocyte Characteristics,2023,True,Dengue
+H306,https://openalex.org/W2973752746,Artificial Intelligence Enhances Oncology: The volume of information that needs to be analyzed to make precision medicine a reality in cancer care is often beyond the realm of the human mind. That's where artificial intelligence steps in,2019,False,
+H307,https://openalex.org/W4393276491,Artificial intelligence-enhanced exposomics: novel insights into cardiovascular health,2024,False,
+H308,https://openalex.org/W4280495093,HPE-GCN: Predicting efficacy of tonic formulae via graph convolutional networks integrating traditionally defined herbal properties,2022,False,
+H309,https://openalex.org/W4399731323,Prediction of joint moments from kinematics using machine learning in children with congenital talipes equino varus and typically developing peers,2024,False,
+H310,https://openalex.org/W4385716150,Prognostic prediction of thrombolytic therapy with rt-PA in acute ischemic stroke patients using an artificial intelligence model.,2023,True,Stroke
+H311,https://openalex.org/W4211052641,Artificial intelligence and radiation protection. A game changer or an update?,2022,False,
+H312,https://openalex.org/W4366139853,Equation Informed Neural Networks with Bayesian Inference Improvement for the Coefficient Extraction of the Empirical Formulas,2023,False,
+H313,https://openalex.org/W4386392403,Retrospective study of propionic acidemia using natural language processing in Mayo Clinic electronic health record data,2023,False,
+H314,https://openalex.org/W3127215888,Structured Information Extraction of Pathology Reports with Attention-based Graph Convolutional Network,2020,False,
+H315,https://openalex.org/W4415969280,Evaluation of Deep Learning Models in the Classification of Osteoarthritis from Knee X-Ray Image,2025,True,Osteoarthritis
+H316,https://openalex.org/W4406749348,Improving detection of Parkinson’s disease with acoustic feature optimization using particle swarm optimization and machine learning,2025,True,Parkinson's disease
+H317,https://openalex.org/W3121120936,Deep learning-based computer-aided diagnosis in screening breast ultrasound to reduce false-positive diagnoses,2021,False,
+H318,https://openalex.org/W4295440221,Detection of sleep apnea from single-channel electroencephalogram (EEG) using an explainable convolutional neural network (CNN),2022,False,
+H319,https://openalex.org/W3154758947,Application of logistic regression and convolutional neural network in prediction and diagnosis of high-risk populations of lung cancer,2021,True,"Tracheal, bronchus, and lung cancer"
+H320,https://openalex.org/W4312159287,Medical machine learning based on multiobjective evolutionary algorithm using learning decomposition,2022,False,
+H321,https://openalex.org/W4226184076,Artificial Computed Tomography Images with Progressively Growing Generative Adversarial Network,2021,False,
+H322,https://openalex.org/W7108918610,The Role of Artificial Intelligence in Shaping the Future of Hematological Diagnosis and Treatment,2025,False,
+H323,https://openalex.org/W4402984089,Automatic assessment of sagittal parameters using deep learning on a large-scale multi-centric dataset,2024,False,
+H324,https://openalex.org/W7113722272,A Multi-Level Analytics Framework for Understanding CHF and Readmissions: Integrating Natural Language Processing of Literature with EHR-Based SDOH Modeling,2025,False,
+H325,https://openalex.org/W4404832532,Evaluating the prognostic potential of telomerase signature in breast cancer through advanced machine learning model,2024,True,Breast cancer
+H326,https://openalex.org/W4393098742,Minimum imaging dose for deep learning-based pelvic synthetic computed tomography generation from cone beam images,2024,False,
+H327,https://openalex.org/W4411949213,Innovative Cassava Disease Prediction through Comparative Deep Learning Methods,2024,False,
+H328,https://openalex.org/W4321454114,Closed-Loop and Artificial Intelligence–Based Decision Support Systems,2023,False,
+H329,https://openalex.org/W4391045194,Evaluating deep learning-based melanoma classification using immunohistochemistry and routine histology: A three center study,2024,True,Malignant skin melanoma
+H330,https://openalex.org/W4399793308,Predicting severity of acute appendicitis with machine learning methods: a simple and promising approach for clinicians,2024,True,Appendicitis
+H331,https://openalex.org/W4407930366,An Interpretable Machine Learning Model for Meningioma Grade Prediction,2025,False,
+H332,https://openalex.org/W4402637458,Leveraging interpretable machine learning in intensive care,2024,False,
+H333,https://openalex.org/W3153024116,Design of a Convolution Neural Network Model to Predict COVID-19,2021,True,COVID-19
+H334,https://openalex.org/W4403045344,Malaysian Community College Graduates Employability Prediction Model Using Machine Learning Approach,2024,False,
+H335,https://openalex.org/W3110084950,Deep Learning Transfer with AlexNet for chest X-ray COVID-19 recognition,2021,True,COVID-19
+H336,https://openalex.org/W4406695552,Development and validation of an explainable machine learning model for mortality prediction among patients with infected pancreatic necrosis,2025,False,
+H337,https://openalex.org/W4205568111,An Individualized Algorithm to Predict Mortality in COVID-19 Pneumonia: a Machine Learning Based Study,2022,True,COVID-19|Lower respiratory infections
+H338,https://openalex.org/W4396661419,Development and comparison of machine learning models for in-vitro drug permeation prediction from microneedle patch,2024,False,
+H339,https://openalex.org/W4214895007,Deep Residual Learning with Anscombe Transformation for Low-Dose Digital Tomosynthesis,2022,False,
+H340,https://openalex.org/W4406823202,Artificial Intelligence Chatbot and Low CSF Pressure Headaches Decision-Making,2025,False,
+H341,https://openalex.org/W3133921877,Label-free detection of rare cancer cells using deep learning and magnetic levitation principle,2021,False,
+H342,https://openalex.org/W4417144139,Role of artificial intelligence and machine learning in combating MDR,2025,False,
+H343,https://openalex.org/W4391594696,Automated Blast Cell Detection for Acute Lymphoblastic Leukemia Using a Stacking Ensemble of Convolutional Neural Networks,2023,True,Leukemia
+H344,https://openalex.org/W4281866502,PD-0324 A Geometry-Informed Deep Learning Framework for Ultra-Sparse 3D Tomographic Image Reconstruction,2022,False,
+H345,https://openalex.org/W4409671555,Multidimensional reconciliation scheme using deep learning in continuous-variable quantum key distribution,2025,False,
+H346,https://openalex.org/W3203996454,The retrosplenial cortex as a possible “sensory integration” area: A neural network modeling approach of the differential outcomes effect in negative patterning,2021,False,
+H347,https://openalex.org/W3182972665,Edge-Based Convolutional Neural Network for Improving Breast Cancer Prediction Performance,2021,True,Breast cancer
+H348,https://openalex.org/W4366170893,Automated classification of urine biomarkers to diagnose pancreatic cancer using 1-D convolutional neural networks,2023,True,Pancreatic cancer
+H349,https://openalex.org/W4411490522,Performance of a Chest Radiograph–based Deep Learning Model for Detecting Hepatic Steatosis,2025,False,
+H350,https://openalex.org/W4283807820,Early Alzheimer’s Disease Detection Using Semi-Supervised GAN Based on Deep Learning,2022,True,Alzheimer's disease and other dementias
+H351,https://openalex.org/W4206426150,Estimation of Dog Emotions by Machine Learning Using Heart Rate Data of Other Dogs,2021,False,
+H352,https://openalex.org/W4414233686,Utilizing Artificial Intelligence for Enhanced Detection and Characterization of Thyroid Nodules on T2-Weighted Neck MRI,2025,True,Thyroid cancer
+H353,https://openalex.org/W4403675938,Identification of Thyroid Disorder using Deep Learning Techniques- A Survey,2024,True,"Endocrine, metabolic, blood, and immune disorders"
+H354,https://openalex.org/W7104817885,CO:05:2 | An omeract study for the development of an algorithm for automatic identification of calcium pyrophosphate deposition by ultrasound: the Crystal Artificial Intelligence Monitoring Study,2025,False,
+H355,https://openalex.org/W4404899430,Identifying accident prone areas and factors influencing the severity of crashes using machine learning and spatial analyses,2024,False,
+H356,https://openalex.org/W4409628249,Clinical Trial Notifications Triggered by Artificial Intelligence–Detected Cancer Progression,2025,False,
+H357,https://openalex.org/W4220840737,Highly accelerated 3D MPRAGE using deep neural network–based reconstruction for brain imaging in children and young adults,2022,False,
+H358,https://openalex.org/W4391641484,Assessing the Efficiency of Machine Learning Techniques on Multiple Cloud Platforms for Detecting Breast Cancer,2023,True,Breast cancer
+H359,https://openalex.org/W4410540175,"Behavioral insights and hotspot identification: Integrating natural language processing, machine learning and geospatial analyses of cyclist crashes",2025,False,
+H360,https://openalex.org/W4404596413,Session-by-Session Prediction of Anti-Endothelial Growth Factor Injection Needs in Neovascular Age-Related Macular Degeneration Using Optical-Coherence-Tomography-Derived Features and Machine Learning,2024,True,Blindness and vision loss
+H361,https://openalex.org/W4283726608,Targeting non-structural proteins of Hepatitis C virus for predicting repurposed drugs using QSAR and machine learning approaches,2022,True,Acute hepatitis
+H362,https://openalex.org/W3082462506,Sentinel-2 Multitemporal Bare Soil Composites for predicting soil properties using machine learning methods,2020,False,
+H363,https://openalex.org/W4214738435,[A comparative study of artificial intelligence nasal polyp classification based on whole-slide imaging and JESREC diagnostic criteria].,2022,False,
+H364,https://openalex.org/W4285378910,Hyperspectral Image Classification using Machine Learning,2021,False,
+H365,https://openalex.org/W4400009965,Artificial intelligence: a new cutting-edge tool in spine surgery,2024,False,
+H366,https://openalex.org/W2910963184,RETRACTED ARTICLE: Automatic detection of lung cancer from biomedical data set using discrete AdaBoost optimized ensemble learning generalized neural networks,2019,True,"Tracheal, bronchus, and lung cancer"
+H367,https://openalex.org/W3169760777,Using deep learning to identify recent positive selection in malaria parasite sequence data,2021,True,Malaria
+H368,https://openalex.org/W4362612839,Performance Analysis of Deep Learning based Segmentation of Retinal Lesions in Fundus Images,2023,False,
+H369,https://openalex.org/W4360841612,Artificial Intelligence and the second trimester of pregnancy: A literature survey,2023,False,
+H370,https://openalex.org/W3109762849,Training confounder-free deep learning models for medical applications,2020,False,
+H371,https://openalex.org/W4417013006,Machine learning uncovers prognostically distinct myeloma cast nephropathy phenotypes not captured by standard risk stratification systems,2025,False,
+H372,https://openalex.org/W2745401084,Can machine learning complement traditional medical device surveillance? A case-study of dual-chamber implantable cardioverter&amp;ndash;defibrillators,2017,False,
+H373,https://openalex.org/W4405871401,Multi-objective optimization of bionic leaf-vein flow field for a PEMEC based on neural network and genetic algorithm,2024,False,
+H374,https://openalex.org/W4315632146,Automated grading system of retinal arterio-venous crossing patterns: A deep learning approach replicating ophthalmologist’s diagnostic process of arteriolosclerosis,2023,False,
+H375,https://openalex.org/W4400129712,The performance of artificial intelligence in the exams of tourist guidance,2024,False,
+H376,https://openalex.org/W4412423085,Predictive estimations of health systems resilience using machine learning,2025,False,
+H377,https://openalex.org/W4242535372,Analysis on Diagnosing Breast Cancer using Machine Learning Algorithms,2020,True,Breast cancer
+H378,https://openalex.org/W3136098559,Deep learning-based tumor microenvironment analysis in colon adenocarcinoma histopathological whole-slide images,2021,False,
+H379,https://openalex.org/W4220705936,"The Value of Artificial Intelligence Film Reading System Based on Deep Learning in the Diagnosis of Non-Small-Cell Lung Cancer and the Significance of Efficacy Monitoring: A Retrospective, Clinical, Nonrandomized, Controlled Study",2022,True,"Tracheal, bronchus, and lung cancer"
+H380,https://openalex.org/W3196783581,Prediction of Hemorrhagic Transformation after Ischemic Stroke Using Machine Learning,2021,True,Stroke
+H381,https://openalex.org/W4411714654,ASLERNet: an automated skin lesion extraction and refinement deep learning system,2025,False,
+H382,https://openalex.org/W4389766824,Deep Learning-Based Localization and Detection of Malpositioned Endotracheal Tube on Portable Supine Chest Radiographs in Intensive and Emergency Medicine: A Multicenter Retrospective Study*,2023,False,
+H383,https://openalex.org/W3153903133,Prognosis of Diabetes Mellitus using Machine Learning Techniques,2021,True,Diabetes mellitus
+H384,https://openalex.org/W4252691323,Classification of Breast Cancer Histopathology Images using Machine Learning Algorithms,2020,True,Breast cancer
+H385,https://openalex.org/W4205153254,Machine Learning-Based COVID-19 Patients Triage Algorithm Using Patient-Generated Health Data From Nationwide Multicenter Database,2022,True,COVID-19
+H386,https://openalex.org/W3122306995,Estimating the blood glucose of serum optical spectrum using support vector regression,2021,True,Diabetes mellitus
+H387,https://openalex.org/W4324152567,<scp>BUS‐CAD</scp>: A computer‐aided diagnosis system for breast tumor classification in ultrasound images using grid‐search‐optimized machine learning algorithms with extended and Boruta‐selected features,2023,True,Breast cancer
+H388,https://openalex.org/W3111210039,Automated segmentation and diagnosis of pneumothorax on chest X-rays with fully convolutional multi-scale ScSE-DenseNet: a retrospective study,2020,False,
+H389,https://openalex.org/W4387827645,Machine Learning for the Prediction of Anemia in Children Under 5 Years of Age by Analyzing their Nutritional Status Using Data Mining,2023,False,
+H390,https://openalex.org/W4293812499,Ultrasonic Carotid Blood Flow Velocimetry Based on Deep Complex Neural Network,2022,False,
+H391,https://openalex.org/W7117137098,Harnessing Artificial Intelligence for Multidisciplinary Team Reporting in Breast Cancer: A Comparative Feasibility Study,2025,True,Breast cancer
+H392,https://openalex.org/W3214782339,Large-Scale EEG Neural Network Changes in Response to Therapeutic TMS,2021,False,
+H393,https://openalex.org/W4402715649,Deep Convolutional Neural Network Model for the Differential Diagnosis of Schizophrenia Using EEG Signals,2024,True,Schizophrenia
+H394,https://openalex.org/W3208618402,An Extensive Survey on Applications of Advanced Deep Learning Algorithms on Detection of Neurodegenerative Diseases and in Tackling the Security Threats in their Treatment Protocol,2021,True,Alzheimer's disease and other dementias
+H395,https://openalex.org/W4414993397,Development of machine learning models for chronic fatigue prediction in granulomatosis with polyangiitis,2025,False,
+H396,https://openalex.org/W4412419453,Preserving noise texture through training data curation for deep learning denoising of high‐resolution cardiac EID‐CT,2025,False,
+H397,https://openalex.org/W4220788738,Machine learning powered Mueller matrix microscope for collagen and elastin visualization in the mouse cervix,2022,False,
+H398,https://openalex.org/W2897848289,GW29-e0534 Coronary artery disease in patients with abnormal myocardial perfusion can be predicted using artificial neural network,2018,True,Ischemic heart disease
+H399,https://openalex.org/W4416448847,Integrative machine learning approach to uncover gene expression and immune landscape insights in colorectal cancer racial disparities 2540,2025,True,Colon and rectum cancer

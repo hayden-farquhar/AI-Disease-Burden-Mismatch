@@ -15,6 +15,7 @@ import re
 import pandas as pd
 
 from src.collect.gbd_causes import GBD_CAUSE_DICTIONARY, get_all_search_terms_flat
+from src.collect.gbd_name_mapping import OUR_TO_GBD_NAME
 
 # Titles containing these terms are excluded (not human medical research)
 EXCLUSION_PATTERNS = [
@@ -49,40 +50,13 @@ ORGAN_CANCER_MAP = {
 # Additional synonym rules that supplement the main dictionary.
 # These catch generic terms the dictionary misses.
 EXTRA_SYNONYMS = {
-    "Ischaemic heart disease": [
-        r"\bcardiovascular disease\b", r"\bheart disease\b",
-        r"\bcardiac disease\b", r"\bcoronary\b",
-    ],
-    "Atrial fibrillation and flutter": [
-        r"\barrhythmia\b", r"\batrial\b",
-    ],
-    "Falls": [
-        r"\bfracture\b", r"\bosteoporotic\b.*\bfracture\b",
-        r"\bhip fracture\b",
-    ],
-    "Colon and rectum cancer": [
-        r"\bpolyp\b.*\b(?:colon|rect|colorect|bowel|colonoscop)\b",
-        r"\b(?:colon|rect|colorect|bowel|colonoscop)\b.*\bpolyp\b",
-        r"\bpolyp detection\b", r"\bpolyp segmentation\b",
-    ],
-    "Aortic aneurysm": [
-        r"\baneurysm\b",
-    ],
-    "Chronic obstructive pulmonary disease": [
-        r"\blung disease\b", r"\bpulmonary disease\b",
-    ],
-    "Cirrhosis and other chronic liver diseases": [
-        r"\bliver disease\b",
-    ],
-    "Epilepsy": [
-        r"\bepileptic\b",
-    ],
-    "Chronic kidney disease": [
-        r"\bkidney disease\b", r"\brenal disease\b",
-    ],
-    "Malignant skin melanoma": [
-        r"\bskin disease\b", r"\bskin disorder\b",
-    ],
+    # Revised 2026-12-06 to follow the validation coding rules: generic disease groups
+    # ("heart disease", "cardiovascular disease", "arrhythmia", "lung disease", "skin disease",
+    # "aneurysm", "fracture") and precancerous polyps no longer map to a specific Level 3 cause.
+    "Ischaemic heart disease": [r"\bcoronary\b"],
+    "Cirrhosis and other chronic liver diseases": [r"\bliver disease\b"],
+    "Epilepsy": [r"\bepileptic\b"],
+    "Chronic kidney disease": [r"\bkidney disease\b", r"\brenal disease\b"],
 }
 
 
@@ -151,7 +125,14 @@ def map_title_to_causes(title: str) -> list[str]:
     # Supplementary: extra synonym matching
     matched_causes |= _match_extra_synonyms(title_lower)
 
-    return sorted(matched_causes)
+    # Upper-case AIDS only (avoids "hearing aids", "walking aids", "AI aids diagnosis")
+    if re.search(r"\bAIDS\b", title) and not title.isupper():
+        matched_causes.add("HIV/AIDS")
+
+    # Collapse dictionary entries to GBD causes before counting, so that fractional
+    # weights are 1/(number of distinct GBD causes), e.g. type 2 diabetes + diabetic
+    # retinopathy is one cause (Diabetes mellitus), not two.
+    return sorted({OUR_TO_GBD_NAME.get(c, c) for c in matched_causes})
 
 
 def map_concepts_to_causes(concepts_json: str) -> list[str]:

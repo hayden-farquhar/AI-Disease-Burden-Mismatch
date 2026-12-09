@@ -1,0 +1,116 @@
+cause_name,group,reason,treatment_year,first_dataset,first_dataset_doi,first_dataset_url,date_uncertain_tcga,borderline_only
+Malignant skin melanoma,excluded,first dataset before 2017 (always treated),,PH2,10.1109/EMBC.2013.6610779,https://www.fc.up.pt/addi/ph2%20database.html,False,False
+Leprosy,treated,,2021,AI4leprosy,10.1016/j.lana.2022.100192,https://doi.org/10.35078/1PSIEL,False,True
+Thyroid cancer,excluded,first dataset before 2017 (always treated),,TCGA-THCA,10.1016/j.cell.2014.09.050,https://portal.gdc.cancer.gov/projects/TCGA-THCA,True,False
+Inflammatory bowel disease,treated,,2017,Kvasir,10.1145/3083187.3083212,https://datasets.simula.no/kvasir/,False,False
+Multiple sclerosis,excluded,first dataset before 2017 (always treated),,MICCAI 2008 MS Lesion Segmentation Challenge,10.54294/lmkqvm,https://www.nitrc.org/projects/msseg/,False,False
+Brain and central nervous system cancer,excluded,first dataset before 2017 (always treated),,BraTS (Multimodal Brain Tumor Segmentation),10.1109/TMI.2014.2377694,https://www.med.upenn.edu/cbica/brats/,False,False
+Breast cancer,excluded,first dataset before 2017 (always treated),,INbreast,10.1016/j.acra.2011.09.014,https://www.academicradiology.org/article/S1076-6332(11)00451-X/,False,False
+Parkinson's disease,excluded,first dataset before 2017 (always treated),,UCI Parkinsons (dysphonia),10.1109/TBME.2008.2005954,https://archive.ics.uci.edu/dataset/174/parkinsons,False,False
+Atrial fibrillation and flutter,excluded,first dataset before 2017 (always treated),,MIT-BIH Atrial Fibrillation Database,10.13026/C2MW2D,https://physionet.org/content/afdb/,False,False
+Prostate cancer,excluded,first dataset before 2017 (always treated),,PROMISE12,10.1016/j.media.2013.12.002,https://promise12.grand-challenge.org/,False,False
+Blindness and vision loss,treated,,2018,Kermany retinal OCT,10.1016/j.cell.2018.02.010,https://data.mendeley.com/datasets/rscbjbr9sj,False,False
+Lip and oral cavity cancer,excluded,first dataset before 2017 (always treated),,TCGA-HNSC,10.1038/nature14129,https://portal.gdc.cancer.gov/projects/TCGA-HNSC,True,False
+Chagas disease,never_treated,,,,,,False,False
+Motor neuron disease,excluded,first dataset before 2017 (always treated),,PRO-ACT,10.1212/WNL.0000000000000951,https://ncri1.partners.org/proact,False,False
+Kidney cancer,excluded,first dataset before 2017 (always treated),,TCGA-KIRC,10.1038/nature12222,https://portal.gdc.cancer.gov/projects/TCGA-KIRC,True,False
+Aortic aneurysm,never_treated,,,,,,False,False
+Nasopharynx cancer,excluded,first dataset after 2022,,SegRap2023,10.48550/arXiv.2312.09576,https://segrap2023.grand-challenge.org/,False,False
+Bladder cancer,excluded,first dataset before 2017 (always treated),,TCGA-BLCA,10.1038/nature12965,https://portal.gdc.cancer.gov/projects/TCGA-BLCA,True,False
+Dengue,treated,,2017,DengAI: Predicting Disease Spread,,https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/,False,True
+Other cardiovascular and circulatory diseases,never_treated,,,,,,False,False
+Alzheimer's disease and other dementias,excluded,first dataset before 2017 (always treated),,OASIS,10.1162/jocn.2007.19.9.1498,https://sites.wustl.edu/oasisbrains/,False,False
+Rheumatoid arthritis,never_treated,,,,,,False,False
+Liver cancer,excluded,first dataset before 2017 (always treated),,3D-IRCADb-01,,https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/,False,False
+Uterine cancer,excluded,first dataset before 2017 (always treated),,TCGA-UCEC,10.1038/nature12113,https://portal.gdc.cancer.gov/projects/TCGA-UCEC,True,False
+Ovarian cancer,excluded,first dataset before 2017 (always treated),,TCGA-OV,10.1038/nature10166,https://portal.gdc.cancer.gov/projects/TCGA-OV,True,False
+"Tracheal, bronchus, and lung cancer",excluded,first dataset before 2017 (always treated),,LIDC-IDRI,10.1118/1.3528204,https://www.cancerimagingarchive.net/collection/lidc-idri/,False,False
+Colon and rectum cancer,excluded,first dataset before 2017 (always treated),,TCGA-COAD/READ,10.1038/nature11252,https://portal.gdc.cancer.gov/projects/TCGA-COAD,True,False
+Mesothelioma,treated,,2018,TCGA-MESO,10.1158/2159-8290.CD-18-0804,https://portal.gdc.cancer.gov/projects/TCGA-MESO,True,False
+Other chronic respiratory diseases,excluded,first dataset before 2017 (always treated),,HUG Interstitial Lung Disease database,10.1016/j.compmedimag.2011.07.003,https://medgift.hevs.ch/wordpress/databases/ild-database/,False,False
+Cervical cancer,treated,,2017,Intel & MobileODT Cervical Cancer Screening,,https://www.kaggle.com/c/intel-mobileodt-cervical-cancer-screening,False,False
+Psoriasis,never_treated,,,,,,False,False
+Multiple myeloma,treated,,2021,SegPC-2021,10.1016/j.media.2022.102677,https://segpc-2021.grand-challenge.org/,False,False
+Appendicitis,excluded,first dataset after 2022,,Regensburg Pediatric Appendicitis,10.1016/j.media.2023.103042,https://zenodo.org/records/7669442,False,False
+Leukemia,excluded,first dataset before 2017 (always treated),,ALL-IDB,10.1109/ICIP.2011.6115881,https://scotti.di.unimi.it/all/,False,False
+Acne vulgaris,treated,,2019,ACNE04,10.1109/ICCV.2019.01074,https://github.com/xpwu95/LDL,False,False
+Gallbladder and biliary tract cancer,treated,,2017,TCGA-CHOL,10.1016/j.celrep.2017.02.033,https://portal.gdc.cancer.gov/projects/TCGA-CHOL,True,False
+Pancreatic cancer,treated,,2017,TCGA-PAAD,10.1016/j.ccell.2017.07.007,https://portal.gdc.cancer.gov/projects/TCGA-PAAD,True,False
+Trachoma,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+Pancreatitis,never_treated,,,,,,False,False
+Idiopathic epilepsy,excluded,first dataset before 2017 (always treated),,Bonn EEG,10.1103/PhysRevE.64.061907,https://www.ukbonn.de/epileptologie/arbeitsgruppen/ag-lehnertz-neurophysik/downloads/,False,False
+Diabetes mellitus,excluded,first dataset before 2017 (always treated),,Messidor,10.5566/ias.1155,https://www.adcis.net/en/third-party/messidor/,False,False
+Hypertensive heart disease,never_treated,,,,,,False,False
+Acute hepatitis,never_treated,,,,,,False,False
+Autism spectrum disorders,excluded,first dataset before 2017 (always treated),,ABIDE I,10.1038/mp.2013.78,https://fcon_1000.projects.nitrc.org/indi/abide/,False,False
+Cardiomyopathy and myocarditis,treated,,2018,ACDC,10.1109/TMI.2018.2837502,https://www.creatis.insa-lyon.fr/Challenge/acdc/,False,False
+Osteoarthritis,excluded,first dataset before 2017 (always treated),,Osteoarthritis Initiative (OAI),10.1016/j.joca.2008.06.016,https://nda.nih.gov/oai,False,False
+Attention-deficit/hyperactivity disorder,excluded,first dataset before 2017 (always treated),,ADHD-200,10.3389/fnsys.2012.00062,https://fcon_1000.projects.nitrc.org/indi/adhd200/,False,False
+Stomach cancer,excluded,first dataset before 2017 (always treated),,TCGA-STAD,10.1038/nature13480,https://portal.gdc.cancer.gov/projects/TCGA-STAD,True,False
+Chronic kidney disease,excluded,first dataset before 2017 (always treated),,UCI Chronic Kidney Disease,10.24432/C5G020,https://archive.ics.uci.edu/dataset/336/chronic+kidney+disease,False,False
+COVID-19,excluded,COVID-19: no pre-period,,BIMCV COVID-19+,10.48550/arXiv.2006.01174,https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/,False,False
+Gout,never_treated,,,,,,False,False
+Leishmaniasis,never_treated,,,,,,False,False
+Esophageal cancer,treated,,2017,TCGA-ESCA,10.1038/nature20805,https://portal.gdc.cancer.gov/projects/TCGA-ESCA,True,False
+Ischemic heart disease,excluded,first dataset before 2017 (always treated),,UCI Heart Disease (Cleveland),10.1016/0002-9149(89)90524-9,https://archive.ics.uci.edu/dataset/45/heart+disease,False,False
+Larynx cancer,treated,,2017,Laryngeal Dataset (Moccia NBI patches),10.1117/1.JMI.4.3.034502,https://zenodo.org/record/1003200,False,True
+Urinary diseases and male infertility,treated,,2019,VISEM,10.1145/3304109.3325814,https://datasets.simula.no/visem/,False,False
+Schizophrenia,excluded,first dataset before 2017 (always treated),,MLSP 2014 Schizophrenia Classification,,https://www.kaggle.com/c/mlsp-2014-mri,False,False
+Testicular cancer,treated,,2018,TCGA-TGCT,10.1016/j.celrep.2018.05.039,https://portal.gdc.cancer.gov/projects/TCGA-TGCT,True,False
+Hodgkin lymphoma,never_treated,,,,,,False,False
+Cirrhosis and other chronic liver diseases,excluded,first dataset before 2017 (always treated),,ILPD (Indian Liver Patient Dataset),10.24432/C5D02C,https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset,False,False
+"Endocrine, metabolic, blood, and immune disorders",excluded,first dataset before 2017 (always treated),,UCI Thyroid Disease,10.24432/C5D010,https://archive.ics.uci.edu/dataset/102/thyroid+disease,False,True
+Maternal disorders,excluded,first dataset after 2022,,UCI Maternal Health Risk,10.24432/C5DP5D,https://archive.ics.uci.edu/dataset/863/maternal+health+risk,False,True
+Tuberculosis,excluded,first dataset before 2017 (always treated),,Shenzhen & Montgomery County CXR,10.3978/j.issn.2223-4292.2014.11.20,https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html,False,False
+Lower respiratory infections,treated,,2017,ChestX-ray14,10.1109/CVPR.2017.369,https://nihcc.app.box.com/v/ChestXray-NIHCC,False,False
+Oral disorders,treated,,2022,Tufts Dental Database,10.1109/JBHI.2021.3117575,http://tdd.ece.tufts.edu/,False,False
+Asthma,never_treated,,,,,,False,False
+Depressive disorders,excluded,first dataset before 2017 (always treated),,AVEC 2013 depression corpus,10.1145/2512530.2512533,https://avec2013-db.sspnet.eu/,False,False
+Stroke,excluded,first dataset before 2017 (always treated),,ISLES 2015,10.1016/j.media.2016.07.009,https://www.isles-challenge.org/ISLES2015/,False,False
+Self-harm,treated,,2019,UMD Reddit Suicidality Dataset (CLPsych 2019),10.18653/v1/W19-3003,https://users.umiacs.umd.edu/~resnik/umd_reddit_suicidality_dataset.html,False,False
+Gynecological diseases,treated,,2019,GLENDA,10.1007/978-3-030-37734-2_36,https://ftp.itec.aau.at/datasets/GLENDA/,False,False
+Schistosomiasis,never_treated,,,,,,False,False
+Chronic obstructive pulmonary disease,treated,,2017,ICBHI 2017 Respiratory Sound Database,10.1088/1361-6579/ab03ea,https://bhichallenge.med.auth.gr/,False,False
+Upper respiratory infections,never_treated,,,,,,False,False
+Poisonings,never_treated,,,,,,False,False
+Bipolar disorder,treated,,2018,Turkish Audio-Visual Bipolar Disorder Corpus,10.1109/ACIIAsia.2018.8470362,https://www.cmpe.boun.edu.tr/~salah/bipolar/,False,True
+Protein-energy malnutrition,never_treated,,,,,,False,False
+Other musculoskeletal disorders,never_treated,,,,,,False,False
+Non-Hodgkin lymphoma,excluded,first dataset before 2017 (always treated),,IICBU-2008 Malignant Lymphoma,10.1007/s11517-008-0380-5,https://ome.grc.nia.nih.gov/iicbu2008/,False,False
+Eating disorders,treated,,2019,eRisk 2019 (early anorexia detection),10.1007/978-3-030-28577-7_27,https://erisk.irlab.org/,False,True
+Falls,excluded,first dataset before 2017 (always treated),,UR Fall Detection,10.1016/j.cmpb.2014.09.005,http://fenix.ur.edu.pl/~mkepski/ds/uf.html,False,False
+HIV/AIDS,excluded,first dataset before 2017 (always treated),,Stanford HIVDB genotype-phenotype datasets,10.1073/pnas.0607274103,https://hivdb.stanford.edu/pages/genopheno.dataset.html,False,False
+Malaria,treated,,2018,NIH/NLM Malaria Cell Images,10.7717/peerj.4568,https://lhncbc.nlm.nih.gov/LHC-research/LHC-projects/image-processing/malaria-datasheet.html,False,False
+Dermatitis,never_treated,,,,,,False,False
+Intestinal nematode infections,treated,,2022,Chula-ParasiteEgg-11 (ICIP 2022 challenge),10.1109/ICIP46576.2022.9897267,https://icip2022challenge.piclab.ai/,False,False
+Drug use disorders,never_treated,,,,,,False,False
+Endocarditis,never_treated,,,,,,False,False
+Hemoglobinopathies and hemolytic anemias,excluded,first dataset before 2017 (always treated),,erythrocytesIDB,10.1109/JBHI.2014.2356402,http://erythrocytesidb.uib.es/,False,False
+Sexually transmitted infections excluding HIV,never_treated,,,,,,False,False
+Upper digestive system diseases,treated,,2017,Kvasir (oesophagitis class),10.1145/3083187.3083212,https://datasets.simula.no/kvasir/,False,False
+Encephalitis,never_treated,,,,,,False,False
+Neck pain,never_treated,,,,,,False,False
+Gallbladder and biliary diseases,never_treated,,,,,,False,False
+Rabies,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+Low back pain,treated,,2019,Lumbar Spine MRI Dataset (Sudirman),10.17632/k57fr854j2.1,https://data.mendeley.com/datasets/k57fr854j2,False,True
+Neonatal disorders,excluded,first dataset before 2017 (always treated),,CTU-UHB Intrapartum CTG Database,10.1186/1471-2393-14-16,https://physionet.org/content/ctu-uhb-ctgdb/,False,False
+Conflict and terrorism,never_treated,,,,,,False,False
+Vitamin A deficiency,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+"Fire, heat, and hot substances",never_treated,,,,,,False,False
+Onchocerciasis,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+Headache disorders,never_treated,,,,,,False,False
+Congenital birth defects,treated,,2020,ImageCHD,10.1007/978-3-030-59719-1_8,https://github.com/XiaoweiXu/ImageCHD-A-3D-Computed-Tomography-Image-Dataset-for-Classification-of-Congenital-Heart-Disease,False,False
+Age-related and other hearing loss,never_treated,,,,,,False,False
+Alcohol use disorders,excluded,first dataset before 2017 (always treated),,UCI EEG Database (alcoholism),10.24432/C5TS3D,https://archive.ics.uci.edu/dataset/121/eeg+database,False,False
+Interpersonal violence,never_treated,,,,,,False,False
+Idiopathic developmental intellectual disability,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+Lymphatic filariasis,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+Meningitis,never_treated,,,,,,False,False
+Anxiety disorders,never_treated,,,,,,False,False
+Dietary iron deficiency,never_treated,,,,,,False,False
+Diarrheal diseases,never_treated,,,,,,False,False
+Rheumatic heart disease,never_treated,,,,,,False,False
+Drowning,never_treated,,,,,,False,False
+Typhoid and paratyphoid,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False
+Road injuries,never_treated,,,,,,False,False
+Conduct disorder,excluded,fewer than 10 AI papers 2015-2025,,,,,False,False

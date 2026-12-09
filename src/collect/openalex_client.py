@@ -8,6 +8,7 @@ Strategy: title.search for AI/ML terms (ensures AI is central to the paper)
 Expected yield: ~190,000 publications.
 """
 
+import os
 import json
 import time
 from pathlib import Path
@@ -19,7 +20,7 @@ import requests
 DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "openalex"
 
 BASE_URL = "https://api.openalex.org/works"
-MAILTO = "your.email@example.com"  # Replace with your email for OpenAlex polite pool
+MAILTO = os.environ.get("OPENALEX_MAILTO", "")  # contact address for the OpenAlex polite pool (optional)
 
 # AI/ML search terms for title (pipe = OR in OpenAlex)
 AI_SEARCH_TERMS = (

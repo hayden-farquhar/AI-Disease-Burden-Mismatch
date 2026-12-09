@@ -1,0 +1,125 @@
+V250|BRAIN|
+V251|NONE|ambig: aortic stenosis (OCVD)
+V252|SELF;DEP|ambig: suicidal ideation
+V253|AUT;ADHD|
+V254|PARK|
+V255|NONE|
+V256|NONE|
+V257|CIRR|ambig: NAFLD
+V258|NONE|
+V259|NONE|nonmed
+V260|STROKE|
+V261|NONE|
+V262|NONE|
+V263|GYN|ambig: PCOS
+V264|COVID|
+V265|NONE|truncated title
+V266|NONE|generic head and neck
+V267|NONE|nonmed
+V268|NONE|
+V269|NONE|
+V270|NONE|
+V271|NONE|nonmed
+V272|COLO|
+V273|NONE|nonmed
+V274|COLO|
+V275|HODG|
+V276|BRCA|
+V277|ROAD|ambig: crash prediction (nonmed?)
+V278|BLIND;DM|ambig: DR
+V279|NONE|generic cardiac
+V280|DIAR|
+V281|NONE|meningioma (other neoplasm)
+V282|COVID|
+V283|BRAIN|
+V284|NONE|
+V285|LUNG|
+V286|BLIND|
+V287|NONE|nonmed
+V288|NONE|sports injury
+V289|MEL|
+V290|BLIND;DM|ambig: DR
+V291|PARK;ALZ|
+V292|NONE|nonmed
+V293|MEL|ambig: skin cancer unspecified
+V294|PSOR|
+V295|ORALD|
+V296|RA|
+V297|NONE|
+V298|LUNG|ambig: lung nodule
+V299|NONE|osteosarcoma/osteonecrosis
+V300|NONE|
+V301|PARK|
+V302|NONE|
+V303|STROKE|ambig: covert cerebrovascular disease
+V304|COVID;LRI;TB|
+V305|MAT|
+V306|LIVC|
+V307|NONE|generic lung disease
+V308|STOM|
+V309|NONE|nonmed
+V310|ORALD|
+V311|NONE|bacteraemia not GBD L3
+V312|DM|ambig: GDM
+V313|NONE|
+V314|BLIND|
+V315|BLIND|ambig
+V316|MEL|
+V317|COVID|
+V318|NONE|
+V319|NONE|
+V320|COLO|
+V321|NONE|anal fistula (other digestive)
+V322|MEL|
+V323|NONE|
+V324|NONE|
+V325|LUNG|ambig: pulmonary nodule
+V326|UTER|
+V327|LUNG|
+V328|NONE|nonmed
+V329|BRCA|
+V330|NONE|
+V331|NONE|
+V332|NONE|
+V333|BLIND|
+V334|NONE|
+V335|NONE|nonmed
+V336|PANC|
+V337|NONE|GIST (other neoplasm)
+V338|MS|
+V339|STROKE|ambig: ICH (also trauma)
+V340|NEO|
+V341|OCVD|ambig: aortic stenosis
+V342|BRCA|
+V343|ORALD|ambig: third molar
+V344|NONE|generic arrhythmia
+V345|BRCA|
+V346|NONE|nonmed
+V347|PANC|
+V348|UTER|
+V349|UPDIG|ambig: Barrett's oesophagus
+V350|THYC|ambig: thyroid nodule
+V351|NONE|
+V352|NONE|
+V353|NONE|generic heart disease
+V354|NONE|
+V355|ALZ|
+V356|NONE|nonmed
+V357|BRCA|
+V358|NONE|generic arrhythmia
+V359|MAL|
+V360|NONE|nonmed
+V361|NONE|nonmed
+V362|BRCA|
+V363|GYN;ENDO|ambig: PCOS, thyroid
+V364|COVID|
+V365|CONG|
+V366|NONE|nonmed
+V367|LRI|
+V368|NONE|
+V369|BRCA|
+V370|CKD|
+V371|NONE|not AI
+V372|BRCA|
+V373|NONE|
+V374|LUNG|

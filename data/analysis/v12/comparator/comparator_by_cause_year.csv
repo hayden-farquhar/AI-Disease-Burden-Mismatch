@@ -1,0 +1,1277 @@
+cause,year,ai,all,llm,non_ai
+Acne vulgaris,2015,0.0,708.0,0.0,708.0
+Acne vulgaris,2016,0.0,756.0,0.0,756.0
+Acne vulgaris,2017,0.0,784.0,0.0,784.0
+Acne vulgaris,2018,4.0,792.0,0.0,788.0
+Acne vulgaris,2019,3.0,1026.0,0.0,1023.0
+Acne vulgaris,2020,0.0,1079.0,0.0,1079.0
+Acne vulgaris,2021,5.0,1135.0,0.0,1130.0
+Acne vulgaris,2022,6.0,1097.0,0.0,1091.0
+Acne vulgaris,2023,3.0,1260.0,3.0,1257.0
+Acne vulgaris,2024,3.0,1418.0,3.0,1415.0
+Acne vulgaris,2025,8.0,1551.0,0.0,1543.0
+Acute hepatitis,2015,1.0,6171.0,0.0,6170.0
+Acute hepatitis,2016,2.0,6107.0,0.0,6105.0
+Acute hepatitis,2017,6.0,5897.0,0.0,5891.0
+Acute hepatitis,2018,3.0,5746.0,0.0,5743.0
+Acute hepatitis,2019,12.0,5663.0,0.0,5651.0
+Acute hepatitis,2020,15.0,5221.0,0.0,5206.0
+Acute hepatitis,2021,25.0,5052.0,0.0,5027.0
+Acute hepatitis,2022,27.0,4476.0,0.0,4449.0
+Acute hepatitis,2023,26.0,4035.0,0.0,4009.0
+Acute hepatitis,2024,44.0,4230.0,2.0,4186.0
+Acute hepatitis,2025,59.0,4393.0,3.0,4334.0
+Age-related and other hearing loss,2015,3.0,1987.0,0.0,1984.0
+Age-related and other hearing loss,2016,2.0,1965.0,0.0,1963.0
+Age-related and other hearing loss,2017,1.0,2034.0,0.0,2033.0
+Age-related and other hearing loss,2018,10.0,2053.0,0.0,2043.0
+Age-related and other hearing loss,2019,9.0,2508.0,0.0,2499.0
+Age-related and other hearing loss,2020,8.0,2453.0,0.0,2445.0
+Age-related and other hearing loss,2021,13.0,2482.0,0.0,2469.0
+Age-related and other hearing loss,2022,13.0,2170.0,0.0,2157.0
+Age-related and other hearing loss,2023,18.0,2273.0,0.0,2255.0
+Age-related and other hearing loss,2024,23.0,2525.0,0.0,2502.0
+Age-related and other hearing loss,2025,27.0,2574.0,2.0,2547.0
+Alcohol use disorders,2015,0.0,666.0,0.0,666.0
+Alcohol use disorders,2016,0.0,557.0,0.0,557.0
+Alcohol use disorders,2017,0.0,657.0,0.0,657.0
+Alcohol use disorders,2018,1.0,621.0,0.0,620.0
+Alcohol use disorders,2019,8.0,665.0,0.0,657.0
+Alcohol use disorders,2020,1.0,719.0,0.0,718.0
+Alcohol use disorders,2021,5.0,742.0,0.0,737.0
+Alcohol use disorders,2022,1.0,675.0,0.0,674.0
+Alcohol use disorders,2023,2.0,688.0,0.0,686.0
+Alcohol use disorders,2024,4.0,737.0,1.0,733.0
+Alcohol use disorders,2025,5.0,879.0,0.0,874.0
+Alzheimer's disease and other dementias,2015,19.0,9328.0,0.0,9309.0
+Alzheimer's disease and other dementias,2016,33.0,10373.0,0.0,10340.0
+Alzheimer's disease and other dementias,2017,45.0,11547.0,0.0,11502.0
+Alzheimer's disease and other dementias,2018,88.0,11447.0,0.0,11359.0
+Alzheimer's disease and other dementias,2019,148.0,12220.0,1.0,12072.0
+Alzheimer's disease and other dementias,2020,180.0,11461.0,0.0,11281.0
+Alzheimer's disease and other dementias,2021,255.0,12148.0,0.0,11893.0
+Alzheimer's disease and other dementias,2022,346.0,12120.0,1.0,11774.0
+Alzheimer's disease and other dementias,2023,369.0,12714.0,5.0,12345.0
+Alzheimer's disease and other dementias,2024,486.0,15158.0,15.0,14672.0
+Alzheimer's disease and other dementias,2025,611.0,19237.0,21.0,18626.0
+Anxiety disorders,2015,1.0,666.0,0.0,665.0
+Anxiety disorders,2016,1.0,613.0,0.0,612.0
+Anxiety disorders,2017,1.0,584.0,0.0,583.0
+Anxiety disorders,2018,1.0,630.0,0.0,629.0
+Anxiety disorders,2019,0.0,615.0,0.0,615.0
+Anxiety disorders,2020,2.0,726.0,0.0,724.0
+Anxiety disorders,2021,3.0,824.0,0.0,821.0
+Anxiety disorders,2022,6.0,743.0,0.0,737.0
+Anxiety disorders,2023,3.0,792.0,0.0,789.0
+Anxiety disorders,2024,7.0,826.0,2.0,819.0
+Anxiety disorders,2025,16.0,987.0,0.0,971.0
+Aortic aneurysm,2015,1.0,997.0,0.0,996.0
+Aortic aneurysm,2016,2.0,987.0,0.0,985.0
+Aortic aneurysm,2017,2.0,992.0,0.0,990.0
+Aortic aneurysm,2018,1.0,961.0,0.0,960.0
+Aortic aneurysm,2019,4.0,958.0,0.0,954.0
+Aortic aneurysm,2020,11.0,1112.0,0.0,1101.0
+Aortic aneurysm,2021,12.0,1130.0,0.0,1118.0
+Aortic aneurysm,2022,18.0,1011.0,0.0,993.0
+Aortic aneurysm,2023,22.0,1071.0,0.0,1049.0
+Aortic aneurysm,2024,31.0,1287.0,0.0,1256.0
+Aortic aneurysm,2025,41.0,1368.0,4.0,1327.0
+Appendicitis,2015,2.0,642.0,0.0,640.0
+Appendicitis,2016,1.0,759.0,0.0,758.0
+Appendicitis,2017,2.0,786.0,0.0,784.0
+Appendicitis,2018,1.0,767.0,0.0,766.0
+Appendicitis,2019,2.0,803.0,0.0,801.0
+Appendicitis,2020,6.0,1012.0,0.0,1006.0
+Appendicitis,2021,6.0,1071.0,0.0,1065.0
+Appendicitis,2022,3.0,1084.0,0.0,1081.0
+Appendicitis,2023,11.0,977.0,1.0,966.0
+Appendicitis,2024,14.0,1053.0,3.0,1039.0
+Appendicitis,2025,22.0,1183.0,3.0,1161.0
+Asthma,2015,2.0,3493.0,0.0,3491.0
+Asthma,2016,4.0,3617.0,0.0,3613.0
+Asthma,2017,4.0,3703.0,0.0,3699.0
+Asthma,2018,14.0,3756.0,0.0,3742.0
+Asthma,2019,9.0,3975.0,0.0,3966.0
+Asthma,2020,19.0,4152.0,0.0,4133.0
+Asthma,2021,29.0,4027.0,0.0,3998.0
+Asthma,2022,28.0,3851.0,0.0,3823.0
+Asthma,2023,27.0,3681.0,0.0,3654.0
+Asthma,2024,42.0,3916.0,3.0,3874.0
+Asthma,2025,82.0,4673.0,13.0,4591.0
+Atrial fibrillation and flutter,2015,3.0,2691.0,0.0,2688.0
+Atrial fibrillation and flutter,2016,3.0,2938.0,0.0,2935.0
+Atrial fibrillation and flutter,2017,5.0,2925.0,0.0,2920.0
+Atrial fibrillation and flutter,2018,12.0,2985.0,0.0,2973.0
+Atrial fibrillation and flutter,2019,29.0,3408.0,0.0,3379.0
+Atrial fibrillation and flutter,2020,58.0,3782.0,0.0,3724.0
+Atrial fibrillation and flutter,2021,80.0,3893.0,0.0,3813.0
+Atrial fibrillation and flutter,2022,96.0,3754.0,0.0,3658.0
+Atrial fibrillation and flutter,2023,94.0,3661.0,0.0,3567.0
+Atrial fibrillation and flutter,2024,120.0,4083.0,6.0,3963.0
+Atrial fibrillation and flutter,2025,158.0,4636.0,7.0,4478.0
+Attention-deficit/hyperactivity disorder,2015,1.0,1355.0,0.0,1354.0
+Attention-deficit/hyperactivity disorder,2016,4.0,1480.0,0.0,1476.0
+Attention-deficit/hyperactivity disorder,2017,2.0,1374.0,0.0,1372.0
+Attention-deficit/hyperactivity disorder,2018,2.0,1385.0,0.0,1383.0
+Attention-deficit/hyperactivity disorder,2019,6.0,1375.0,0.0,1369.0
+Attention-deficit/hyperactivity disorder,2020,11.0,1464.0,0.0,1453.0
+Attention-deficit/hyperactivity disorder,2021,9.0,1499.0,0.0,1490.0
+Attention-deficit/hyperactivity disorder,2022,10.0,1365.0,0.0,1355.0
+Attention-deficit/hyperactivity disorder,2023,17.0,1508.0,0.0,1491.0
+Attention-deficit/hyperactivity disorder,2024,12.0,1545.0,4.0,1533.0
+Attention-deficit/hyperactivity disorder,2025,27.0,1952.0,1.0,1925.0
+Autism spectrum disorders,2015,3.0,2187.0,0.0,2184.0
+Autism spectrum disorders,2016,5.0,2155.0,0.0,2150.0
+Autism spectrum disorders,2017,8.0,2463.0,0.0,2455.0
+Autism spectrum disorders,2018,12.0,2480.0,0.0,2468.0
+Autism spectrum disorders,2019,16.0,2780.0,0.0,2764.0
+Autism spectrum disorders,2020,24.0,2994.0,0.0,2970.0
+Autism spectrum disorders,2021,27.0,3324.0,0.0,3297.0
+Autism spectrum disorders,2022,33.0,3248.0,0.0,3215.0
+Autism spectrum disorders,2023,38.0,3274.0,0.0,3236.0
+Autism spectrum disorders,2024,50.0,3441.0,3.0,3391.0
+Autism spectrum disorders,2025,70.0,3756.0,4.0,3686.0
+Bipolar disorder,2015,6.0,772.0,0.0,766.0
+Bipolar disorder,2016,1.0,726.0,0.0,725.0
+Bipolar disorder,2017,1.0,764.0,0.0,763.0
+Bipolar disorder,2018,2.0,740.0,0.0,738.0
+Bipolar disorder,2019,6.0,780.0,0.0,774.0
+Bipolar disorder,2020,5.0,783.0,0.0,778.0
+Bipolar disorder,2021,7.0,849.0,0.0,842.0
+Bipolar disorder,2022,14.0,810.0,0.0,796.0
+Bipolar disorder,2023,9.0,783.0,0.0,774.0
+Bipolar disorder,2024,14.0,832.0,0.0,818.0
+Bipolar disorder,2025,27.0,1014.0,0.0,987.0
+Bladder cancer,2015,5.0,1807.0,0.0,1802.0
+Bladder cancer,2016,2.0,1809.0,0.0,1807.0
+Bladder cancer,2017,4.0,2006.0,0.0,2002.0
+Bladder cancer,2018,6.0,1938.0,0.0,1932.0
+Bladder cancer,2019,6.0,1990.0,0.0,1984.0
+Bladder cancer,2020,12.0,2241.0,0.0,2229.0
+Bladder cancer,2021,29.0,2509.0,0.0,2480.0
+Bladder cancer,2022,31.0,2364.0,0.0,2333.0
+Bladder cancer,2023,47.0,2335.0,0.0,2288.0
+Bladder cancer,2024,88.0,2861.0,2.0,2773.0
+Bladder cancer,2025,115.0,3167.0,10.0,3052.0
+Blindness and vision loss,2015,6.0,3856.0,0.0,3850.0
+Blindness and vision loss,2016,11.0,4190.0,0.0,4179.0
+Blindness and vision loss,2017,28.0,4327.0,0.0,4299.0
+Blindness and vision loss,2018,38.0,4201.0,0.0,4163.0
+Blindness and vision loss,2019,60.0,4449.0,0.0,4389.0
+Blindness and vision loss,2020,105.0,5110.0,0.0,5005.0
+Blindness and vision loss,2021,120.0,5047.0,0.0,4927.0
+Blindness and vision loss,2022,165.0,5174.0,0.0,5009.0
+Blindness and vision loss,2023,159.0,5077.0,4.0,4918.0
+Blindness and vision loss,2024,194.0,5474.0,20.0,5280.0
+Blindness and vision loss,2025,218.0,6049.0,24.0,5831.0
+Brain and central nervous system cancer,2015,14.0,3565.0,0.0,3551.0
+Brain and central nervous system cancer,2016,18.0,3431.0,0.0,3413.0
+Brain and central nervous system cancer,2017,26.0,3321.0,0.0,3295.0
+Brain and central nervous system cancer,2018,61.0,3513.0,0.0,3452.0
+Brain and central nervous system cancer,2019,119.0,3920.0,0.0,3801.0
+Brain and central nervous system cancer,2020,165.0,3976.0,0.0,3811.0
+Brain and central nervous system cancer,2021,234.0,4455.0,0.0,4221.0
+Brain and central nervous system cancer,2022,281.0,4474.0,0.0,4193.0
+Brain and central nervous system cancer,2023,369.0,4495.0,2.0,4126.0
+Brain and central nervous system cancer,2024,369.0,4919.0,6.0,4550.0
+Brain and central nervous system cancer,2025,388.0,5283.0,13.0,4895.0
+Breast cancer,2015,31.0,11237.0,0.0,11206.0
+Breast cancer,2016,45.0,11568.0,0.0,11523.0
+Breast cancer,2017,52.0,12250.0,0.0,12198.0
+Breast cancer,2018,113.0,12550.0,0.0,12437.0
+Breast cancer,2019,228.0,13672.0,0.0,13444.0
+Breast cancer,2020,304.0,14665.0,0.0,14361.0
+Breast cancer,2021,413.0,15181.0,0.0,14768.0
+Breast cancer,2022,530.0,14982.0,1.0,14452.0
+Breast cancer,2023,748.0,15450.0,8.0,14702.0
+Breast cancer,2024,885.0,17782.0,25.0,16897.0
+Breast cancer,2025,1037.0,20065.0,41.0,19028.0
+COVID-19,2015,0.0,56.0,0.0,56.0
+COVID-19,2016,0.0,54.0,0.0,54.0
+COVID-19,2017,0.0,50.0,0.0,50.0
+COVID-19,2018,1.0,97.0,0.0,96.0
+COVID-19,2019,0.0,277.0,0.0,277.0
+COVID-19,2020,741.0,137038.0,0.0,136297.0
+COVID-19,2021,1680.0,180580.0,1.0,178900.0
+COVID-19,2022,1612.0,148087.0,5.0,146475.0
+COVID-19,2023,1231.0,100824.0,15.0,99593.0
+COVID-19,2024,812.0,64782.0,15.0,63970.0
+COVID-19,2025,474.0,37499.0,20.0,37025.0
+Cardiomyopathy and myocarditis,2015,0.0,2230.0,0.0,2230.0
+Cardiomyopathy and myocarditis,2016,3.0,2396.0,0.0,2393.0
+Cardiomyopathy and myocarditis,2017,0.0,2368.0,0.0,2368.0
+Cardiomyopathy and myocarditis,2018,3.0,2307.0,0.0,2304.0
+Cardiomyopathy and myocarditis,2019,13.0,2453.0,0.0,2440.0
+Cardiomyopathy and myocarditis,2020,15.0,2934.0,0.0,2919.0
+Cardiomyopathy and myocarditis,2021,29.0,3238.0,0.0,3209.0
+Cardiomyopathy and myocarditis,2022,31.0,3413.0,0.0,3382.0
+Cardiomyopathy and myocarditis,2023,44.0,3482.0,0.0,3438.0
+Cardiomyopathy and myocarditis,2024,64.0,3855.0,0.0,3791.0
+Cardiomyopathy and myocarditis,2025,73.0,4584.0,1.0,4511.0
+Cervical cancer,2015,4.0,2127.0,0.0,2123.0
+Cervical cancer,2016,4.0,2005.0,0.0,2001.0
+Cervical cancer,2017,10.0,2108.0,0.0,2098.0
+Cervical cancer,2018,14.0,2213.0,0.0,2199.0
+Cervical cancer,2019,22.0,2503.0,0.0,2481.0
+Cervical cancer,2020,40.0,2669.0,0.0,2629.0
+Cervical cancer,2021,59.0,2803.0,0.0,2744.0
+Cervical cancer,2022,83.0,2745.0,0.0,2662.0
+Cervical cancer,2023,73.0,2654.0,1.0,2581.0
+Cervical cancer,2024,109.0,3243.0,2.0,3134.0
+Cervical cancer,2025,150.0,4028.0,10.0,3878.0
+Chagas disease,2015,1.0,311.0,0.0,310.0
+Chagas disease,2016,1.0,337.0,0.0,336.0
+Chagas disease,2017,0.0,353.0,0.0,353.0
+Chagas disease,2018,0.0,394.0,0.0,394.0
+Chagas disease,2019,1.0,338.0,0.0,337.0
+Chagas disease,2020,1.0,415.0,0.0,414.0
+Chagas disease,2021,5.0,446.0,0.0,441.0
+Chagas disease,2022,4.0,366.0,0.0,362.0
+Chagas disease,2023,6.0,364.0,0.0,358.0
+Chagas disease,2024,2.0,359.0,0.0,357.0
+Chagas disease,2025,1.0,446.0,0.0,445.0
+Chronic kidney disease,2015,2.0,6419.0,0.0,6417.0
+Chronic kidney disease,2016,9.0,6798.0,0.0,6789.0
+Chronic kidney disease,2017,7.0,7028.0,0.0,7021.0
+Chronic kidney disease,2018,13.0,6995.0,0.0,6982.0
+Chronic kidney disease,2019,38.0,8029.0,0.0,7991.0
+Chronic kidney disease,2020,53.0,8744.0,0.0,8691.0
+Chronic kidney disease,2021,65.0,8903.0,0.0,8838.0
+Chronic kidney disease,2022,91.0,8646.0,0.0,8555.0
+Chronic kidney disease,2023,141.0,9300.0,1.0,9159.0
+Chronic kidney disease,2024,194.0,10647.0,4.0,10453.0
+Chronic kidney disease,2025,250.0,12193.0,11.0,11943.0
+Chronic obstructive pulmonary disease,2015,1.0,3842.0,0.0,3841.0
+Chronic obstructive pulmonary disease,2016,3.0,3884.0,0.0,3881.0
+Chronic obstructive pulmonary disease,2017,9.0,3789.0,0.0,3780.0
+Chronic obstructive pulmonary disease,2018,6.0,3952.0,0.0,3946.0
+Chronic obstructive pulmonary disease,2019,18.0,4146.0,0.0,4128.0
+Chronic obstructive pulmonary disease,2020,21.0,4054.0,0.0,4033.0
+Chronic obstructive pulmonary disease,2021,28.0,3872.0,0.0,3844.0
+Chronic obstructive pulmonary disease,2022,43.0,3402.0,0.0,3359.0
+Chronic obstructive pulmonary disease,2023,52.0,3267.0,1.0,3215.0
+Chronic obstructive pulmonary disease,2024,78.0,3917.0,1.0,3839.0
+Chronic obstructive pulmonary disease,2025,100.0,4716.0,2.0,4616.0
+Cirrhosis and other chronic liver diseases,2015,4.0,3557.0,0.0,3553.0
+Cirrhosis and other chronic liver diseases,2016,1.0,3584.0,0.0,3583.0
+Cirrhosis and other chronic liver diseases,2017,8.0,3683.0,0.0,3675.0
+Cirrhosis and other chronic liver diseases,2018,10.0,3982.0,0.0,3972.0
+Cirrhosis and other chronic liver diseases,2019,18.0,4448.0,0.0,4430.0
+Cirrhosis and other chronic liver diseases,2020,29.0,4950.0,0.0,4921.0
+Cirrhosis and other chronic liver diseases,2021,55.0,5598.0,0.0,5543.0
+Cirrhosis and other chronic liver diseases,2022,62.0,5683.0,0.0,5621.0
+Cirrhosis and other chronic liver diseases,2023,73.0,5922.0,4.0,5849.0
+Cirrhosis and other chronic liver diseases,2024,107.0,5847.0,1.0,5740.0
+Cirrhosis and other chronic liver diseases,2025,151.0,5988.0,5.0,5837.0
+Colon and rectum cancer,2015,2.0,6161.0,0.0,6159.0
+Colon and rectum cancer,2016,4.0,6167.0,0.0,6163.0
+Colon and rectum cancer,2017,13.0,6360.0,0.0,6347.0
+Colon and rectum cancer,2018,18.0,6725.0,0.0,6707.0
+Colon and rectum cancer,2019,43.0,7529.0,0.0,7486.0
+Colon and rectum cancer,2020,77.0,7810.0,0.0,7733.0
+Colon and rectum cancer,2021,125.0,8354.0,0.0,8229.0
+Colon and rectum cancer,2022,157.0,8235.0,0.0,8078.0
+Colon and rectum cancer,2023,207.0,8257.0,3.0,8050.0
+Colon and rectum cancer,2024,275.0,9548.0,11.0,9273.0
+Colon and rectum cancer,2025,402.0,10851.0,32.0,10449.0
+Conduct disorder,2015,0.0,44.0,0.0,44.0
+Conduct disorder,2016,0.0,47.0,0.0,47.0
+Conduct disorder,2017,0.0,46.0,0.0,46.0
+Conduct disorder,2018,0.0,48.0,0.0,48.0
+Conduct disorder,2019,0.0,34.0,0.0,34.0
+Conduct disorder,2020,0.0,33.0,0.0,33.0
+Conduct disorder,2021,0.0,39.0,0.0,39.0
+Conduct disorder,2022,0.0,38.0,0.0,38.0
+Conduct disorder,2023,0.0,25.0,0.0,25.0
+Conduct disorder,2024,0.0,17.0,0.0,17.0
+Conduct disorder,2025,0.0,34.0,0.0,34.0
+Conflict and terrorism,2015,0.0,954.0,0.0,954.0
+Conflict and terrorism,2016,0.0,977.0,0.0,977.0
+Conflict and terrorism,2017,0.0,1041.0,0.0,1041.0
+Conflict and terrorism,2018,1.0,1016.0,0.0,1015.0
+Conflict and terrorism,2019,3.0,1100.0,0.0,1097.0
+Conflict and terrorism,2020,1.0,1260.0,0.0,1259.0
+Conflict and terrorism,2021,2.0,1363.0,0.0,1361.0
+Conflict and terrorism,2022,3.0,1355.0,0.0,1352.0
+Conflict and terrorism,2023,5.0,1412.0,0.0,1407.0
+Conflict and terrorism,2024,3.0,1366.0,3.0,1363.0
+Conflict and terrorism,2025,7.0,1460.0,1.0,1453.0
+Congenital birth defects,2015,0.0,995.0,0.0,995.0
+Congenital birth defects,2016,1.0,1033.0,0.0,1032.0
+Congenital birth defects,2017,2.0,1087.0,0.0,1085.0
+Congenital birth defects,2018,2.0,1108.0,0.0,1106.0
+Congenital birth defects,2019,3.0,1188.0,0.0,1185.0
+Congenital birth defects,2020,8.0,1329.0,0.0,1321.0
+Congenital birth defects,2021,21.0,1427.0,0.0,1406.0
+Congenital birth defects,2022,17.0,1341.0,0.0,1324.0
+Congenital birth defects,2023,20.0,1364.0,0.0,1344.0
+Congenital birth defects,2024,27.0,1441.0,1.0,1414.0
+Congenital birth defects,2025,38.0,1631.0,0.0,1593.0
+Dengue,2015,2.0,1385.0,0.0,1383.0
+Dengue,2016,5.0,1697.0,0.0,1692.0
+Dengue,2017,10.0,1621.0,0.0,1611.0
+Dengue,2018,9.0,1699.0,0.0,1690.0
+Dengue,2019,14.0,1744.0,0.0,1730.0
+Dengue,2020,27.0,1933.0,0.0,1906.0
+Dengue,2021,17.0,1778.0,0.0,1761.0
+Dengue,2022,21.0,1687.0,0.0,1666.0
+Dengue,2023,18.0,1938.0,1.0,1920.0
+Dengue,2024,49.0,2473.0,2.0,2424.0
+Dengue,2025,44.0,2802.0,1.0,2758.0
+Depressive disorders,2015,5.0,7805.0,0.0,7800.0
+Depressive disorders,2016,12.0,8043.0,0.0,8031.0
+Depressive disorders,2017,15.0,8019.0,0.0,8004.0
+Depressive disorders,2018,19.0,8470.0,0.0,8451.0
+Depressive disorders,2019,30.0,9222.0,0.0,9192.0
+Depressive disorders,2020,53.0,10159.0,0.0,10106.0
+Depressive disorders,2021,70.0,11358.0,0.0,11288.0
+Depressive disorders,2022,105.0,11014.0,0.0,10909.0
+Depressive disorders,2023,117.0,11168.0,4.0,11051.0
+Depressive disorders,2024,131.0,11821.0,4.0,11690.0
+Depressive disorders,2025,221.0,13980.0,17.0,13759.0
+Dermatitis,2015,1.0,1701.0,0.0,1700.0
+Dermatitis,2016,0.0,1738.0,0.0,1738.0
+Dermatitis,2017,2.0,1947.0,0.0,1945.0
+Dermatitis,2018,0.0,2078.0,0.0,2078.0
+Dermatitis,2019,2.0,2288.0,0.0,2286.0
+Dermatitis,2020,7.0,2557.0,0.0,2550.0
+Dermatitis,2021,9.0,2571.0,0.0,2562.0
+Dermatitis,2022,11.0,2680.0,0.0,2669.0
+Dermatitis,2023,14.0,2926.0,1.0,2912.0
+Dermatitis,2024,30.0,3334.0,4.0,3304.0
+Dermatitis,2025,31.0,3552.0,2.0,3521.0
+Diabetes mellitus,2015,16.0,22994.0,0.0,22978.0
+Diabetes mellitus,2016,31.0,23459.0,0.0,23428.0
+Diabetes mellitus,2017,40.0,24250.0,0.0,24210.0
+Diabetes mellitus,2018,82.0,25681.0,0.0,25599.0
+Diabetes mellitus,2019,172.0,27380.0,0.0,27208.0
+Diabetes mellitus,2020,289.0,28898.0,0.0,28609.0
+Diabetes mellitus,2021,330.0,29799.0,0.0,29469.0
+Diabetes mellitus,2022,442.0,30248.0,0.0,29806.0
+Diabetes mellitus,2023,538.0,30345.0,5.0,29807.0
+Diabetes mellitus,2024,675.0,34537.0,14.0,33862.0
+Diabetes mellitus,2025,804.0,39397.0,26.0,38593.0
+Diarrheal diseases,2015,2.0,2100.0,0.0,2098.0
+Diarrheal diseases,2016,1.0,2109.0,0.0,2108.0
+Diarrheal diseases,2017,2.0,2088.0,0.0,2086.0
+Diarrheal diseases,2018,0.0,2039.0,0.0,2039.0
+Diarrheal diseases,2019,4.0,2263.0,0.0,2259.0
+Diarrheal diseases,2020,2.0,2328.0,0.0,2326.0
+Diarrheal diseases,2021,2.0,2242.0,0.0,2240.0
+Diarrheal diseases,2022,3.0,2098.0,0.0,2095.0
+Diarrheal diseases,2023,4.0,2183.0,0.0,2179.0
+Diarrheal diseases,2024,11.0,2226.0,0.0,2215.0
+Diarrheal diseases,2025,17.0,2484.0,1.0,2467.0
+Dietary iron deficiency,2015,0.0,538.0,0.0,538.0
+Dietary iron deficiency,2016,1.0,548.0,0.0,547.0
+Dietary iron deficiency,2017,1.0,565.0,0.0,564.0
+Dietary iron deficiency,2018,0.0,632.0,0.0,632.0
+Dietary iron deficiency,2019,1.0,700.0,0.0,699.0
+Dietary iron deficiency,2020,1.0,756.0,0.0,755.0
+Dietary iron deficiency,2021,0.0,790.0,0.0,790.0
+Dietary iron deficiency,2022,0.0,776.0,0.0,776.0
+Dietary iron deficiency,2023,4.0,871.0,0.0,867.0
+Dietary iron deficiency,2024,6.0,905.0,0.0,899.0
+Dietary iron deficiency,2025,13.0,1129.0,0.0,1116.0
+Drowning,2015,0.0,100.0,0.0,100.0
+Drowning,2016,0.0,115.0,0.0,115.0
+Drowning,2017,0.0,113.0,0.0,113.0
+Drowning,2018,0.0,129.0,0.0,129.0
+Drowning,2019,1.0,146.0,0.0,145.0
+Drowning,2020,1.0,129.0,0.0,128.0
+Drowning,2021,1.0,133.0,0.0,132.0
+Drowning,2022,3.0,156.0,0.0,153.0
+Drowning,2023,2.0,136.0,0.0,134.0
+Drowning,2024,1.0,150.0,0.0,149.0
+Drowning,2025,2.0,178.0,0.0,176.0
+Drug use disorders,2015,0.0,886.0,0.0,886.0
+Drug use disorders,2016,1.0,998.0,0.0,997.0
+Drug use disorders,2017,2.0,1130.0,0.0,1128.0
+Drug use disorders,2018,2.0,1275.0,0.0,1273.0
+Drug use disorders,2019,3.0,1743.0,0.0,1740.0
+Drug use disorders,2020,6.0,1987.0,0.0,1981.0
+Drug use disorders,2021,19.0,2045.0,0.0,2026.0
+Drug use disorders,2022,16.0,1975.0,0.0,1959.0
+Drug use disorders,2023,14.0,1983.0,0.0,1969.0
+Drug use disorders,2024,20.0,2062.0,0.0,2042.0
+Drug use disorders,2025,21.0,2393.0,8.0,2372.0
+Eating disorders,2015,1.0,923.0,0.0,922.0
+Eating disorders,2016,0.0,935.0,0.0,935.0
+Eating disorders,2017,0.0,944.0,0.0,944.0
+Eating disorders,2018,0.0,889.0,0.0,889.0
+Eating disorders,2019,0.0,987.0,0.0,987.0
+Eating disorders,2020,1.0,1076.0,0.0,1075.0
+Eating disorders,2021,3.0,1147.0,0.0,1144.0
+Eating disorders,2022,2.0,1138.0,0.0,1136.0
+Eating disorders,2023,3.0,1214.0,1.0,1211.0
+Eating disorders,2024,9.0,1227.0,0.0,1218.0
+Eating disorders,2025,8.0,1396.0,0.0,1388.0
+Encephalitis,2015,0.0,826.0,0.0,826.0
+Encephalitis,2016,1.0,835.0,0.0,834.0
+Encephalitis,2017,0.0,906.0,0.0,906.0
+Encephalitis,2018,0.0,891.0,0.0,891.0
+Encephalitis,2019,0.0,1035.0,0.0,1035.0
+Encephalitis,2020,0.0,1191.0,0.0,1191.0
+Encephalitis,2021,2.0,1214.0,0.0,1212.0
+Encephalitis,2022,4.0,1204.0,0.0,1200.0
+Encephalitis,2023,4.0,1102.0,0.0,1098.0
+Encephalitis,2024,4.0,1153.0,0.0,1149.0
+Encephalitis,2025,9.0,1394.0,0.0,1385.0
+Endocarditis,2015,0.0,806.0,0.0,806.0
+Endocarditis,2016,0.0,821.0,0.0,821.0
+Endocarditis,2017,0.0,872.0,0.0,872.0
+Endocarditis,2018,0.0,942.0,0.0,942.0
+Endocarditis,2019,1.0,1029.0,0.0,1028.0
+Endocarditis,2020,0.0,1146.0,0.0,1146.0
+Endocarditis,2021,1.0,1109.0,0.0,1108.0
+Endocarditis,2022,1.0,1117.0,0.0,1116.0
+Endocarditis,2023,1.0,1243.0,0.0,1242.0
+Endocarditis,2024,4.0,1387.0,1.0,1383.0
+Endocarditis,2025,5.0,1477.0,3.0,1472.0
+"Endocrine, metabolic, blood, and immune disorders",2015,1.0,3219.0,0.0,3218.0
+"Endocrine, metabolic, blood, and immune disorders",2016,0.0,3276.0,0.0,3276.0
+"Endocrine, metabolic, blood, and immune disorders",2017,0.0,3340.0,0.0,3340.0
+"Endocrine, metabolic, blood, and immune disorders",2018,7.0,3460.0,0.0,3453.0
+"Endocrine, metabolic, blood, and immune disorders",2019,6.0,3479.0,0.0,3473.0
+"Endocrine, metabolic, blood, and immune disorders",2020,13.0,3786.0,0.0,3773.0
+"Endocrine, metabolic, blood, and immune disorders",2021,20.0,3937.0,0.0,3917.0
+"Endocrine, metabolic, blood, and immune disorders",2022,24.0,3738.0,0.0,3714.0
+"Endocrine, metabolic, blood, and immune disorders",2023,31.0,3871.0,1.0,3840.0
+"Endocrine, metabolic, blood, and immune disorders",2024,38.0,4030.0,3.0,3992.0
+"Endocrine, metabolic, blood, and immune disorders",2025,59.0,4396.0,4.0,4337.0
+Esophageal cancer,2015,0.0,939.0,0.0,939.0
+Esophageal cancer,2016,1.0,881.0,0.0,880.0
+Esophageal cancer,2017,1.0,918.0,0.0,917.0
+Esophageal cancer,2018,2.0,968.0,0.0,966.0
+Esophageal cancer,2019,4.0,1036.0,0.0,1032.0
+Esophageal cancer,2020,7.0,1052.0,0.0,1045.0
+Esophageal cancer,2021,17.0,1048.0,0.0,1031.0
+Esophageal cancer,2022,16.0,1013.0,0.0,997.0
+Esophageal cancer,2023,18.0,990.0,0.0,972.0
+Esophageal cancer,2024,35.0,1105.0,0.0,1070.0
+Esophageal cancer,2025,43.0,1256.0,2.0,1213.0
+Falls,2015,0.0,240.0,0.0,240.0
+Falls,2016,2.0,269.0,0.0,267.0
+Falls,2017,5.0,292.0,0.0,287.0
+Falls,2018,8.0,285.0,0.0,277.0
+Falls,2019,8.0,353.0,0.0,345.0
+Falls,2020,17.0,359.0,0.0,342.0
+Falls,2021,15.0,364.0,0.0,349.0
+Falls,2022,14.0,359.0,0.0,345.0
+Falls,2023,18.0,353.0,0.0,335.0
+Falls,2024,23.0,422.0,0.0,399.0
+Falls,2025,25.0,619.0,2.0,594.0
+"Fire, heat, and hot substances",2015,1.0,337.0,0.0,336.0
+"Fire, heat, and hot substances",2016,0.0,380.0,0.0,380.0
+"Fire, heat, and hot substances",2017,1.0,411.0,0.0,410.0
+"Fire, heat, and hot substances",2018,0.0,437.0,0.0,437.0
+"Fire, heat, and hot substances",2019,1.0,455.0,0.0,454.0
+"Fire, heat, and hot substances",2020,0.0,489.0,0.0,489.0
+"Fire, heat, and hot substances",2021,2.0,487.0,0.0,485.0
+"Fire, heat, and hot substances",2022,4.0,451.0,0.0,447.0
+"Fire, heat, and hot substances",2023,4.0,456.0,0.0,452.0
+"Fire, heat, and hot substances",2024,1.0,585.0,0.0,584.0
+"Fire, heat, and hot substances",2025,7.0,629.0,2.0,622.0
+Gallbladder and biliary diseases,2015,0.0,618.0,0.0,618.0
+Gallbladder and biliary diseases,2016,0.0,604.0,0.0,604.0
+Gallbladder and biliary diseases,2017,1.0,662.0,0.0,661.0
+Gallbladder and biliary diseases,2018,1.0,659.0,0.0,658.0
+Gallbladder and biliary diseases,2019,0.0,714.0,0.0,714.0
+Gallbladder and biliary diseases,2020,0.0,764.0,0.0,764.0
+Gallbladder and biliary diseases,2021,1.0,815.0,0.0,814.0
+Gallbladder and biliary diseases,2022,4.0,816.0,0.0,812.0
+Gallbladder and biliary diseases,2023,4.0,885.0,0.0,881.0
+Gallbladder and biliary diseases,2024,9.0,993.0,1.0,984.0
+Gallbladder and biliary diseases,2025,13.0,1177.0,1.0,1164.0
+Gallbladder and biliary tract cancer,2015,0.0,734.0,0.0,734.0
+Gallbladder and biliary tract cancer,2016,0.0,720.0,0.0,720.0
+Gallbladder and biliary tract cancer,2017,1.0,762.0,0.0,761.0
+Gallbladder and biliary tract cancer,2018,0.0,924.0,0.0,924.0
+Gallbladder and biliary tract cancer,2019,2.0,930.0,0.0,928.0
+Gallbladder and biliary tract cancer,2020,12.0,1065.0,0.0,1053.0
+Gallbladder and biliary tract cancer,2021,12.0,1110.0,0.0,1098.0
+Gallbladder and biliary tract cancer,2022,11.0,1186.0,0.0,1175.0
+Gallbladder and biliary tract cancer,2023,29.0,1226.0,0.0,1197.0
+Gallbladder and biliary tract cancer,2024,26.0,1334.0,0.0,1308.0
+Gallbladder and biliary tract cancer,2025,52.0,1567.0,0.0,1515.0
+Gout,2015,1.0,549.0,0.0,548.0
+Gout,2016,1.0,542.0,0.0,541.0
+Gout,2017,0.0,593.0,0.0,593.0
+Gout,2018,0.0,700.0,0.0,700.0
+Gout,2019,2.0,793.0,0.0,791.0
+Gout,2020,2.0,809.0,0.0,807.0
+Gout,2021,2.0,817.0,0.0,815.0
+Gout,2022,2.0,914.0,0.0,912.0
+Gout,2023,4.0,931.0,1.0,927.0
+Gout,2024,15.0,1143.0,0.0,1128.0
+Gout,2025,18.0,1365.0,2.0,1347.0
+Gynecological diseases,2015,2.0,2041.0,0.0,2039.0
+Gynecological diseases,2016,1.0,1928.0,0.0,1927.0
+Gynecological diseases,2017,0.0,2115.0,0.0,2115.0
+Gynecological diseases,2018,4.0,2276.0,0.0,2272.0
+Gynecological diseases,2019,1.0,2567.0,0.0,2566.0
+Gynecological diseases,2020,7.0,2815.0,0.0,2808.0
+Gynecological diseases,2021,12.0,2964.0,0.0,2952.0
+Gynecological diseases,2022,24.0,2954.0,0.0,2930.0
+Gynecological diseases,2023,33.0,3351.0,1.0,3318.0
+Gynecological diseases,2024,58.0,3853.0,3.0,3795.0
+Gynecological diseases,2025,85.0,4918.0,3.0,4833.0
+HIV/AIDS,2015,3.0,12080.0,0.0,12077.0
+HIV/AIDS,2016,6.0,12154.0,0.0,12148.0
+HIV/AIDS,2017,8.0,11687.0,0.0,11679.0
+HIV/AIDS,2018,8.0,11193.0,0.0,11185.0
+HIV/AIDS,2019,21.0,12075.0,0.0,12054.0
+HIV/AIDS,2020,16.0,11928.0,0.0,11912.0
+HIV/AIDS,2021,26.0,11310.0,0.0,11284.0
+HIV/AIDS,2022,39.0,10367.0,0.0,10328.0
+HIV/AIDS,2023,32.0,10050.0,2.0,10018.0
+HIV/AIDS,2024,61.0,10420.0,3.0,10359.0
+HIV/AIDS,2025,95.0,11633.0,8.0,11538.0
+Headache disorders,2015,0.0,1038.0,0.0,1038.0
+Headache disorders,2016,2.0,1008.0,0.0,1006.0
+Headache disorders,2017,1.0,1086.0,0.0,1085.0
+Headache disorders,2018,2.0,1101.0,0.0,1099.0
+Headache disorders,2019,1.0,1470.0,0.0,1469.0
+Headache disorders,2020,3.0,1497.0,0.0,1494.0
+Headache disorders,2021,1.0,1583.0,0.0,1582.0
+Headache disorders,2022,12.0,1473.0,0.0,1461.0
+Headache disorders,2023,10.0,1574.0,1.0,1564.0
+Headache disorders,2024,15.0,1782.0,2.0,1767.0
+Headache disorders,2025,29.0,2203.0,5.0,2174.0
+Hemoglobinopathies and hemolytic anemias,2015,0.0,854.0,0.0,854.0
+Hemoglobinopathies and hemolytic anemias,2016,1.0,956.0,0.0,955.0
+Hemoglobinopathies and hemolytic anemias,2017,0.0,1017.0,0.0,1017.0
+Hemoglobinopathies and hemolytic anemias,2018,4.0,1028.0,0.0,1024.0
+Hemoglobinopathies and hemolytic anemias,2019,2.0,1171.0,0.0,1169.0
+Hemoglobinopathies and hemolytic anemias,2020,9.0,1290.0,0.0,1281.0
+Hemoglobinopathies and hemolytic anemias,2021,3.0,1297.0,0.0,1294.0
+Hemoglobinopathies and hemolytic anemias,2022,6.0,1256.0,0.0,1250.0
+Hemoglobinopathies and hemolytic anemias,2023,5.0,1337.0,0.0,1332.0
+Hemoglobinopathies and hemolytic anemias,2024,6.0,1433.0,0.0,1427.0
+Hemoglobinopathies and hemolytic anemias,2025,13.0,1653.0,0.0,1640.0
+Hodgkin lymphoma,2015,0.0,986.0,0.0,986.0
+Hodgkin lymphoma,2016,0.0,963.0,0.0,963.0
+Hodgkin lymphoma,2017,0.0,888.0,0.0,888.0
+Hodgkin lymphoma,2018,0.0,862.0,0.0,862.0
+Hodgkin lymphoma,2019,1.0,930.0,0.0,929.0
+Hodgkin lymphoma,2020,2.0,897.0,0.0,895.0
+Hodgkin lymphoma,2021,4.0,946.0,0.0,942.0
+Hodgkin lymphoma,2022,2.0,821.0,0.0,819.0
+Hodgkin lymphoma,2023,4.0,887.0,1.0,883.0
+Hodgkin lymphoma,2024,7.0,817.0,0.0,810.0
+Hodgkin lymphoma,2025,10.0,958.0,0.0,948.0
+Hypertensive heart disease,2015,5.0,10583.0,0.0,10578.0
+Hypertensive heart disease,2016,4.0,10531.0,0.0,10527.0
+Hypertensive heart disease,2017,8.0,10613.0,0.0,10605.0
+Hypertensive heart disease,2018,27.0,11230.0,0.0,11203.0
+Hypertensive heart disease,2019,27.0,11918.0,0.0,11891.0
+Hypertensive heart disease,2020,65.0,12755.0,0.0,12690.0
+Hypertensive heart disease,2021,83.0,12744.0,0.0,12661.0
+Hypertensive heart disease,2022,110.0,12516.0,0.0,12406.0
+Hypertensive heart disease,2023,116.0,12448.0,2.0,12332.0
+Hypertensive heart disease,2024,143.0,13818.0,12.0,13675.0
+Hypertensive heart disease,2025,210.0,15800.0,6.0,15590.0
+Idiopathic developmental intellectual disability,2015,0.0,811.0,0.0,811.0
+Idiopathic developmental intellectual disability,2016,0.0,838.0,0.0,838.0
+Idiopathic developmental intellectual disability,2017,0.0,892.0,0.0,892.0
+Idiopathic developmental intellectual disability,2018,0.0,880.0,0.0,880.0
+Idiopathic developmental intellectual disability,2019,0.0,900.0,0.0,900.0
+Idiopathic developmental intellectual disability,2020,1.0,995.0,0.0,994.0
+Idiopathic developmental intellectual disability,2021,0.0,1035.0,0.0,1035.0
+Idiopathic developmental intellectual disability,2022,1.0,919.0,0.0,918.0
+Idiopathic developmental intellectual disability,2023,2.0,891.0,0.0,889.0
+Idiopathic developmental intellectual disability,2024,6.0,975.0,1.0,969.0
+Idiopathic developmental intellectual disability,2025,3.0,897.0,1.0,894.0
+Idiopathic epilepsy,2015,10.0,4226.0,0.0,4216.0
+Idiopathic epilepsy,2016,4.0,4183.0,0.0,4179.0
+Idiopathic epilepsy,2017,10.0,4466.0,0.0,4456.0
+Idiopathic epilepsy,2018,22.0,4538.0,0.0,4516.0
+Idiopathic epilepsy,2019,30.0,4935.0,0.0,4905.0
+Idiopathic epilepsy,2020,38.0,5139.0,0.0,5101.0
+Idiopathic epilepsy,2021,73.0,5525.0,0.0,5452.0
+Idiopathic epilepsy,2022,68.0,4833.0,0.0,4765.0
+Idiopathic epilepsy,2023,73.0,5257.0,4.0,5184.0
+Idiopathic epilepsy,2024,69.0,5191.0,6.0,5122.0
+Idiopathic epilepsy,2025,98.0,6029.0,11.0,5931.0
+Inflammatory bowel disease,2015,1.0,3351.0,0.0,3350.0
+Inflammatory bowel disease,2016,2.0,3472.0,0.0,3470.0
+Inflammatory bowel disease,2017,6.0,3482.0,0.0,3476.0
+Inflammatory bowel disease,2018,5.0,3791.0,1.0,3786.0
+Inflammatory bowel disease,2019,11.0,4166.0,0.0,4155.0
+Inflammatory bowel disease,2020,22.0,4845.0,0.0,4823.0
+Inflammatory bowel disease,2021,45.0,4830.0,0.0,4785.0
+Inflammatory bowel disease,2022,63.0,4935.0,0.0,4872.0
+Inflammatory bowel disease,2023,64.0,5121.0,2.0,5057.0
+Inflammatory bowel disease,2024,89.0,6088.0,5.0,5999.0
+Inflammatory bowel disease,2025,140.0,6762.0,11.0,6622.0
+Interpersonal violence,2015,0.0,1895.0,0.0,1895.0
+Interpersonal violence,2016,1.0,2030.0,0.0,2029.0
+Interpersonal violence,2017,0.0,1979.0,0.0,1979.0
+Interpersonal violence,2018,3.0,2026.0,0.0,2023.0
+Interpersonal violence,2019,1.0,2154.0,0.0,2153.0
+Interpersonal violence,2020,4.0,2479.0,0.0,2475.0
+Interpersonal violence,2021,4.0,2481.0,0.0,2477.0
+Interpersonal violence,2022,9.0,2252.0,1.0,2243.0
+Interpersonal violence,2023,9.0,2348.0,0.0,2339.0
+Interpersonal violence,2024,8.0,2423.0,1.0,2415.0
+Interpersonal violence,2025,8.0,2161.0,2.0,2153.0
+Intestinal nematode infections,2015,0.0,157.0,0.0,157.0
+Intestinal nematode infections,2016,0.0,161.0,0.0,161.0
+Intestinal nematode infections,2017,1.0,164.0,0.0,163.0
+Intestinal nematode infections,2018,1.0,169.0,0.0,168.0
+Intestinal nematode infections,2019,0.0,196.0,0.0,196.0
+Intestinal nematode infections,2020,0.0,223.0,0.0,223.0
+Intestinal nematode infections,2021,3.0,211.0,0.0,208.0
+Intestinal nematode infections,2022,1.0,179.0,0.0,178.0
+Intestinal nematode infections,2023,0.0,194.0,0.0,194.0
+Intestinal nematode infections,2024,3.0,214.0,0.0,211.0
+Intestinal nematode infections,2025,1.0,231.0,0.0,230.0
+Ischemic heart disease,2015,7.0,7675.0,0.0,7668.0
+Ischemic heart disease,2016,9.0,7835.0,0.0,7826.0
+Ischemic heart disease,2017,23.0,7655.0,0.0,7632.0
+Ischemic heart disease,2018,27.0,7707.0,0.0,7680.0
+Ischemic heart disease,2019,46.0,8271.0,0.0,8225.0
+Ischemic heart disease,2020,88.0,8946.0,0.0,8858.0
+Ischemic heart disease,2021,114.0,9187.0,0.0,9073.0
+Ischemic heart disease,2022,166.0,8810.0,0.0,8644.0
+Ischemic heart disease,2023,145.0,8503.0,2.0,8358.0
+Ischemic heart disease,2024,233.0,9368.0,6.0,9135.0
+Ischemic heart disease,2025,295.0,10528.0,6.0,10233.0
+Kidney cancer,2015,1.0,1684.0,0.0,1683.0
+Kidney cancer,2016,0.0,1728.0,0.0,1728.0
+Kidney cancer,2017,2.0,1848.0,0.0,1846.0
+Kidney cancer,2018,7.0,1788.0,0.0,1781.0
+Kidney cancer,2019,16.0,1915.0,0.0,1899.0
+Kidney cancer,2020,17.0,2110.0,0.0,2093.0
+Kidney cancer,2021,30.0,2234.0,0.0,2204.0
+Kidney cancer,2022,26.0,2121.0,0.0,2095.0
+Kidney cancer,2023,39.0,2036.0,1.0,1997.0
+Kidney cancer,2024,55.0,2194.0,3.0,2139.0
+Kidney cancer,2025,95.0,2421.0,3.0,2326.0
+Larynx cancer,2015,0.0,136.0,0.0,136.0
+Larynx cancer,2016,0.0,167.0,0.0,167.0
+Larynx cancer,2017,0.0,155.0,0.0,155.0
+Larynx cancer,2018,1.0,123.0,0.0,122.0
+Larynx cancer,2019,1.0,168.0,0.0,167.0
+Larynx cancer,2020,1.0,183.0,0.0,182.0
+Larynx cancer,2021,1.0,162.0,0.0,161.0
+Larynx cancer,2022,3.0,137.0,0.0,134.0
+Larynx cancer,2023,7.0,159.0,0.0,152.0
+Larynx cancer,2024,10.0,166.0,0.0,156.0
+Larynx cancer,2025,11.0,235.0,3.0,224.0
+Leishmaniasis,2015,0.0,743.0,0.0,743.0
+Leishmaniasis,2016,0.0,897.0,0.0,897.0
+Leishmaniasis,2017,0.0,893.0,0.0,893.0
+Leishmaniasis,2018,1.0,910.0,0.0,909.0
+Leishmaniasis,2019,0.0,880.0,0.0,880.0
+Leishmaniasis,2020,0.0,974.0,0.0,974.0
+Leishmaniasis,2021,2.0,956.0,0.0,954.0
+Leishmaniasis,2022,2.0,788.0,0.0,786.0
+Leishmaniasis,2023,8.0,763.0,0.0,755.0
+Leishmaniasis,2024,7.0,921.0,1.0,914.0
+Leishmaniasis,2025,5.0,885.0,0.0,880.0
+Leprosy,2015,0.0,440.0,0.0,440.0
+Leprosy,2016,0.0,431.0,0.0,431.0
+Leprosy,2017,0.0,467.0,0.0,467.0
+Leprosy,2018,1.0,478.0,0.0,477.0
+Leprosy,2019,0.0,556.0,0.0,556.0
+Leprosy,2020,1.0,549.0,0.0,548.0
+Leprosy,2021,1.0,579.0,0.0,578.0
+Leprosy,2022,0.0,495.0,0.0,495.0
+Leprosy,2023,0.0,503.0,0.0,503.0
+Leprosy,2024,4.0,590.0,0.0,586.0
+Leprosy,2025,3.0,588.0,0.0,585.0
+Leukemia,2015,3.0,4640.0,0.0,4637.0
+Leukemia,2016,6.0,4748.0,0.0,4742.0
+Leukemia,2017,3.0,4909.0,0.0,4906.0
+Leukemia,2018,11.0,4682.0,0.0,4671.0
+Leukemia,2019,17.0,5213.0,0.0,5196.0
+Leukemia,2020,28.0,5376.0,0.0,5348.0
+Leukemia,2021,40.0,5480.0,0.0,5440.0
+Leukemia,2022,61.0,5231.0,0.0,5170.0
+Leukemia,2023,47.0,5175.0,0.0,5128.0
+Leukemia,2024,91.0,5448.0,1.0,5357.0
+Leukemia,2025,101.0,6216.0,0.0,6115.0
+Lip and oral cavity cancer,2015,1.0,1137.0,0.0,1136.0
+Lip and oral cavity cancer,2016,2.0,1030.0,0.0,1028.0
+Lip and oral cavity cancer,2017,0.0,1119.0,0.0,1119.0
+Lip and oral cavity cancer,2018,5.0,1168.0,0.0,1163.0
+Lip and oral cavity cancer,2019,7.0,1192.0,0.0,1185.0
+Lip and oral cavity cancer,2020,18.0,1457.0,0.0,1439.0
+Lip and oral cavity cancer,2021,20.0,1548.0,0.0,1528.0
+Lip and oral cavity cancer,2022,25.0,1436.0,0.0,1411.0
+Lip and oral cavity cancer,2023,32.0,1565.0,0.0,1533.0
+Lip and oral cavity cancer,2024,75.0,1876.0,5.0,1801.0
+Lip and oral cavity cancer,2025,98.0,2118.0,2.0,2020.0
+Liver cancer,2015,1.0,4123.0,0.0,4122.0
+Liver cancer,2016,2.0,4158.0,0.0,4156.0
+Liver cancer,2017,8.0,4330.0,0.0,4322.0
+Liver cancer,2018,14.0,4382.0,0.0,4368.0
+Liver cancer,2019,28.0,4874.0,0.0,4846.0
+Liver cancer,2020,61.0,5467.0,0.0,5406.0
+Liver cancer,2021,93.0,6069.0,0.0,5976.0
+Liver cancer,2022,127.0,5951.0,0.0,5824.0
+Liver cancer,2023,159.0,5791.0,1.0,5632.0
+Liver cancer,2024,220.0,6445.0,2.0,6225.0
+Liver cancer,2025,324.0,7147.0,12.0,6823.0
+Low back pain,2015,3.0,1256.0,0.0,1253.0
+Low back pain,2016,0.0,1235.0,0.0,1235.0
+Low back pain,2017,3.0,1313.0,0.0,1310.0
+Low back pain,2018,4.0,1317.0,0.0,1313.0
+Low back pain,2019,2.0,1508.0,0.0,1506.0
+Low back pain,2020,7.0,1702.0,0.0,1695.0
+Low back pain,2021,6.0,1699.0,0.0,1693.0
+Low back pain,2022,12.0,1701.0,0.0,1689.0
+Low back pain,2023,14.0,1762.0,1.0,1748.0
+Low back pain,2024,22.0,2062.0,5.0,2040.0
+Low back pain,2025,23.0,2447.0,5.0,2424.0
+Lower respiratory infections,2015,2.0,3242.0,0.0,3240.0
+Lower respiratory infections,2016,1.0,3230.0,0.0,3229.0
+Lower respiratory infections,2017,2.0,3369.0,0.0,3367.0
+Lower respiratory infections,2018,10.0,3309.0,0.0,3299.0
+Lower respiratory infections,2019,19.0,3663.0,0.0,3644.0
+Lower respiratory infections,2020,96.0,6178.0,0.0,6082.0
+Lower respiratory infections,2021,140.0,6062.0,0.0,5922.0
+Lower respiratory infections,2022,168.0,5418.0,0.0,5250.0
+Lower respiratory infections,2023,157.0,5154.0,1.0,4997.0
+Lower respiratory infections,2024,191.0,5511.0,3.0,5320.0
+Lower respiratory infections,2025,255.0,6799.0,8.0,6544.0
+Lymphatic filariasis,2015,0.0,92.0,0.0,92.0
+Lymphatic filariasis,2016,0.0,82.0,0.0,82.0
+Lymphatic filariasis,2017,0.0,110.0,0.0,110.0
+Lymphatic filariasis,2018,0.0,127.0,0.0,127.0
+Lymphatic filariasis,2019,0.0,92.0,0.0,92.0
+Lymphatic filariasis,2020,1.0,125.0,0.0,124.0
+Lymphatic filariasis,2021,0.0,93.0,0.0,93.0
+Lymphatic filariasis,2022,0.0,88.0,0.0,88.0
+Lymphatic filariasis,2023,0.0,88.0,0.0,88.0
+Lymphatic filariasis,2024,0.0,130.0,0.0,130.0
+Lymphatic filariasis,2025,1.0,114.0,0.0,113.0
+Malaria,2015,3.0,2694.0,0.0,2691.0
+Malaria,2016,4.0,2999.0,0.0,2995.0
+Malaria,2017,6.0,2963.0,0.0,2957.0
+Malaria,2018,7.0,2565.0,0.0,2558.0
+Malaria,2019,10.0,2604.0,0.0,2594.0
+Malaria,2020,38.0,2729.0,0.0,2691.0
+Malaria,2021,36.0,2731.0,0.0,2695.0
+Malaria,2022,35.0,2662.0,0.0,2627.0
+Malaria,2023,38.0,2503.0,0.0,2465.0
+Malaria,2024,61.0,2826.0,1.0,2765.0
+Malaria,2025,63.0,3088.0,1.0,3025.0
+Malignant skin melanoma,2015,5.0,2975.0,0.0,2970.0
+Malignant skin melanoma,2016,6.0,3030.0,0.0,3024.0
+Malignant skin melanoma,2017,5.0,3187.0,0.0,3182.0
+Malignant skin melanoma,2018,22.0,3158.0,0.0,3136.0
+Malignant skin melanoma,2019,39.0,3330.0,0.0,3291.0
+Malignant skin melanoma,2020,50.0,3539.0,0.0,3489.0
+Malignant skin melanoma,2021,71.0,3690.0,0.0,3619.0
+Malignant skin melanoma,2022,75.0,3427.0,0.0,3352.0
+Malignant skin melanoma,2023,83.0,3415.0,3.0,3332.0
+Malignant skin melanoma,2024,117.0,3807.0,7.0,3690.0
+Malignant skin melanoma,2025,122.0,4203.0,6.0,4081.0
+Maternal disorders,2015,0.0,2590.0,0.0,2590.0
+Maternal disorders,2016,0.0,2850.0,0.0,2850.0
+Maternal disorders,2017,0.0,2999.0,0.0,2999.0
+Maternal disorders,2018,1.0,3103.0,0.0,3102.0
+Maternal disorders,2019,2.0,3349.0,0.0,3347.0
+Maternal disorders,2020,8.0,3860.0,0.0,3852.0
+Maternal disorders,2021,7.0,3724.0,0.0,3717.0
+Maternal disorders,2022,17.0,3799.0,0.0,3782.0
+Maternal disorders,2023,22.0,3753.0,0.0,3731.0
+Maternal disorders,2024,46.0,4191.0,6.0,4145.0
+Maternal disorders,2025,88.0,5080.0,11.0,4992.0
+Meningitis,2015,0.0,1056.0,0.0,1056.0
+Meningitis,2016,0.0,1044.0,0.0,1044.0
+Meningitis,2017,0.0,1048.0,0.0,1048.0
+Meningitis,2018,1.0,1109.0,0.0,1108.0
+Meningitis,2019,2.0,1233.0,0.0,1231.0
+Meningitis,2020,1.0,1186.0,0.0,1185.0
+Meningitis,2021,2.0,1228.0,0.0,1226.0
+Meningitis,2022,3.0,1116.0,0.0,1113.0
+Meningitis,2023,4.0,1050.0,1.0,1046.0
+Meningitis,2024,2.0,1197.0,1.0,1195.0
+Meningitis,2025,10.0,1315.0,0.0,1305.0
+Mesothelioma,2015,1.0,453.0,0.0,452.0
+Mesothelioma,2016,0.0,484.0,0.0,484.0
+Mesothelioma,2017,0.0,473.0,0.0,473.0
+Mesothelioma,2018,1.0,474.0,0.0,473.0
+Mesothelioma,2019,1.0,498.0,0.0,497.0
+Mesothelioma,2020,4.0,557.0,0.0,553.0
+Mesothelioma,2021,5.0,522.0,0.0,517.0
+Mesothelioma,2022,5.0,506.0,0.0,501.0
+Mesothelioma,2023,3.0,445.0,0.0,442.0
+Mesothelioma,2024,2.0,461.0,0.0,459.0
+Mesothelioma,2025,4.0,464.0,1.0,460.0
+Motor neuron disease,2015,1.0,2053.0,0.0,2052.0
+Motor neuron disease,2016,1.0,2058.0,1.0,2057.0
+Motor neuron disease,2017,2.0,2140.0,0.0,2138.0
+Motor neuron disease,2018,3.0,2003.0,0.0,2000.0
+Motor neuron disease,2019,4.0,1990.0,0.0,1986.0
+Motor neuron disease,2020,10.0,2149.0,0.0,2139.0
+Motor neuron disease,2021,13.0,2195.0,0.0,2182.0
+Motor neuron disease,2022,11.0,2045.0,0.0,2034.0
+Motor neuron disease,2023,19.0,2021.0,3.0,2002.0
+Motor neuron disease,2024,14.0,1951.0,0.0,1937.0
+Motor neuron disease,2025,32.0,2489.0,4.0,2457.0
+Multiple myeloma,2015,0.0,1152.0,0.0,1152.0
+Multiple myeloma,2016,0.0,1321.0,0.0,1321.0
+Multiple myeloma,2017,1.0,1330.0,0.0,1329.0
+Multiple myeloma,2018,1.0,1225.0,0.0,1224.0
+Multiple myeloma,2019,2.0,1482.0,0.0,1480.0
+Multiple myeloma,2020,1.0,1658.0,0.0,1657.0
+Multiple myeloma,2021,12.0,1669.0,0.0,1657.0
+Multiple myeloma,2022,14.0,1548.0,0.0,1534.0
+Multiple myeloma,2023,14.0,1709.0,0.0,1695.0
+Multiple myeloma,2024,8.0,1807.0,1.0,1799.0
+Multiple myeloma,2025,18.0,2085.0,1.0,2067.0
+Multiple sclerosis,2015,3.0,2452.0,0.0,2449.0
+Multiple sclerosis,2016,2.0,2658.0,0.0,2656.0
+Multiple sclerosis,2017,10.0,2705.0,0.0,2695.0
+Multiple sclerosis,2018,14.0,2840.0,0.0,2826.0
+Multiple sclerosis,2019,27.0,2982.0,0.0,2955.0
+Multiple sclerosis,2020,34.0,3341.0,0.0,3307.0
+Multiple sclerosis,2021,43.0,3547.0,0.0,3504.0
+Multiple sclerosis,2022,44.0,3300.0,0.0,3256.0
+Multiple sclerosis,2023,36.0,3196.0,1.0,3160.0
+Multiple sclerosis,2024,53.0,3420.0,3.0,3367.0
+Multiple sclerosis,2025,68.0,3511.0,3.0,3443.0
+Nasopharynx cancer,2015,1.0,817.0,0.0,816.0
+Nasopharynx cancer,2016,0.0,760.0,0.0,760.0
+Nasopharynx cancer,2017,4.0,849.0,0.0,845.0
+Nasopharynx cancer,2018,6.0,807.0,0.0,801.0
+Nasopharynx cancer,2019,12.0,914.0,0.0,902.0
+Nasopharynx cancer,2020,20.0,980.0,0.0,960.0
+Nasopharynx cancer,2021,22.0,904.0,0.0,882.0
+Nasopharynx cancer,2022,21.0,890.0,0.0,869.0
+Nasopharynx cancer,2023,34.0,859.0,0.0,825.0
+Nasopharynx cancer,2024,28.0,933.0,0.0,905.0
+Nasopharynx cancer,2025,63.0,1042.0,3.0,979.0
+Neck pain,2015,0.0,257.0,0.0,257.0
+Neck pain,2016,0.0,283.0,0.0,283.0
+Neck pain,2017,0.0,304.0,0.0,304.0
+Neck pain,2018,1.0,330.0,0.0,329.0
+Neck pain,2019,1.0,407.0,0.0,406.0
+Neck pain,2020,0.0,382.0,0.0,382.0
+Neck pain,2021,2.0,452.0,0.0,450.0
+Neck pain,2022,3.0,505.0,0.0,502.0
+Neck pain,2023,2.0,471.0,0.0,469.0
+Neck pain,2024,6.0,514.0,0.0,508.0
+Neck pain,2025,10.0,635.0,0.0,625.0
+Neonatal disorders,2015,4.0,8743.0,0.0,8739.0
+Neonatal disorders,2016,6.0,8921.0,0.0,8915.0
+Neonatal disorders,2017,5.0,9397.0,0.0,9392.0
+Neonatal disorders,2018,13.0,9705.0,0.0,9692.0
+Neonatal disorders,2019,24.0,10591.0,0.0,10567.0
+Neonatal disorders,2020,28.0,11568.0,0.0,11540.0
+Neonatal disorders,2021,54.0,12056.0,0.0,12002.0
+Neonatal disorders,2022,55.0,11101.0,0.0,11046.0
+Neonatal disorders,2023,75.0,10977.0,3.0,10902.0
+Neonatal disorders,2024,94.0,11453.0,3.0,11359.0
+Neonatal disorders,2025,181.0,13062.0,6.0,12881.0
+Non-Hodgkin lymphoma,2015,0.0,1092.0,0.0,1092.0
+Non-Hodgkin lymphoma,2016,1.0,1071.0,0.0,1070.0
+Non-Hodgkin lymphoma,2017,0.0,995.0,0.0,995.0
+Non-Hodgkin lymphoma,2018,2.0,952.0,0.0,950.0
+Non-Hodgkin lymphoma,2019,0.0,1161.0,0.0,1161.0
+Non-Hodgkin lymphoma,2020,11.0,1159.0,0.0,1148.0
+Non-Hodgkin lymphoma,2021,8.0,1234.0,0.0,1226.0
+Non-Hodgkin lymphoma,2022,6.0,1144.0,0.0,1138.0
+Non-Hodgkin lymphoma,2023,10.0,1276.0,1.0,1266.0
+Non-Hodgkin lymphoma,2024,18.0,1159.0,0.0,1141.0
+Non-Hodgkin lymphoma,2025,21.0,1350.0,0.0,1329.0
+Onchocerciasis,2015,0.0,52.0,0.0,52.0
+Onchocerciasis,2016,0.0,49.0,0.0,49.0
+Onchocerciasis,2017,0.0,53.0,0.0,53.0
+Onchocerciasis,2018,0.0,76.0,0.0,76.0
+Onchocerciasis,2019,0.0,50.0,0.0,50.0
+Onchocerciasis,2020,0.0,61.0,0.0,61.0
+Onchocerciasis,2021,0.0,58.0,0.0,58.0
+Onchocerciasis,2022,0.0,54.0,0.0,54.0
+Onchocerciasis,2023,0.0,59.0,0.0,59.0
+Onchocerciasis,2024,0.0,54.0,0.0,54.0
+Onchocerciasis,2025,1.0,50.0,0.0,49.0
+Oral disorders,2015,0.0,3119.0,0.0,3119.0
+Oral disorders,2016,1.0,3155.0,0.0,3154.0
+Oral disorders,2017,2.0,3401.0,0.0,3399.0
+Oral disorders,2018,3.0,3428.0,0.0,3425.0
+Oral disorders,2019,9.0,3865.0,0.0,3856.0
+Oral disorders,2020,13.0,4353.0,0.0,4340.0
+Oral disorders,2021,15.0,4469.0,0.0,4454.0
+Oral disorders,2022,41.0,4087.0,0.0,4046.0
+Oral disorders,2023,56.0,4368.0,1.0,4312.0
+Oral disorders,2024,67.0,4821.0,3.0,4754.0
+Oral disorders,2025,127.0,5582.0,3.0,5455.0
+Osteoarthritis,2015,0.0,2326.0,0.0,2326.0
+Osteoarthritis,2016,1.0,2314.0,0.0,2313.0
+Osteoarthritis,2017,5.0,2574.0,0.0,2569.0
+Osteoarthritis,2018,8.0,2815.0,0.0,2807.0
+Osteoarthritis,2019,13.0,3204.0,0.0,3191.0
+Osteoarthritis,2020,33.0,3589.0,0.0,3556.0
+Osteoarthritis,2021,41.0,3621.0,0.0,3580.0
+Osteoarthritis,2022,60.0,3760.0,0.0,3700.0
+Osteoarthritis,2023,83.0,3827.0,0.0,3744.0
+Osteoarthritis,2024,112.0,4475.0,7.0,4363.0
+Osteoarthritis,2025,135.0,5206.0,14.0,5071.0
+Other cardiovascular and circulatory diseases,2015,3.0,4198.0,0.0,4195.0
+Other cardiovascular and circulatory diseases,2016,5.0,4573.0,0.0,4568.0
+Other cardiovascular and circulatory diseases,2017,5.0,4638.0,0.0,4633.0
+Other cardiovascular and circulatory diseases,2018,16.0,4742.0,0.0,4726.0
+Other cardiovascular and circulatory diseases,2019,25.0,5280.0,0.0,5255.0
+Other cardiovascular and circulatory diseases,2020,44.0,5807.0,0.0,5763.0
+Other cardiovascular and circulatory diseases,2021,73.0,6037.0,0.0,5964.0
+Other cardiovascular and circulatory diseases,2022,95.0,6215.0,0.0,6120.0
+Other cardiovascular and circulatory diseases,2023,146.0,6543.0,1.0,6397.0
+Other cardiovascular and circulatory diseases,2024,172.0,7396.0,6.0,7224.0
+Other cardiovascular and circulatory diseases,2025,220.0,8713.0,14.0,8493.0
+Other chronic respiratory diseases,2015,1.0,852.0,0.0,851.0
+Other chronic respiratory diseases,2016,2.0,903.0,0.0,901.0
+Other chronic respiratory diseases,2017,1.0,943.0,0.0,942.0
+Other chronic respiratory diseases,2018,1.0,1055.0,0.0,1054.0
+Other chronic respiratory diseases,2019,4.0,1198.0,0.0,1194.0
+Other chronic respiratory diseases,2020,9.0,1451.0,0.0,1442.0
+Other chronic respiratory diseases,2021,10.0,1618.0,0.0,1608.0
+Other chronic respiratory diseases,2022,23.0,1665.0,0.0,1642.0
+Other chronic respiratory diseases,2023,32.0,1748.0,0.0,1716.0
+Other chronic respiratory diseases,2024,49.0,1977.0,0.0,1928.0
+Other chronic respiratory diseases,2025,47.0,2376.0,2.0,2329.0
+Other musculoskeletal disorders,2015,3.0,2398.0,0.0,2395.0
+Other musculoskeletal disorders,2016,2.0,2342.0,0.0,2340.0
+Other musculoskeletal disorders,2017,5.0,2314.0,0.0,2309.0
+Other musculoskeletal disorders,2018,10.0,2356.0,0.0,2346.0
+Other musculoskeletal disorders,2019,7.0,2541.0,0.0,2534.0
+Other musculoskeletal disorders,2020,19.0,2619.0,0.0,2600.0
+Other musculoskeletal disorders,2021,36.0,2693.0,0.0,2657.0
+Other musculoskeletal disorders,2022,49.0,2641.0,0.0,2592.0
+Other musculoskeletal disorders,2023,52.0,2765.0,1.0,2713.0
+Other musculoskeletal disorders,2024,86.0,3092.0,6.0,3006.0
+Other musculoskeletal disorders,2025,128.0,3727.0,7.0,3599.0
+Ovarian cancer,2015,2.0,2138.0,0.0,2136.0
+Ovarian cancer,2016,2.0,2252.0,0.0,2250.0
+Ovarian cancer,2017,1.0,2316.0,0.0,2315.0
+Ovarian cancer,2018,6.0,2287.0,0.0,2281.0
+Ovarian cancer,2019,8.0,2488.0,0.0,2480.0
+Ovarian cancer,2020,15.0,2844.0,0.0,2829.0
+Ovarian cancer,2021,26.0,2479.0,0.0,2453.0
+Ovarian cancer,2022,39.0,2453.0,0.0,2414.0
+Ovarian cancer,2023,62.0,2325.0,0.0,2263.0
+Ovarian cancer,2024,68.0,2658.0,2.0,2590.0
+Ovarian cancer,2025,112.0,3590.0,8.0,3478.0
+Pancreatic cancer,2015,1.0,1777.0,0.0,1776.0
+Pancreatic cancer,2016,1.0,1797.0,0.0,1796.0
+Pancreatic cancer,2017,3.0,1821.0,0.0,1818.0
+Pancreatic cancer,2018,2.0,1945.0,0.0,1943.0
+Pancreatic cancer,2019,11.0,2157.0,0.0,2146.0
+Pancreatic cancer,2020,26.0,2261.0,0.0,2235.0
+Pancreatic cancer,2021,24.0,2326.0,0.0,2302.0
+Pancreatic cancer,2022,31.0,2375.0,0.0,2344.0
+Pancreatic cancer,2023,55.0,2234.0,1.0,2179.0
+Pancreatic cancer,2024,56.0,2471.0,6.0,2415.0
+Pancreatic cancer,2025,102.0,2858.0,8.0,2756.0
+Pancreatitis,2015,0.0,1707.0,0.0,1707.0
+Pancreatitis,2016,2.0,1683.0,0.0,1681.0
+Pancreatitis,2017,1.0,1815.0,0.0,1814.0
+Pancreatitis,2018,2.0,1729.0,0.0,1727.0
+Pancreatitis,2019,3.0,1972.0,0.0,1969.0
+Pancreatitis,2020,7.0,2056.0,0.0,2049.0
+Pancreatitis,2021,7.0,2110.0,0.0,2103.0
+Pancreatitis,2022,20.0,2023.0,0.0,2003.0
+Pancreatitis,2023,20.0,2080.0,1.0,2060.0
+Pancreatitis,2024,34.0,2190.0,2.0,2156.0
+Pancreatitis,2025,49.0,2603.0,0.0,2554.0
+Parkinson's disease,2015,11.0,3852.0,0.0,3841.0
+Parkinson's disease,2016,13.0,3951.0,0.0,3938.0
+Parkinson's disease,2017,18.0,4334.0,0.0,4316.0
+Parkinson's disease,2018,29.0,4286.0,0.0,4257.0
+Parkinson's disease,2019,59.0,4724.0,0.0,4665.0
+Parkinson's disease,2020,103.0,5011.0,0.0,4908.0
+Parkinson's disease,2021,107.0,5167.0,0.0,5060.0
+Parkinson's disease,2022,143.0,4797.0,0.0,4654.0
+Parkinson's disease,2023,167.0,5136.0,0.0,4969.0
+Parkinson's disease,2024,244.0,5867.0,5.0,5623.0
+Parkinson's disease,2025,290.0,6915.0,9.0,6625.0
+Poisonings,2015,2.0,1277.0,0.0,1275.0
+Poisonings,2016,1.0,1346.0,0.0,1345.0
+Poisonings,2017,1.0,1302.0,0.0,1301.0
+Poisonings,2018,1.0,1276.0,0.0,1275.0
+Poisonings,2019,2.0,1293.0,0.0,1291.0
+Poisonings,2020,2.0,1449.0,0.0,1447.0
+Poisonings,2021,4.0,1455.0,0.0,1451.0
+Poisonings,2022,5.0,1348.0,0.0,1343.0
+Poisonings,2023,11.0,1358.0,0.0,1347.0
+Poisonings,2024,12.0,1458.0,3.0,1446.0
+Poisonings,2025,12.0,1526.0,1.0,1514.0
+Prostate cancer,2015,4.0,5006.0,0.0,5002.0
+Prostate cancer,2016,10.0,5122.0,0.0,5112.0
+Prostate cancer,2017,17.0,4951.0,0.0,4934.0
+Prostate cancer,2018,34.0,5053.0,0.0,5019.0
+Prostate cancer,2019,53.0,5109.0,0.0,5056.0
+Prostate cancer,2020,90.0,5093.0,0.0,5003.0
+Prostate cancer,2021,92.0,5116.0,0.0,5024.0
+Prostate cancer,2022,108.0,4955.0,0.0,4847.0
+Prostate cancer,2023,142.0,4747.0,5.0,4605.0
+Prostate cancer,2024,210.0,5733.0,12.0,5523.0
+Prostate cancer,2025,275.0,6535.0,22.0,6260.0
+Protein-energy malnutrition,2015,1.0,1933.0,0.0,1932.0
+Protein-energy malnutrition,2016,0.0,2252.0,0.0,2252.0
+Protein-energy malnutrition,2017,0.0,2247.0,0.0,2247.0
+Protein-energy malnutrition,2018,2.0,2766.0,0.0,2764.0
+Protein-energy malnutrition,2019,2.0,3332.0,0.0,3330.0
+Protein-energy malnutrition,2020,8.0,4218.0,0.0,4210.0
+Protein-energy malnutrition,2021,20.0,4669.0,0.0,4649.0
+Protein-energy malnutrition,2022,16.0,5339.0,0.0,5323.0
+Protein-energy malnutrition,2023,28.0,6718.0,0.0,6690.0
+Protein-energy malnutrition,2024,50.0,7475.0,2.0,7425.0
+Protein-energy malnutrition,2025,57.0,7737.0,3.0,7680.0
+Psoriasis,2015,0.0,1594.0,0.0,1594.0
+Psoriasis,2016,1.0,1696.0,0.0,1695.0
+Psoriasis,2017,0.0,1806.0,0.0,1806.0
+Psoriasis,2018,0.0,1862.0,0.0,1862.0
+Psoriasis,2019,6.0,2237.0,0.0,2231.0
+Psoriasis,2020,6.0,2296.0,0.0,2290.0
+Psoriasis,2021,10.0,2352.0,0.0,2342.0
+Psoriasis,2022,12.0,2333.0,0.0,2321.0
+Psoriasis,2023,14.0,2470.0,1.0,2456.0
+Psoriasis,2024,31.0,2794.0,1.0,2763.0
+Psoriasis,2025,42.0,3104.0,4.0,3062.0
+Rabies,2015,0.0,291.0,0.0,291.0
+Rabies,2016,0.0,318.0,0.0,318.0
+Rabies,2017,0.0,344.0,0.0,344.0
+Rabies,2018,0.0,410.0,0.0,410.0
+Rabies,2019,0.0,364.0,0.0,364.0
+Rabies,2020,0.0,389.0,0.0,389.0
+Rabies,2021,0.0,382.0,0.0,382.0
+Rabies,2022,0.0,325.0,0.0,325.0
+Rabies,2023,1.0,498.0,0.0,497.0
+Rabies,2024,2.0,457.0,0.0,455.0
+Rabies,2025,1.0,550.0,0.0,549.0
+Rheumatic heart disease,2015,0.0,182.0,0.0,182.0
+Rheumatic heart disease,2016,0.0,181.0,0.0,181.0
+Rheumatic heart disease,2017,0.0,156.0,0.0,156.0
+Rheumatic heart disease,2018,0.0,185.0,0.0,185.0
+Rheumatic heart disease,2019,1.0,198.0,0.0,197.0
+Rheumatic heart disease,2020,0.0,210.0,0.0,210.0
+Rheumatic heart disease,2021,2.0,215.0,0.0,213.0
+Rheumatic heart disease,2022,2.0,200.0,0.0,198.0
+Rheumatic heart disease,2023,1.0,177.0,0.0,176.0
+Rheumatic heart disease,2024,2.0,208.0,0.0,206.0
+Rheumatic heart disease,2025,4.0,250.0,0.0,246.0
+Rheumatoid arthritis,2015,0.0,2876.0,0.0,2876.0
+Rheumatoid arthritis,2016,2.0,2870.0,0.0,2868.0
+Rheumatoid arthritis,2017,5.0,3083.0,0.0,3078.0
+Rheumatoid arthritis,2018,3.0,3161.0,0.0,3158.0
+Rheumatoid arthritis,2019,13.0,3595.0,0.0,3582.0
+Rheumatoid arthritis,2020,9.0,3290.0,0.0,3281.0
+Rheumatoid arthritis,2021,30.0,3450.0,0.0,3420.0
+Rheumatoid arthritis,2022,41.0,3392.0,0.0,3351.0
+Rheumatoid arthritis,2023,35.0,3326.0,0.0,3291.0
+Rheumatoid arthritis,2024,45.0,3682.0,2.0,3637.0
+Rheumatoid arthritis,2025,66.0,4150.0,2.0,4084.0
+Road injuries,2015,0.0,487.0,0.0,487.0
+Road injuries,2016,1.0,482.0,0.0,481.0
+Road injuries,2017,1.0,509.0,0.0,508.0
+Road injuries,2018,0.0,536.0,0.0,536.0
+Road injuries,2019,2.0,603.0,0.0,601.0
+Road injuries,2020,1.0,620.0,0.0,619.0
+Road injuries,2021,9.0,647.0,0.0,638.0
+Road injuries,2022,6.0,543.0,0.0,537.0
+Road injuries,2023,7.0,481.0,0.0,474.0
+Road injuries,2024,9.0,529.0,0.0,520.0
+Road injuries,2025,12.0,510.0,0.0,498.0
+Schistosomiasis,2015,0.0,458.0,0.0,458.0
+Schistosomiasis,2016,1.0,452.0,0.0,451.0
+Schistosomiasis,2017,1.0,476.0,0.0,475.0
+Schistosomiasis,2018,0.0,455.0,0.0,455.0
+Schistosomiasis,2019,0.0,488.0,0.0,488.0
+Schistosomiasis,2020,4.0,473.0,0.0,469.0
+Schistosomiasis,2021,4.0,462.0,0.0,458.0
+Schistosomiasis,2022,2.0,440.0,0.0,438.0
+Schistosomiasis,2023,1.0,412.0,0.0,411.0
+Schistosomiasis,2024,10.0,546.0,0.0,536.0
+Schistosomiasis,2025,8.0,527.0,0.0,519.0
+Schizophrenia,2015,5.0,3399.0,0.0,3394.0
+Schizophrenia,2016,14.0,3318.0,0.0,3304.0
+Schizophrenia,2017,13.0,3275.0,0.0,3262.0
+Schizophrenia,2018,18.0,3267.0,0.0,3249.0
+Schizophrenia,2019,12.0,3340.0,0.0,3328.0
+Schizophrenia,2020,29.0,3657.0,0.0,3628.0
+Schizophrenia,2021,37.0,3793.0,0.0,3756.0
+Schizophrenia,2022,39.0,3480.0,0.0,3441.0
+Schizophrenia,2023,51.0,3498.0,1.0,3447.0
+Schizophrenia,2024,44.0,3502.0,0.0,3458.0
+Schizophrenia,2025,65.0,3845.0,6.0,3780.0
+Self-harm,2015,1.0,2832.0,0.0,2831.0
+Self-harm,2016,5.0,3022.0,0.0,3017.0
+Self-harm,2017,10.0,2975.0,0.0,2965.0
+Self-harm,2018,12.0,3297.0,0.0,3285.0
+Self-harm,2019,20.0,3451.0,0.0,3431.0
+Self-harm,2020,42.0,4152.0,0.0,4110.0
+Self-harm,2021,47.0,4338.0,0.0,4291.0
+Self-harm,2022,58.0,4181.0,0.0,4123.0
+Self-harm,2023,67.0,4236.0,3.0,4169.0
+Self-harm,2024,78.0,4696.0,6.0,4618.0
+Self-harm,2025,96.0,4968.0,13.0,4872.0
+Sexually transmitted infections excluding HIV,2015,0.0,1659.0,0.0,1659.0
+Sexually transmitted infections excluding HIV,2016,0.0,1577.0,0.0,1577.0
+Sexually transmitted infections excluding HIV,2017,0.0,1653.0,0.0,1653.0
+Sexually transmitted infections excluding HIV,2018,0.0,1657.0,0.0,1657.0
+Sexually transmitted infections excluding HIV,2019,0.0,1793.0,0.0,1793.0
+Sexually transmitted infections excluding HIV,2020,3.0,1894.0,0.0,1891.0
+Sexually transmitted infections excluding HIV,2021,5.0,2050.0,0.0,2045.0
+Sexually transmitted infections excluding HIV,2022,4.0,1813.0,0.0,1809.0
+Sexually transmitted infections excluding HIV,2023,8.0,1719.0,0.0,1711.0
+Sexually transmitted infections excluding HIV,2024,10.0,2033.0,4.0,2023.0
+Sexually transmitted infections excluding HIV,2025,14.0,2244.0,3.0,2230.0
+Stomach cancer,2015,1.0,2843.0,0.0,2842.0
+Stomach cancer,2016,2.0,2659.0,0.0,2657.0
+Stomach cancer,2017,4.0,3055.0,0.0,3051.0
+Stomach cancer,2018,12.0,2887.0,0.0,2875.0
+Stomach cancer,2019,22.0,3081.0,0.0,3059.0
+Stomach cancer,2020,33.0,3272.0,0.0,3239.0
+Stomach cancer,2021,52.0,3339.0,0.0,3287.0
+Stomach cancer,2022,79.0,3323.0,0.0,3244.0
+Stomach cancer,2023,63.0,3181.0,1.0,3118.0
+Stomach cancer,2024,110.0,3526.0,0.0,3416.0
+Stomach cancer,2025,150.0,3915.0,3.0,3765.0
+Stroke,2015,7.0,9640.0,0.0,9633.0
+Stroke,2016,10.0,9771.0,0.0,9761.0
+Stroke,2017,12.0,10689.0,0.0,10677.0
+Stroke,2018,36.0,10615.0,1.0,10579.0
+Stroke,2019,62.0,12280.0,0.0,12218.0
+Stroke,2020,128.0,12654.0,0.0,12526.0
+Stroke,2021,188.0,13415.0,0.0,13227.0
+Stroke,2022,241.0,12863.0,0.0,12622.0
+Stroke,2023,279.0,12838.0,5.0,12559.0
+Stroke,2024,353.0,14222.0,9.0,13869.0
+Stroke,2025,497.0,17052.0,21.0,16555.0
+Testicular cancer,2015,0.0,112.0,0.0,112.0
+Testicular cancer,2016,0.0,104.0,0.0,104.0
+Testicular cancer,2017,0.0,126.0,0.0,126.0
+Testicular cancer,2018,0.0,113.0,0.0,113.0
+Testicular cancer,2019,0.0,116.0,0.0,116.0
+Testicular cancer,2020,0.0,109.0,0.0,109.0
+Testicular cancer,2021,1.0,107.0,0.0,106.0
+Testicular cancer,2022,1.0,98.0,0.0,97.0
+Testicular cancer,2023,0.0,110.0,1.0,110.0
+Testicular cancer,2024,0.0,133.0,0.0,133.0
+Testicular cancer,2025,4.0,159.0,1.0,155.0
+Thyroid cancer,2015,1.0,2067.0,0.0,2066.0
+Thyroid cancer,2016,3.0,2174.0,0.0,2171.0
+Thyroid cancer,2017,6.0,2241.0,0.0,2235.0
+Thyroid cancer,2018,3.0,2304.0,0.0,2301.0
+Thyroid cancer,2019,33.0,2435.0,0.0,2402.0
+Thyroid cancer,2020,37.0,2574.0,0.0,2537.0
+Thyroid cancer,2021,51.0,2691.0,0.0,2640.0
+Thyroid cancer,2022,65.0,2774.0,0.0,2709.0
+Thyroid cancer,2023,93.0,2682.0,4.0,2589.0
+Thyroid cancer,2024,115.0,2984.0,7.0,2869.0
+Thyroid cancer,2025,162.0,3379.0,15.0,3217.0
+"Tracheal, bronchus, and lung cancer",2015,23.0,6755.0,0.0,6732.0
+"Tracheal, bronchus, and lung cancer",2016,21.0,6643.0,0.0,6622.0
+"Tracheal, bronchus, and lung cancer",2017,36.0,7314.0,0.0,7278.0
+"Tracheal, bronchus, and lung cancer",2018,74.0,7496.0,0.0,7422.0
+"Tracheal, bronchus, and lung cancer",2019,140.0,8358.0,0.0,8218.0
+"Tracheal, bronchus, and lung cancer",2020,213.0,8714.0,0.0,8501.0
+"Tracheal, bronchus, and lung cancer",2021,244.0,8944.0,0.0,8700.0
+"Tracheal, bronchus, and lung cancer",2022,298.0,8956.0,0.0,8658.0
+"Tracheal, bronchus, and lung cancer",2023,407.0,8938.0,4.0,8531.0
+"Tracheal, bronchus, and lung cancer",2024,512.0,10302.0,12.0,9790.0
+"Tracheal, bronchus, and lung cancer",2025,629.0,11159.0,35.0,10530.0
+Trachoma,2015,0.0,53.0,0.0,53.0
+Trachoma,2016,0.0,77.0,0.0,77.0
+Trachoma,2017,0.0,65.0,0.0,65.0
+Trachoma,2018,1.0,68.0,0.0,67.0
+Trachoma,2019,1.0,55.0,0.0,54.0
+Trachoma,2020,0.0,57.0,0.0,57.0
+Trachoma,2021,0.0,72.0,0.0,72.0
+Trachoma,2022,2.0,59.0,0.0,57.0
+Trachoma,2023,0.0,58.0,0.0,58.0
+Trachoma,2024,0.0,66.0,0.0,66.0
+Trachoma,2025,0.0,60.0,0.0,60.0
+Tuberculosis,2015,5.0,6113.0,0.0,6108.0
+Tuberculosis,2016,10.0,6051.0,0.0,6041.0
+Tuberculosis,2017,14.0,6222.0,0.0,6208.0
+Tuberculosis,2018,25.0,6272.0,0.0,6247.0
+Tuberculosis,2019,24.0,6728.0,0.0,6704.0
+Tuberculosis,2020,44.0,6941.0,0.0,6897.0
+Tuberculosis,2021,56.0,6734.0,0.0,6678.0
+Tuberculosis,2022,77.0,6539.0,0.0,6462.0
+Tuberculosis,2023,77.0,6516.0,0.0,6439.0
+Tuberculosis,2024,143.0,7417.0,0.0,7274.0
+Tuberculosis,2025,175.0,8199.0,8.0,8024.0
+Typhoid and paratyphoid,2015,0.0,259.0,0.0,259.0
+Typhoid and paratyphoid,2016,1.0,282.0,0.0,281.0
+Typhoid and paratyphoid,2017,0.0,289.0,0.0,289.0
+Typhoid and paratyphoid,2018,0.0,319.0,0.0,319.0
+Typhoid and paratyphoid,2019,0.0,416.0,0.0,416.0
+Typhoid and paratyphoid,2020,0.0,396.0,0.0,396.0
+Typhoid and paratyphoid,2021,0.0,413.0,0.0,413.0
+Typhoid and paratyphoid,2022,0.0,352.0,0.0,352.0
+Typhoid and paratyphoid,2023,0.0,381.0,0.0,381.0
+Typhoid and paratyphoid,2024,0.0,452.0,1.0,452.0
+Typhoid and paratyphoid,2025,2.0,493.0,0.0,491.0
+Upper digestive system diseases,2015,0.0,1720.0,0.0,1720.0
+Upper digestive system diseases,2016,0.0,1669.0,0.0,1669.0
+Upper digestive system diseases,2017,2.0,1684.0,0.0,1682.0
+Upper digestive system diseases,2018,3.0,1574.0,0.0,1571.0
+Upper digestive system diseases,2019,4.0,1642.0,0.0,1638.0
+Upper digestive system diseases,2020,7.0,1788.0,0.0,1781.0
+Upper digestive system diseases,2021,8.0,1712.0,0.0,1704.0
+Upper digestive system diseases,2022,5.0,1802.0,0.0,1797.0
+Upper digestive system diseases,2023,9.0,1698.0,0.0,1689.0
+Upper digestive system diseases,2024,11.0,1960.0,4.0,1949.0
+Upper digestive system diseases,2025,21.0,2236.0,4.0,2215.0
+Upper respiratory infections,2015,0.0,396.0,0.0,396.0
+Upper respiratory infections,2016,0.0,428.0,0.0,428.0
+Upper respiratory infections,2017,0.0,443.0,0.0,443.0
+Upper respiratory infections,2018,3.0,417.0,0.0,414.0
+Upper respiratory infections,2019,2.0,432.0,0.0,430.0
+Upper respiratory infections,2020,1.0,477.0,0.0,476.0
+Upper respiratory infections,2021,3.0,512.0,0.0,509.0
+Upper respiratory infections,2022,4.0,448.0,0.0,444.0
+Upper respiratory infections,2023,3.0,457.0,0.0,454.0
+Upper respiratory infections,2024,5.0,558.0,2.0,553.0
+Upper respiratory infections,2025,3.0,547.0,0.0,544.0
+Urinary diseases and male infertility,2015,2.0,1649.0,0.0,1647.0
+Urinary diseases and male infertility,2016,0.0,1726.0,0.0,1726.0
+Urinary diseases and male infertility,2017,1.0,1808.0,0.0,1807.0
+Urinary diseases and male infertility,2018,5.0,1893.0,0.0,1888.0
+Urinary diseases and male infertility,2019,9.0,1970.0,0.0,1961.0
+Urinary diseases and male infertility,2020,11.0,2058.0,0.0,2047.0
+Urinary diseases and male infertility,2021,3.0,2025.0,0.0,2022.0
+Urinary diseases and male infertility,2022,24.0,2092.0,0.0,2068.0
+Urinary diseases and male infertility,2023,30.0,2214.0,2.0,2184.0
+Urinary diseases and male infertility,2024,48.0,2777.0,15.0,2729.0
+Urinary diseases and male infertility,2025,59.0,3196.0,7.0,3137.0
+Uterine cancer,2015,0.0,790.0,0.0,790.0
+Uterine cancer,2016,0.0,779.0,0.0,779.0
+Uterine cancer,2017,0.0,815.0,0.0,815.0
+Uterine cancer,2018,1.0,729.0,0.0,728.0
+Uterine cancer,2019,1.0,905.0,0.0,904.0
+Uterine cancer,2020,11.0,968.0,0.0,957.0
+Uterine cancer,2021,13.0,958.0,0.0,945.0
+Uterine cancer,2022,19.0,951.0,0.0,932.0
+Uterine cancer,2023,19.0,1057.0,0.0,1038.0
+Uterine cancer,2024,30.0,1188.0,0.0,1158.0
+Uterine cancer,2025,56.0,1778.0,2.0,1722.0
+Vitamin A deficiency,2015,0.0,35.0,0.0,35.0
+Vitamin A deficiency,2016,0.0,47.0,0.0,47.0
+Vitamin A deficiency,2017,0.0,26.0,0.0,26.0
+Vitamin A deficiency,2018,0.0,31.0,0.0,31.0
+Vitamin A deficiency,2019,0.0,32.0,0.0,32.0
+Vitamin A deficiency,2020,0.0,47.0,0.0,47.0
+Vitamin A deficiency,2021,0.0,53.0,0.0,53.0
+Vitamin A deficiency,2022,0.0,37.0,0.0,37.0
+Vitamin A deficiency,2023,0.0,41.0,0.0,41.0
+Vitamin A deficiency,2024,0.0,33.0,0.0,33.0
+Vitamin A deficiency,2025,1.0,65.0,0.0,64.0
+__all_medicine__,2015,957.0,1321835.0,0.0,1320878.0
+__all_medicine__,2016,1272.0,1331624.0,0.0,1330352.0
+__all_medicine__,2017,1804.0,1352737.0,0.0,1350933.0
+__all_medicine__,2018,3737.0,1377731.0,0.0,1373994.0
+__all_medicine__,2019,6592.0,1465705.0,0.0,1459113.0
+__all_medicine__,2020,10542.0,1684228.0,0.0,1673686.0
+__all_medicine__,2021,15106.0,1721268.0,0.0,1706162.0
+__all_medicine__,2022,18031.0,1620237.0,0.0,1602206.0
+__all_medicine__,2023,21871.0,1619733.0,0.0,1597862.0
+__all_medicine__,2024,26857.0,1690525.0,0.0,1663668.0
+__all_medicine__,2025,32459.0,1797648.0,0.0,1765189.0

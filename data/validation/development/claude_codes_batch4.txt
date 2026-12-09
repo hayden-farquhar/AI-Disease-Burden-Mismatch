@@ -1,0 +1,125 @@
+V375|NONE|sepsis
+V376|COPD|
+V377|NONE|nonmed
+V378|BRCA|
+V379|NONE|nonmed
+V380|NONE|
+V381|NONE|
+V382|NONE|not AI
+V383|NONE|
+V384|OMSK|ambig: shoulder MSK
+V385|BLIND;DM|ambig: DR
+V386|NONE|
+V387|MAT|ambig: recurrent pregnancy loss
+V388|NONE|
+V389|NONE|nonmed
+V390|PROST|
+V391|NONE|
+V392|BRCA|
+V393|ROAD;ALC|ambig: drink driving
+V394|NONE|
+V395|BLIND|
+V396|PARK|
+V397|COVID|ambig: economics; nonmed
+V398|NONE|
+V399|NONE|
+V400|NONE|
+V401|ROAD|ambig: driver somnolence
+V402|NONE|
+V403|BRCA|
+V404|LUNG|
+V405|STROKE|ambig: cerebral aneurysm
+V406|IBD|
+V407|ALZ|
+V408|COVID|
+V409|NONE|
+V410|BRCA|
+V411|NONE|sepsis
+V412|OCVD|ambig: mitral valve prolapse
+V413|PROST|
+V414|BLAD|
+V415|BLIND;DM|ambig: DR
+V416|NONE|sepsis
+V417|ALZ|ambig: amyloid PET
+V418|NONE|
+V419|NONE|generic heart disease
+V420|NONE|
+V421|ORESP|ambig: ILD
+V422|BLIND;ALZ|
+V423|NONE|nonmed
+V424|COVID|
+V425|LEUK|
+V426|BLIND|
+V427|NONE|
+V428|NONE|nonmed
+V429|NONE|
+V430|NONE|
+V431|NONE|
+V432|NONE|
+V433|NONE|GI bleeding
+V434|NONE|
+V435|BRCA;LUNG|ambig
+V436|NONE|
+V437|BRCA|
+V438|COVID|
+V439|NONE|generic heart disease
+V440|NONE|
+V441|KIDC|
+V442|NONE|
+V443|NONE|
+V444|BRCA|
+V445|NONE|nonmed
+V446|SCZ;BIP|ambig: not AI (neural network activity)
+V447|NONE|truncated
+V448|NONE|
+V449|UPDIG|ambig: H. pylori
+V450|BIP|ambig
+V451|NONE|
+V452|NONE|nonmed
+V453|BLIND;DM|ambig: DME
+V454|NONE|
+V455|PARK|
+V456|NONE|thymic tumour
+V457|ROAD|ambig: driving behaviour
+V458|DM|
+V459|NONE|
+V460|NONE|
+V461|LUNG|ambig: lung surgery
+V462|NONE|
+V463|NONE|
+V464|LUNG|
+V465|MEL|ambig: skin cancer unspecified
+V466|BRCA|
+V467|NONE|
+V468|COVID|ambig: mask detection
+V469|NONE|
+V470|NONE|
+V471|NONE|
+V472|COVID|
+V473|BLIND|
+V474|NONE|
+V475|ALZ|
+V476|NONE|
+V477|PANC|
+V478|NONE|
+V479|COVID|
+V480|NONE|nonmed
+V481|NONE|generic CVD
+V482|COLO|
+V483|BRCA|
+V484|ENDO|ambig: Fabry
+V485|BRCA|
+V486|NONE|
+V487|NONE|
+V488|ALZ|
+V489|NONE|
+V490|URIN|
+V491|BLIND|ambig: keratoconus
+V492|COVID|ambig: register
+V493|BRAIN|
+V494|PSOR|
+V495|NONE|meningioma
+V496|COLO|
+V497|BRCA|
+V498|LIVC|
+V499|COVID|

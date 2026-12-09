@@ -1,0 +1,435 @@
+{
+ "n_corpus": 197844,
+ "n_mapped": 76278,
+ "pct_mapped": 38.6,
+ "n_causes": 115,
+ "daly_coverage_pct": 94.1,
+ "pubs_2015": 1541,
+ "pubs_2025": 42873,
+ "rho": 0.463,
+ "rho_ci": [
+  0.3,
+  0.599
+ ],
+ "rho_p": 1.9325580507930605e-07,
+ "gini": 0.714,
+ "top10_share_pct": 54.0,
+ "bottom_half_n": 57,
+ "bottom_half_share_pct": 4.9,
+ "median_rai": 0.81,
+ "median_rai_ci": [
+  0.55,
+  1.17
+ ],
+ "n_over": 53,
+ "n_under": 62,
+ "elasticity": 0.598,
+ "elasticity_r2": 0.26,
+ "elasticity_p": 5.5645835726937945e-09,
+ "extremes_all": {
+  "top": [
+   [
+    "Leprosy",
+    30.8,
+    18,
+    0.0
+   ],
+   [
+    "Malignant skin melanoma",
+    19.1,
+    902,
+    1.7
+   ],
+   [
+    "Thyroid cancer",
+    18.7,
+    744,
+    1.5
+   ],
+   [
+    "Inflammatory bowel disease",
+    17.7,
+    746,
+    1.5
+   ],
+   [
+    "Multiple sclerosis",
+    16.5,
+    467,
+    1.0
+   ]
+  ],
+  "bottom": [
+   [
+    "Conduct disorder",
+    0.016,
+    2,
+    4.7
+   ],
+   [
+    "Road injuries",
+    0.028,
+    57,
+    74.7
+   ],
+   [
+    "Typhoid and paratyphoid",
+    0.031,
+    6,
+    7.0
+   ],
+   [
+    "Drowning",
+    0.032,
+    16,
+    18.2
+   ],
+   [
+    "Diarrheal diseases",
+    0.033,
+    56,
+    61.8
+   ]
+  ]
+ },
+ "extremes_ge1M_dalys": {
+  "top": [
+   [
+    "Malignant skin melanoma",
+    19.1,
+    902,
+    1.7
+   ],
+   [
+    "Thyroid cancer",
+    18.7,
+    744,
+    1.5
+   ],
+   [
+    "Inflammatory bowel disease",
+    17.7,
+    746,
+    1.5
+   ],
+   [
+    "Multiple sclerosis",
+    16.5,
+    467,
+    1.0
+   ],
+   [
+    "Brain and central nervous system cancer",
+    13.7,
+    3457,
+    9.2
+   ]
+  ],
+  "bottom": [
+   [
+    "Conduct disorder",
+    0.016,
+    2,
+    4.7
+   ],
+   [
+    "Road injuries",
+    0.028,
+    57,
+    74.7
+   ],
+   [
+    "Typhoid and paratyphoid",
+    0.031,
+    6,
+    7.0
+   ],
+   [
+    "Drowning",
+    0.032,
+    16,
+    18.2
+   ],
+   [
+    "Diarrheal diseases",
+    0.033,
+    56,
+    61.8
+   ]
+  ]
+ },
+ "n_causes_ge1M_dalys": 108,
+ "sdi_n": 115,
+ "rho_high_sdi": 0.599,
+ "rho_low_sdi": 0.233,
+ "rho_sdi_diff": 0.366,
+ "rho_sdi_diff_ci": [
+  0.22,
+  0.515
+ ],
+ "trend_rho_slope": 0.0102,
+ "trend_rho_p": 0.0,
+ "trend_rho_mk_tau": 0.818,
+ "trend_rho_mk_p": 0.0001,
+ "trend_gini_slope": -0.0037,
+ "trend_gini_p": 0.183,
+ "trend_gini_mk_tau": -0.164,
+ "trend_gini_mk_p": 0.5423,
+ "rho_2015": 0.33,
+ "rho_2025": 0.47,
+ "method_share_pct": {
+  "Unclassified": 61.0,
+  "Deep learning (other)": 25.2,
+  "Deep learning (CNN)": 6.9,
+  "Traditional ML": 3.8,
+  "NLP": 1.2,
+  "Reinforcement learning": 0.9,
+  "Transformer / LLM": 0.9
+ },
+ "modality_share_pct": {
+  "Unclassified": 75.6,
+  "Medical imaging": 14.9,
+  "Tabular / EHR structured": 3.8,
+  "Signals / waveforms": 2.3,
+  "Genomics / omics": 2.2,
+  "Clinical text / NLP": 0.7,
+  "Drug discovery": 0.4
+ },
+ "method_by_year_2015_2025": {
+  "Deep learning (CNN)": {
+   "2015": 1.6,
+   "2025": 4.2
+  },
+  "Deep learning (other)": {
+   "2015": 3.8,
+   "2025": 24.3
+  },
+  "NLP": {
+   "2015": 3.2,
+   "2025": 0.8
+  },
+  "Reinforcement learning": {
+   "2015": 1.2,
+   "2025": 0.7
+  },
+  "Traditional ML": {
+   "2015": 18.2,
+   "2025": 2.4
+  },
+  "Transformer / LLM": {
+   "2015": 0.3,
+   "2025": 1.8
+  },
+  "Unclassified": {
+   "2015": 71.8,
+   "2025": 65.9
+  }
+ },
+ "llm_title_pct_2025": 0.98,
+ "llm_title_pct_2023_2025": 0.79,
+ "cite_pct_over_median": 0.491,
+ "cite_pct_under_median": 0.545,
+ "cite_pct_p": 0.013,
+ "cite_pct_rho_with_log_rai": -0.255,
+ "cite_pct_rho_p": 0.006,
+ "first_author_income_pct": {
+  "HIC": 41.7,
+  "UMIC": 25.8,
+  "Unclassified": 19.7,
+  "LMIC_lower": 12.5,
+  "LIC": 0.3
+ },
+ "first_author_country_top3_pct": {
+  "CN": 20.7,
+  "US": 18.6,
+  "IN": 11.4
+ },
+ "first_author_known_pct": 80.3,
+ "lmic_any_first_author_pct_of_classified": 48.0,
+ "ntd_by_collab": {
+  "HIC only": {
+   "n": 25984,
+   "ntd_pct": 0.19
+  },
+  "HIC-nonHIC": {
+   "n": 9543,
+   "ntd_pct": 1.11
+  },
+  "Unknown": {
+   "n": 11335,
+   "ntd_pct": 0.71
+  },
+  "nonHIC only": {
+   "n": 29416,
+   "ntd_pct": 0.76
+  }
+ },
+ "focus_largest_nonHIC_excess_pp": {
+  "COVID-19": 3.2,
+  "Breast cancer": 2.8,
+  "Diabetes mellitus": 2.4,
+  "Tracheal, bronchus, and lung cancer": 1.2,
+  "Lower respiratory infections": 1.2
+ },
+ "n_mapped_by_fa_income": {
+  "HIC": 27891,
+  "UMIC": 21187,
+  "Unclassified": 14811,
+  "LMIC_lower": 12175,
+  "LIC": 214
+ },
+ "level1": {
+  "Communicable, maternal, neonatal, and nutritional diseases": {
+   "ai_pct": 18.28,
+   "daly_pct": 31.72,
+   "ai_ratio": 0.58,
+   "trials_pct_rottingen": 10.1,
+   "trials_ratio": 0.32
+  },
+  "Injuries": {
+   "ai_pct": 1.22,
+   "daly_pct": 9.04,
+   "ai_ratio": 0.13,
+   "trials_pct_rottingen": 2.6,
+   "trials_ratio": 0.29
+  },
+  "Non-communicable diseases": {
+   "ai_pct": 80.5,
+   "daly_pct": 59.25,
+   "ai_ratio": 1.36,
+   "trials_pct_rottingen": 87.3,
+   "trials_ratio": 1.47
+  }
+ },
+ "author_group_vs_sdi_burden": {
+  "HIC": {
+   "n_papers": 27891,
+   "high_sdi": [
+    0.634,
+    0.498,
+    0.749
+   ],
+   "middle_sdi": [
+    0.46,
+    0.297,
+    0.603
+   ],
+   "low_sdi": [
+    0.232,
+    0.063,
+    0.405
+   ]
+  },
+  "UMIC": {
+   "n_papers": 21187,
+   "high_sdi": [
+    0.547,
+    0.387,
+    0.671
+   ],
+   "middle_sdi": [
+    0.424,
+    0.268,
+    0.569
+   ],
+   "low_sdi": [
+    0.193,
+    0.017,
+    0.359
+   ]
+  },
+  "LIC_LMIC": {
+   "n_papers": 12389,
+   "high_sdi": [
+    0.512,
+    0.359,
+    0.649
+   ],
+   "middle_sdi": [
+    0.499,
+    0.348,
+    0.625
+   ],
+   "low_sdi": [
+    0.339,
+    0.183,
+    0.481
+   ]
+  }
+ },
+ "sensitivity_alignment": {
+  "primary (fractional, DALYs 2021)": [
+   0.463,
+   115
+  ],
+  "excluding COVID-19": [
+   0.448,
+   114
+  ],
+  "pre-pandemic 2015-2019": [
+   0.358,
+   109
+  ],
+  "2020-2025": [
+   0.46,
+   115
+  ],
+  "whole counts": [
+   0.465,
+   115
+  ],
+  "single-cause papers only": [
+   0.462,
+   115
+  ],
+  "deaths (2021) instead of DALYs": [
+   0.596,
+   90
+  ],
+  "DALYs 2022": [
+   0.466,
+   115
+  ],
+  "DALYs 2023": [
+   0.461,
+   115
+  ],
+  "Kendall tau": [
+   0.321,
+   115
+  ],
+  "Pearson r on log10 shares": [
+   0.511,
+   115
+  ]
+ },
+ "imaging_pct_mapped": 17.9,
+ "imaging_pct_by_cause": {
+  "Brain and central nervous system cancer": 38.5,
+  "Breast cancer": 30.1,
+  "Blindness and vision loss": 22.4,
+  "Malignant skin melanoma": 14.0,
+  "Ischemic heart disease": 7.7,
+  "Chronic kidney disease": 4.6,
+  "Road injuries": 0.0,
+  "Diarrheal diseases": 0.0
+ },
+ "rho_imaging_share_log_rai": [
+  0.415,
+  3.927138562067622e-06
+ ],
+ "rai_trajectory_2015_2025": {
+  "Malignant skin melanoma": [
+   19.36,
+   17.77
+  ],
+  "Ischemic heart disease": [
+   0.6,
+   0.56
+  ],
+  "Road injuries": [
+   0.0,
+   0.03
+  ]
+ }
+}

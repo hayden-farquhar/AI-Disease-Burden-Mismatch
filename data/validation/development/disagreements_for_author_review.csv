@@ -1,0 +1,87 @@
+vid,title,mapper,ref,note
+V007,Man against machine reloaded: performance of a market-approved convolutional neural network in classifying a broad spectrum of skin lesions in comparison with 96 dermatologists working under less artificial conditions,set(),{'Malignant skin melanoma'},ambig: broad skin lesions
+V011,Personalized surveillance for hepatocellular carcinoma in cirrhosis – using machine learning adapted to HCV status,"{'Acute hepatitis', 'Cirrhosis and other chronic liver diseases', 'Liver cancer'}","{'Cirrhosis and other chronic liver diseases', 'Liver cancer'}",
+V013,Skin Cancer Detection Using Deep Learning,set(),{'Malignant skin melanoma'},ambig: skin cancer unspecified
+V014,Evaluation of a collapsed-cone convolution algorithm for esophagus and surface mold 192Ir brachytherapy treatment planning,set(),{'Esophageal cancer'},ambig; not AI (convolution algorithm)
+V032,An interpretable predictive deep learning platform for pediatric metabolic diseases,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",
+V035,S3 Performance of a Novel Artificial Intelligence System for Detection of Solid Pancreatic Mass Lesions at Real-Time Endoscopic Ultrasound (EUS),set(),{'Pancreatic cancer'},
+V045,Machine learning prediction models for individualized technical success of chronic total occlusion revascularization using anatomical input,set(),{'Ischemic heart disease'},
+V050,Computational Analysis of Diabetes Kidney Diseases Using Machine Learning,set(),{'Chronic kidney disease'},
+V051,A feasibility study for objective evaluation of visual acuity based on pattern-reversal visual evoked potentials and other related visual parameters with machine learning algorithm,set(),{'Blindness and vision loss'},
+V055,Comparative analysis of paraspinal structures between patients with degenerative adult spinal deformity and normal people using artificial intelligence,set(),{'Other musculoskeletal disorders'},ambig
+V060,Automatic diagnosis of common carotid artery disease using different machine learning techniques,set(),{'Other cardiovascular and circulatory diseases'},ambig: carotid disease
+V066,Evaluation of the corneal topography based on deep learning,set(),{'Blindness and vision loss'},ambig: cornea
+V068,AB0358 PLAIN HAND X-RAY-BASED MACHINE LEARNING MODEL THAT PREDICTS BONE MINERAL DENSITY IN RA PATIENTS,{'Other musculoskeletal disorders'},{'Rheumatoid arthritis'},
+V092,Evaluation of the competence of an artificial intelligence-assisted colonoscopy system in clinical practice: A post hoc analysis,set(),{'Colon and rectum cancer'},ambig: colonoscopy AI
+V094,Machine Learning-based Prediction Model for Treatment of Acromegaly With First-generation Somatostatin Receptor Ligands,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",
+V098,Deep Learning Analysis Using 18F-FDG PET/CT to Predict Occult Lymph Node Metastasis in Patients With Clinical N0 Lung Adenocarcinoma,set(),"{'Tracheal, bronchus, and lung cancer'}",
+V101,Wave Intensity Analysis Combined With Machine Learning can Detect Impaired Stroke Volume in Simulations of Heart Failure,"{'Other cardiovascular and circulatory diseases', 'Stroke'}",set(),heart failure impairment
+V102,Relative likelihood based aggregated dual deep neural network for skin lesion recognition in dermoscopy images,set(),{'Malignant skin melanoma'},ambig: skin lesion dermoscopy
+V103,"THE USE OF ARTIFICIAL INTELLIGENCE ON COLPOSCOPY IMAGES AND SEGMENTAL VOLUMES, CONSTRUCTEDFROM MRI AND CT IMAGES, IN THE DIAGNOSIS AND STAGING OF PRECANCERS, CERVICAL CANCERS ANDTHYROID CANCERS","{'Thyroid cancer', 'Cervical cancer'}",{'Cervical cancer'},
+V104,Deep Learning in Lung and Colon Cancer classifications,{'Colon and rectum cancer'},"{'Tracheal, bronchus, and lung cancer', 'Colon and rectum cancer'}",
+V122,Neural network-based automated proptosis measurement using computed tomography images for patients with thyroid-associated orbitopathy,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",ambig: thyroid eye disease
+V136,Generalized machine learning based on multi‐omics data to profile the effect of ferroptosis pathway on prognosis and immunotherapy response in patients with bladder cancer,{'Bladder cancer'},set(),generic cancer
+V141,Deep learning radiomics of dual-energy computed tomography for predicting lymph node metastases of pancreatic ductal adenocarcinoma,set(),{'Pancreatic cancer'},
+V143,Malocclusion Classification on 3D Cone-Beam CT Craniofacial Images Using Multi-Channel Deep Learning Models,set(),{'Oral disorders'},ambig: malocclusion
+V149,Optical Coherence Tomography -Derived Epithelial Mapping as an Artificial Intelligence-Based Device in Keratoconus Diagnosis,set(),{'Blindness and vision loss'},ambig: keratoconus
+V150,Pterygium Screening and Lesion Area Segmentation Based on Deep Learning,set(),{'Blindness and vision loss'},ambig: pterygium
+V162,Diabetic retinopathy detection using a pretrained machine learning model,{'Diabetes mellitus'},{'Blindness and vision loss'},
+V166,Automatic measurement algorithm of scoliosis Cobb angle based on deep learning,set(),{'Other musculoskeletal disorders'},ambig: scoliosis
+V179,Automatic deep learning-based segmentation of neonatal cerebral ventricles from 3D ultrasound images,{'Neonatal disorders'},set(),
+V190,The Role of Artificial Intelligence in Enhancing Breast Disease Management: Early Detection and Prognostic Innovations,set(),{'Breast cancer'},
+V202,"Retraction Notice: Designing a health care application for prediction diabetes using LSTM, SVM and deep learning",set(),{'Diabetes mellitus'},
+V206,Artificial Intelligence in Mitral Valve Analysis,set(),{'Other cardiovascular and circulatory diseases'},ambig: mitral valve (non-rheumatic valvular)
+V207,COMPUTER VISION SYNDROME AND NECK RANGE OF MOTION IN OFFICE EMPLOYEES,set(),{'Neck pain'},ambig; not AI
+V208,A Proposed Machine Learning Based Collective Disease Model to Enable Predictive Diagnostics in Necrotising Enterocolitis,set(),{'Neonatal disorders'},ambig: necrotising enterocolitis
+V209,Real Time-based Skin Cancer Detection System using Convolutional Neural Network and YOLO,set(),{'Malignant skin melanoma'},ambig: skin cancer unspecified
+V210,Using natural language processing to identify symptoms in systemic mastocytosis,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",ambig: mastocytosis
+V211,HRV based feature selection for congestive heart failure and normal sinus rhythm for meticulous presaging of heart disease using machine learning,{'Other cardiovascular and circulatory diseases'},set(),heart failure impairment
+V224,Artificial intelligence as an assistive educational tool for the inclusion of hearing impaired and deaf people in professional and technological education,set(),{'Age-related and other hearing loss'},ambig: education for deaf
+V235,"L’Intelligenza Artificiale, protagonista silenzioso ed efficiente nella lotta al Coronavirus (Artificial Intelligence, Silent and Efficient Protagonist in the Fight against Coronavirus)",set(),{'COVID-19'},
+V238,Artificial intelligence system using white light for real-time optical characterization of colonic polyps,set(),{'Colon and rectum cancer'},ambig: polyps
+V241,Artificial intelligence-generated images in skin cancer education: an experimental study,set(),{'Malignant skin melanoma'},ambig: skin cancer education
+V244,Abstract 2787: Artificial intelligence approach identifies IL2RB as a common prognostic and potential predictive biomarker associated with immune checkpoints in colorectal cancer,{'Colon and rectum cancer'},set(),
+V248,RimNet: A Deep Neural Network Pipeline for Automated Identification of the Optic Disc Rim,set(),{'Blindness and vision loss'},ambig: optic disc
+V252,The Effectiveness of Predicting Suicidal Ideation through Depressive Symptoms and Social Isolation Using Machine Learning Techniques,{'Self-harm'},"{'Depressive disorders', 'Self-harm'}",ambig: suicidal ideation
+V277,Short Duration Crash Prediction for Rural Two-Lane Roadways: Applying Explainable Artificial Intelligence,set(),{'Road injuries'},ambig: crash prediction (nonmed?)
+V278,Identification of diagnostic biomarkers in diabetic retinopathy using machine learning and RNA sequencing data,{'Diabetes mellitus'},"{'Blindness and vision loss', 'Diabetes mellitus'}",ambig: DR
+V290,YOLOv8 Deep Learning Model for Diabetic Retinopathy Fundus Image Segmentation and Disease Classification,{'Diabetes mellitus'},"{'Blindness and vision loss', 'Diabetes mellitus'}",ambig: DR
+V293,A robust deep learning framework for multiclass skin cancer classification,set(),{'Malignant skin melanoma'},ambig: skin cancer unspecified
+V295,Prediction based on machine learning of tooth sensitivity for in-office dental bleaching,set(),{'Oral disorders'},
+V305,Artificial Intelligence in Predicting Cesarean Delivery: A Pilot Study,set(),{'Maternal disorders'},
+V310,DEEP LEARNING-BASED DETECTION OF INTRABONY AND FURCATION DEFECTS ON PERIAPICAL RADIOGRAPHS: SYSTEMATIC REVIEW,set(),{'Oral disorders'},
+V314,Automatic segmentation of retinal edema in optical coherence tomography based on deep neural networks,set(),{'Blindness and vision loss'},
+V315,A Cross-Sectional Survey of Optometrists in Canada Regarding Referral Patterns and a Needs Assessment for an Artificial Intelligence Referral Screening Tool for Epiretinal Membrane,set(),{'Blindness and vision loss'},ambig
+V333,A Lightweight Multi-Scale Dilated Convolutional Network for Retinal Disease Diagnosis Using Optical Coherence Tomography Images,set(),{'Blindness and vision loss'},
+V335,"Artificial Intelligence in Higher Education during and After the COVID-19 Pandemic: Need, Transition and Transformation",{'COVID-19'},set(),nonmed
+V336,Successful Development of a Natural Language Processing Algorithm for Pancreatic Neoplasms and Associated Histologic Features,set(),{'Pancreatic cancer'},
+V341,"Abstract 12926: Using Natural Language Processing to Accurately Identify Aortic Stenosis in a Large, Integrated Healthcare Delivery System",set(),{'Other cardiovascular and circulatory diseases'},ambig: aortic stenosis
+V343,Deep Learning for Third Molar Segmentation: An Empirical Analysis on Dental Radiographs,set(),{'Oral disorders'},ambig: third molar
+V345,The Impact of Convolutional Neural Network Parameters in the Binary Classification of Mammograms,set(),{'Breast cancer'},
+V349,Mo1176 DEVELOPMENT OF A MACHINE LEARNING (ML) BASED DECISION MAKING TOOL TO DETERMINE RISK AND TIMING OF RECURRENCE OF BARRETT'S ESOPHAGUS (BE) AFTER COMPLETE ERADICATION OF INTESTINAL METAPLASIA (CE-IM),set(),{'Upper digestive system diseases'},ambig: Barrett's oesophagus
+V363,"Advances in Machine Learning and Deep Learning for Hormonal Disorder Diagnosis: an Exhaustive Review on PCOS, Thyroid, and Optimization Techniques",{'Gynecological diseases'},"{'Endocrine, metabolic, blood, and immune disorders', 'Gynecological diseases'}","ambig: PCOS, thyroid"
+V365,Posterior Urethral Valves Outcomes Prediction (PUVOP): a machine learning tool to predict clinically relevant outcomes in boys with posterior urethral valves,set(),{'Congenital birth defects'},
+V369,"Klasifikasi Citra Mammogram Menggunakan Metode K-Means, GLCM, dan Support Vector Machine (SVM)",set(),{'Breast cancer'},
+V374,Comparative analysis of machine learning approaches to classify tumor mutation burden in lung adenocarcinoma using histopathology images,set(),"{'Tracheal, bronchus, and lung cancer'}",
+V384,Diagnosing Musculoskeletal Disorders from Shoulder Radiographs Using Deep Learning Models,set(),{'Other musculoskeletal disorders'},ambig: shoulder MSK
+V385,Diabetic Retinopathy Recognition and Classification Using Transfer Learning Deep Neural Networks,{'Diabetes mellitus'},"{'Blindness and vision loss', 'Diabetes mellitus'}",ambig: DR
+V387,P-483 An artificial intelligence - based predictor of pregnancy success in patiens with recurrent pregnancy loss ( AI-PREGLOSS Study),set(),{'Maternal disorders'},ambig: recurrent pregnancy loss
+V390,Automated Gleason Scoring and Tumor Quantification in Prostate Core Needle Biopsy Images Using Deep Neural Networks and Its Comparison with Pathologist-Based Assessment,set(),{'Prostate cancer'},
+V393,Prediction of Drunk Drivers Patterns Using the Machine Learning CHAID Algorithm,set(),"{'Road injuries', 'Alcohol use disorders'}",ambig: drink driving
+V395,A New Method Based on Deep Learning to Detect Lesions in Retinal Images using YOLOv5,set(),{'Blindness and vision loss'},
+V401,A BEHAVIORAL APPROACH TO DETECT SOMNOLENCE OF CAB DRIVERS USING CONVOLUTIONAL NEURAL NETWORK,set(),{'Road injuries'},ambig: driver somnolence
+V405,Large-scale identification of patients with cerebral aneurysms using natural language processing,set(),{'Stroke'},ambig: cerebral aneurysm
+V412,Arrhythmic Mitral Valve Prolapse Phenotype: An Unsupervised Machine-learning Analysis Using a Multi-center Registry,set(),{'Other cardiovascular and circulatory diseases'},ambig: mitral valve prolapse
+V414,Development of a Multivariable Machine Learning Model for the Prediction of Postoperative Ileus After Radical Cystectomy,set(),{'Bladder cancer'},
+V415,Knowledge based Expert System for Predicting Diabetic Retinopathy using Machine Learning Algorithms,{'Diabetes mellitus'},"{'Blindness and vision loss', 'Diabetes mellitus'}",ambig: DR
+V417,Clinical Performance Evaluation of an Artificial Intelligence-Powered Amyloid Brain PET Quantification Method,set(),"{""Alzheimer's disease and other dementias""}",ambig: amyloid PET
+V450,Using machine learning and surface reconstruction to accurately differentiate different trajectories of mood and energy dysregulation in youth,set(),{'Bipolar disorder'},ambig
+V453,Diabetic Macular Edema Grading by Using Deep Learning Algorithms,{'Diabetes mellitus'},"{'Blindness and vision loss', 'Diabetes mellitus'}",ambig: DME
+V457,Unfolding the dynamics of driving behavior: a machine learning analysis from Germany and Belgium,set(),{'Road injuries'},ambig: driving behaviour
+V458,Diabetes Prediction using Machine Learning,set(),{'Diabetes mellitus'},
+V461,Analysis of Life Expectancy Rate Post Lung Surgery Using Machine Learning,set(),"{'Tracheal, bronchus, and lung cancer'}",ambig: lung surgery
+V465,Multi-Class Classification of Skin Cancer Images Using a Deep Learning-Based Convolutional Neural Network (CNN),set(),{'Malignant skin melanoma'},ambig: skin cancer unspecified
+V469,Non-invasive blood pressure estimation from photoplethysmography signals using artificial neural networks,{'Hypertensive heart disease'},set(),
+V484,Quantification of globotriaosylceramide (GL3) in peritubular capillary endothelial cells (PTCEC) in kidney biopsies from patients with Fabry disease using machine learning,set(),"{'Endocrine, metabolic, blood, and immune disorders'}",ambig: Fabry
+V490,Neural Network Analysis of Crystalluria Content to Predict Urinary Stone Type,set(),{'Urinary diseases and male infertility'},
+V491,Keratoconus detection using deep learning of colour-coded maps with anterior segment optical coherence tomography: a diagnostic accuracy study,set(),{'Blindness and vision loss'},ambig: keratoconus

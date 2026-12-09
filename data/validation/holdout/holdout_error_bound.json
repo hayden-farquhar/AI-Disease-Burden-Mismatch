@@ -1,0 +1,22 @@
+{
+ "base": {
+  "rho": 0.463,
+  "gini": 0.714
+ },
+ "hhd_zero": {
+  "rho": 0.436,
+  "gini": 0.72
+ },
+ "covid_lri_reassigned": {
+  "rho": 0.462,
+  "gini": 0.714,
+  "n_papers": 418,
+  "weight_moved": 205.1
+ },
+ "both": {
+  "rho": 0.435,
+  "gini": 0.72
+ },
+ "hhd_papers": 1153.5,
+ "hhd_rai": 1.56
+}
